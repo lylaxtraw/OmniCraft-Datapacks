@@ -1,0 +1,2 @@
+execute if score @s cd_healer_7 matches 1.. run function clases:perks/healer/espera_7
+execute unless score @s cd_healer_7 matches 1.. run function clases:perks/healer/hacer_7

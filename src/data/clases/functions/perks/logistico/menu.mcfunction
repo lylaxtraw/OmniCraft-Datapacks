@@ -1,0 +1,22 @@
+tellraw @s [{"text": "── Logístico · nivel ", "color": "gold"}, {"score": {"name": "@s", "objective": "sub_logistico"}, "color": "yellow"}, {"text": " ──", "color": "gold"}]
+tellraw @s {"text": "[← Pestañas de perks]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 1"}, "hoverEvent": {"action": "show_text", "contents": "Volver al selector de pestañas"}}
+execute if score @s sub_logistico matches 1.. run tellraw @s [{"text": "Nv 1: Velocidad 30 s ", "color": "green"}, {"text": "[Usar · 3 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 3801"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_logistico matches 1.. run tellraw @s {"text": "Nv 1: ???", "color": "dark_gray"}
+execute if score @s sub_logistico matches 2.. run tellraw @s [{"text": "Nv 2: Kit pequeño: rieles y comida ", "color": "green"}, {"text": "[Usar · 3 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 3802"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_logistico matches 2.. run tellraw @s {"text": "Nv 2: ???", "color": "dark_gray"}
+execute if score @s sub_logistico matches 3.. run tellraw @s {"text": "Nv 3: Pierdes hambre 5% más lento al correr (general) ", "color": "green"}
+execute unless score @s sub_logistico matches 3.. run tellraw @s {"text": "Nv 3: ???", "color": "dark_gray"}
+execute if score @s sub_logistico matches 4.. run tellraw @s [{"text": "Nv 4: Kit mediano: rieles, ascensores y comida (OpenBlocks Elevator, por verificar) ", "color": "green"}, {"text": "[Usar · 6 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 3804"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_logistico matches 4.. run tellraw @s {"text": "Nv 4: ???", "color": "dark_gray"}
+execute if score @s sub_logistico matches 5.. run tellraw @s {"text": "Nv 5: Pierdes hambre 10% más lento al correr ", "color": "green"}
+execute unless score @s sub_logistico matches 5.. run tellraw @s {"text": "Nv 5: ???", "color": "dark_gray"}
+execute if score @s sub_logistico matches 6.. run tellraw @s [{"text": "Nv 6: Velocidad y salto mejorado 60 s ", "color": "green"}, {"text": "[Usar · 6 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 3806"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_logistico matches 6.. run tellraw @s {"text": "Nv 6: ???", "color": "dark_gray"}
+execute if score @s sub_logistico matches 7.. run tellraw @s {"text": "Nv 7: Pierdes hambre 15% más lento al correr ", "color": "green"}
+execute unless score @s sub_logistico matches 7.. run tellraw @s {"text": "Nv 7: ???", "color": "dark_gray"}
+execute if score @s sub_logistico matches 8.. run tellraw @s [{"text": "Nv 8: Velocidad, salto mejorado y caída lenta 120 s ", "color": "green"}, {"text": "[Usar · 12 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 3808"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_logistico matches 8.. run tellraw @s {"text": "Nv 8: ???", "color": "dark_gray"}
+execute if score @s sub_logistico matches 9.. run tellraw @s [{"text": "Nv 9: Escaleras, brújula y perlas de viaje (alternativa vanilla a Waystones) ", "color": "green"}, {"text": "[Usar · 12 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 3809"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_logistico matches 9.. run tellraw @s {"text": "Nv 9: ???", "color": "dark_gray"}
+execute if score @s sub_logistico matches 10.. run tellraw @s [{"text": "Nv 10: Permanente +20%, efecto de 180 s y kit final de rieles y comida ", "color": "green"}, {"text": "[Usar · 24 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 3810"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_logistico matches 10.. run tellraw @s {"text": "Nv 10: ???", "color": "dark_gray"}

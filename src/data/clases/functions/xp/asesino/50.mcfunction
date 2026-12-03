@@ -1,0 +1,11 @@
+execute if score @s spb_s17 matches 0 run puffish_skills experience add @s clases:cl_luchador 50
+execute if score @s spb_s17 matches 1 run puffish_skills experience add @s clases:cl_luchador 51
+execute if score @s spb_s17 matches 2 run puffish_skills experience add @s clases:cl_luchador 51
+execute if score @s spb_s17 matches 3 run puffish_skills experience add @s clases:cl_luchador 52
+execute if score @s spb_s17 matches 4 run puffish_skills experience add @s clases:cl_luchador 52
+execute if score @s spb_s17 matches 5 run puffish_skills experience add @s clases:cl_luchador 53
+execute if score @s spb_s17 matches 6 run puffish_skills experience add @s clases:cl_luchador 53
+execute if score @s spb_s17 matches 7 run puffish_skills experience add @s clases:cl_luchador 54
+execute if score @s spb_s17 matches 8 run puffish_skills experience add @s clases:cl_luchador 54
+execute if score @s spb_s17 matches 9 run puffish_skills experience add @s clases:cl_luchador 55
+execute if score @s spb_s17 matches 10 run puffish_skills experience add @s clases:cl_luchador 55

@@ -1,0 +1,12 @@
+tag @s add clases_sync
+tag @s add sub_tanque
+tag @s add cl_luchador
+puffish_skills category unlock @s clases:cl_luchador
+puffish_skills skills unlock @s clases:cl_luchador hub
+puffish_skills points add @s clases:cl_luchador 3
+puffish_skills skills unlock @s clases:cl_luchador tanque_1
+puffish_skills skills unlock @s clases:cl_luchador tanque_2
+tag @s remove clases_sync
+scoreboard players set @s sub_tanque_luchador 2
+function clases:general/recalcular_jugador
+tellraw @s {"text": "[prueba] Tanque nivel 2", "color": "aqua"}

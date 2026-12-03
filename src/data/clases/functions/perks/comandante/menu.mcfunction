@@ -1,0 +1,22 @@
+tellraw @s [{"text": "── Comandante · nivel ", "color": "gold"}, {"score": {"name": "@s", "objective": "sub_comandante"}, "color": "yellow"}, {"text": " ──", "color": "gold"}]
+tellraw @s {"text": "[← Pestañas de perks]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 1"}, "hoverEvent": {"action": "show_text", "contents": "Volver al selector de pestañas"}}
+execute if score @s sub_comandante matches 1.. run tellraw @s [{"text": "Nv 1: Kit pequeño: estandartes y antorchas ", "color": "green"}, {"text": "[Usar · 3 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 2001"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_comandante matches 1.. run tellraw @s {"text": "Nv 1: ???", "color": "dark_gray"}
+execute if score @s sub_comandante matches 2.. run tellraw @s {"text": "Nv 2: Aura de mando: aliados cercanos +5% de velocidad ", "color": "green"}
+execute unless score @s sub_comandante matches 2.. run tellraw @s {"text": "Nv 2: ???", "color": "dark_gray"}
+execute if score @s sub_comandante matches 3.. run tellraw @s [{"text": "Nv 3: Prisa y velocidad en área para aliados cercanos 30 s ", "color": "green"}, {"text": "[Usar · 3 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 2003"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_comandante matches 3.. run tellraw @s {"text": "Nv 3: ???", "color": "dark_gray"}
+execute if score @s sub_comandante matches 4.. run tellraw @s [{"text": "Nv 4: Fuerza en área para aliados cercanos 60 s ", "color": "green"}, {"text": "[Usar · 6 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 2004"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_comandante matches 4.. run tellraw @s {"text": "Nv 4: ???", "color": "dark_gray"}
+execute if score @s sub_comandante matches 5.. run tellraw @s {"text": "Nv 5: Aura de mando +10% de velocidad ", "color": "green"}
+execute unless score @s sub_comandante matches 5.. run tellraw @s {"text": "Nv 5: ???", "color": "dark_gray"}
+execute if score @s sub_comandante matches 6.. run tellraw @s [{"text": "Nv 6: Kit mediano: estandartes, comida y pociones ", "color": "green"}, {"text": "[Usar · 6 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 2006"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_comandante matches 6.. run tellraw @s {"text": "Nv 6: ???", "color": "dark_gray"}
+execute if score @s sub_comandante matches 7.. run tellraw @s {"text": "Nv 7: Aura de mando +15% de velocidad, también útil en viajes y obras (general) ", "color": "green"}
+execute unless score @s sub_comandante matches 7.. run tellraw @s {"text": "Nv 7: ???", "color": "dark_gray"}
+execute if score @s sub_comandante matches 8.. run tellraw @s [{"text": "Nv 8: Estandartes, brújula y perlas de viaje (alternativa vanilla a Waystones) ", "color": "green"}, {"text": "[Usar · 12 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 2008"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_comandante matches 8.. run tellraw @s {"text": "Nv 8: ???", "color": "dark_gray"}
+execute if score @s sub_comandante matches 9.. run tellraw @s [{"text": "Nv 9: Resistencia y fuerza en área 120 s ", "color": "green"}, {"text": "[Usar · 12 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 2009"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_comandante matches 9.. run tellraw @s {"text": "Nv 9: ???", "color": "dark_gray"}
+execute if score @s sub_comandante matches 10.. run tellraw @s [{"text": "Nv 10: Experiencia recibida +20%, efecto de 180 s y kit final", "color": "green"}, {"text": "[Usar · 24 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 2010"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_comandante matches 10.. run tellraw @s {"text": "Nv 10: ???", "color": "dark_gray"}

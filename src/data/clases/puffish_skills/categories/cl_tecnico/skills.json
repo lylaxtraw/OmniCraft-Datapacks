@@ -1,0 +1,758 @@
+{
+  "hub": {
+    "x": 0,
+    "y": 0,
+    "definition": "hub",
+    "root": true
+  },
+  "clase_1": {
+    "x": 0,
+    "y": -70,
+    "definition": "clase_1"
+  },
+  "clase_2": {
+    "x": 0,
+    "y": -108,
+    "definition": "clase_2"
+  },
+  "clase_3": {
+    "x": 0,
+    "y": -146,
+    "definition": "clase_3"
+  },
+  "clase_4": {
+    "x": 0,
+    "y": -184,
+    "definition": "clase_4"
+  },
+  "clase_5": {
+    "x": 0,
+    "y": -222,
+    "definition": "clase_5"
+  },
+  "clase_6": {
+    "x": 0,
+    "y": -260,
+    "definition": "clase_6"
+  },
+  "clase_7": {
+    "x": 0,
+    "y": -298,
+    "definition": "clase_7"
+  },
+  "clase_8": {
+    "x": 0,
+    "y": -336,
+    "definition": "clase_8"
+  },
+  "clase_9": {
+    "x": 0,
+    "y": -374,
+    "definition": "clase_9"
+  },
+  "clase_10": {
+    "x": 0,
+    "y": -412,
+    "definition": "clase_10"
+  },
+  "clase_11": {
+    "x": 0,
+    "y": -450,
+    "definition": "clase_11"
+  },
+  "clase_12": {
+    "x": 0,
+    "y": -488,
+    "definition": "clase_12"
+  },
+  "clase_13": {
+    "x": 0,
+    "y": -526,
+    "definition": "clase_13"
+  },
+  "clase_14": {
+    "x": 0,
+    "y": -564,
+    "definition": "clase_14"
+  },
+  "clase_15": {
+    "x": 0,
+    "y": -602,
+    "definition": "clase_15"
+  },
+  "clase_16": {
+    "x": 0,
+    "y": -640,
+    "definition": "clase_16"
+  },
+  "clase_17": {
+    "x": 0,
+    "y": -678,
+    "definition": "clase_17"
+  },
+  "clase_18": {
+    "x": 0,
+    "y": -716,
+    "definition": "clase_18"
+  },
+  "clase_19": {
+    "x": 0,
+    "y": -754,
+    "definition": "clase_19"
+  },
+  "clase_20": {
+    "x": 0,
+    "y": -792,
+    "definition": "clase_20"
+  },
+  "clase_21": {
+    "x": 0,
+    "y": -830,
+    "definition": "clase_21"
+  },
+  "clase_22": {
+    "x": 0,
+    "y": -868,
+    "definition": "clase_22"
+  },
+  "clase_23": {
+    "x": 0,
+    "y": -906,
+    "definition": "clase_23"
+  },
+  "clase_24": {
+    "x": 0,
+    "y": -944,
+    "definition": "clase_24"
+  },
+  "clase_25": {
+    "x": 0,
+    "y": -982,
+    "definition": "clase_25"
+  },
+  "clase_26": {
+    "x": 0,
+    "y": -1020,
+    "definition": "clase_26"
+  },
+  "clase_27": {
+    "x": 0,
+    "y": -1058,
+    "definition": "clase_27"
+  },
+  "clase_28": {
+    "x": 0,
+    "y": -1096,
+    "definition": "clase_28"
+  },
+  "clase_29": {
+    "x": 0,
+    "y": -1134,
+    "definition": "clase_29"
+  },
+  "clase_30": {
+    "x": 0,
+    "y": -1172,
+    "definition": "clase_30"
+  },
+  "clase_31": {
+    "x": 0,
+    "y": -1210,
+    "definition": "clase_31"
+  },
+  "clase_32": {
+    "x": 0,
+    "y": -1248,
+    "definition": "clase_32"
+  },
+  "clase_33": {
+    "x": 0,
+    "y": -1286,
+    "definition": "clase_33"
+  },
+  "clase_34": {
+    "x": 0,
+    "y": -1324,
+    "definition": "clase_34"
+  },
+  "clase_35": {
+    "x": 0,
+    "y": -1362,
+    "definition": "clase_35"
+  },
+  "clase_36": {
+    "x": 0,
+    "y": -1400,
+    "definition": "clase_36"
+  },
+  "clase_37": {
+    "x": 0,
+    "y": -1438,
+    "definition": "clase_37"
+  },
+  "clase_38": {
+    "x": 0,
+    "y": -1476,
+    "definition": "clase_38"
+  },
+  "clase_39": {
+    "x": 0,
+    "y": -1514,
+    "definition": "clase_39"
+  },
+  "clase_40": {
+    "x": 0,
+    "y": -1552,
+    "definition": "clase_40"
+  },
+  "aplanador_1": {
+    "x": 35,
+    "y": -61,
+    "definition": "aplanador_1"
+  },
+  "aplanador_2": {
+    "x": 54,
+    "y": -94,
+    "definition": "aplanador_2"
+  },
+  "aplanador_3": {
+    "x": 73,
+    "y": -126,
+    "definition": "aplanador_3"
+  },
+  "aplanador_4": {
+    "x": 92,
+    "y": -159,
+    "definition": "aplanador_4"
+  },
+  "aplanador_5": {
+    "x": 111,
+    "y": -192,
+    "definition": "aplanador_5"
+  },
+  "aplanador_6": {
+    "x": 130,
+    "y": -225,
+    "definition": "aplanador_6"
+  },
+  "aplanador_7": {
+    "x": 149,
+    "y": -258,
+    "definition": "aplanador_7"
+  },
+  "aplanador_8": {
+    "x": 168,
+    "y": -291,
+    "definition": "aplanador_8"
+  },
+  "aplanador_9": {
+    "x": 187,
+    "y": -324,
+    "definition": "aplanador_9"
+  },
+  "aplanador_10": {
+    "x": 206,
+    "y": -357,
+    "definition": "aplanador_10"
+  },
+  "herrero_1": {
+    "x": 61,
+    "y": -35,
+    "definition": "herrero_1"
+  },
+  "herrero_2": {
+    "x": 94,
+    "y": -54,
+    "definition": "herrero_2"
+  },
+  "herrero_3": {
+    "x": 126,
+    "y": -73,
+    "definition": "herrero_3"
+  },
+  "herrero_4": {
+    "x": 159,
+    "y": -92,
+    "definition": "herrero_4"
+  },
+  "herrero_5": {
+    "x": 192,
+    "y": -111,
+    "definition": "herrero_5"
+  },
+  "herrero_6": {
+    "x": 225,
+    "y": -130,
+    "definition": "herrero_6"
+  },
+  "herrero_7": {
+    "x": 258,
+    "y": -149,
+    "definition": "herrero_7"
+  },
+  "herrero_8": {
+    "x": 291,
+    "y": -168,
+    "definition": "herrero_8"
+  },
+  "herrero_9": {
+    "x": 324,
+    "y": -187,
+    "definition": "herrero_9"
+  },
+  "herrero_10": {
+    "x": 357,
+    "y": -206,
+    "definition": "herrero_10"
+  },
+  "mercader_1": {
+    "x": 70,
+    "y": 0,
+    "definition": "mercader_1"
+  },
+  "mercader_2": {
+    "x": 108,
+    "y": 0,
+    "definition": "mercader_2"
+  },
+  "mercader_3": {
+    "x": 146,
+    "y": 0,
+    "definition": "mercader_3"
+  },
+  "mercader_4": {
+    "x": 184,
+    "y": 0,
+    "definition": "mercader_4"
+  },
+  "mercader_5": {
+    "x": 222,
+    "y": 0,
+    "definition": "mercader_5"
+  },
+  "mercader_6": {
+    "x": 260,
+    "y": 0,
+    "definition": "mercader_6"
+  },
+  "mercader_7": {
+    "x": 298,
+    "y": 0,
+    "definition": "mercader_7"
+  },
+  "mercader_8": {
+    "x": 336,
+    "y": 0,
+    "definition": "mercader_8"
+  },
+  "mercader_9": {
+    "x": 374,
+    "y": 0,
+    "definition": "mercader_9"
+  },
+  "mercader_10": {
+    "x": 412,
+    "y": 0,
+    "definition": "mercader_10"
+  },
+  "farmer_1": {
+    "x": 61,
+    "y": 35,
+    "definition": "farmer_1"
+  },
+  "farmer_2": {
+    "x": 94,
+    "y": 54,
+    "definition": "farmer_2"
+  },
+  "farmer_3": {
+    "x": 126,
+    "y": 73,
+    "definition": "farmer_3"
+  },
+  "farmer_4": {
+    "x": 159,
+    "y": 92,
+    "definition": "farmer_4"
+  },
+  "farmer_5": {
+    "x": 192,
+    "y": 111,
+    "definition": "farmer_5"
+  },
+  "farmer_6": {
+    "x": 225,
+    "y": 130,
+    "definition": "farmer_6"
+  },
+  "farmer_7": {
+    "x": 258,
+    "y": 149,
+    "definition": "farmer_7"
+  },
+  "farmer_8": {
+    "x": 291,
+    "y": 168,
+    "definition": "farmer_8"
+  },
+  "farmer_9": {
+    "x": 324,
+    "y": 187,
+    "definition": "farmer_9"
+  },
+  "farmer_10": {
+    "x": 357,
+    "y": 206,
+    "definition": "farmer_10"
+  },
+  "machinery_1": {
+    "x": 35,
+    "y": 61,
+    "definition": "machinery_1"
+  },
+  "machinery_2": {
+    "x": 54,
+    "y": 94,
+    "definition": "machinery_2"
+  },
+  "machinery_3": {
+    "x": 73,
+    "y": 126,
+    "definition": "machinery_3"
+  },
+  "machinery_4": {
+    "x": 92,
+    "y": 159,
+    "definition": "machinery_4"
+  },
+  "machinery_5": {
+    "x": 111,
+    "y": 192,
+    "definition": "machinery_5"
+  },
+  "machinery_6": {
+    "x": 130,
+    "y": 225,
+    "definition": "machinery_6"
+  },
+  "machinery_7": {
+    "x": 149,
+    "y": 258,
+    "definition": "machinery_7"
+  },
+  "machinery_8": {
+    "x": 168,
+    "y": 291,
+    "definition": "machinery_8"
+  },
+  "machinery_9": {
+    "x": 187,
+    "y": 324,
+    "definition": "machinery_9"
+  },
+  "machinery_10": {
+    "x": 206,
+    "y": 357,
+    "definition": "machinery_10"
+  },
+  "organizer_1": {
+    "x": 0,
+    "y": 70,
+    "definition": "organizer_1"
+  },
+  "organizer_2": {
+    "x": 0,
+    "y": 108,
+    "definition": "organizer_2"
+  },
+  "organizer_3": {
+    "x": 0,
+    "y": 146,
+    "definition": "organizer_3"
+  },
+  "organizer_4": {
+    "x": 0,
+    "y": 184,
+    "definition": "organizer_4"
+  },
+  "organizer_5": {
+    "x": 0,
+    "y": 222,
+    "definition": "organizer_5"
+  },
+  "organizer_6": {
+    "x": 0,
+    "y": 260,
+    "definition": "organizer_6"
+  },
+  "organizer_7": {
+    "x": 0,
+    "y": 298,
+    "definition": "organizer_7"
+  },
+  "organizer_8": {
+    "x": 0,
+    "y": 336,
+    "definition": "organizer_8"
+  },
+  "organizer_9": {
+    "x": 0,
+    "y": 374,
+    "definition": "organizer_9"
+  },
+  "organizer_10": {
+    "x": 0,
+    "y": 412,
+    "definition": "organizer_10"
+  },
+  "cocinero_1": {
+    "x": -35,
+    "y": 61,
+    "definition": "cocinero_1"
+  },
+  "cocinero_2": {
+    "x": -54,
+    "y": 94,
+    "definition": "cocinero_2"
+  },
+  "cocinero_3": {
+    "x": -73,
+    "y": 126,
+    "definition": "cocinero_3"
+  },
+  "cocinero_4": {
+    "x": -92,
+    "y": 159,
+    "definition": "cocinero_4"
+  },
+  "cocinero_5": {
+    "x": -111,
+    "y": 192,
+    "definition": "cocinero_5"
+  },
+  "cocinero_6": {
+    "x": -130,
+    "y": 225,
+    "definition": "cocinero_6"
+  },
+  "cocinero_7": {
+    "x": -149,
+    "y": 258,
+    "definition": "cocinero_7"
+  },
+  "cocinero_8": {
+    "x": -168,
+    "y": 291,
+    "definition": "cocinero_8"
+  },
+  "cocinero_9": {
+    "x": -187,
+    "y": 324,
+    "definition": "cocinero_9"
+  },
+  "cocinero_10": {
+    "x": -206,
+    "y": 357,
+    "definition": "cocinero_10"
+  },
+  "botanico_1": {
+    "x": -61,
+    "y": 35,
+    "definition": "botanico_1"
+  },
+  "botanico_2": {
+    "x": -94,
+    "y": 54,
+    "definition": "botanico_2"
+  },
+  "botanico_3": {
+    "x": -126,
+    "y": 73,
+    "definition": "botanico_3"
+  },
+  "botanico_4": {
+    "x": -159,
+    "y": 92,
+    "definition": "botanico_4"
+  },
+  "botanico_5": {
+    "x": -192,
+    "y": 111,
+    "definition": "botanico_5"
+  },
+  "botanico_6": {
+    "x": -225,
+    "y": 130,
+    "definition": "botanico_6"
+  },
+  "botanico_7": {
+    "x": -258,
+    "y": 149,
+    "definition": "botanico_7"
+  },
+  "botanico_8": {
+    "x": -291,
+    "y": 168,
+    "definition": "botanico_8"
+  },
+  "botanico_9": {
+    "x": -324,
+    "y": 187,
+    "definition": "botanico_9"
+  },
+  "botanico_10": {
+    "x": -357,
+    "y": 206,
+    "definition": "botanico_10"
+  },
+  "encantador_1": {
+    "x": -70,
+    "y": 0,
+    "definition": "encantador_1"
+  },
+  "encantador_2": {
+    "x": -108,
+    "y": 0,
+    "definition": "encantador_2"
+  },
+  "encantador_3": {
+    "x": -146,
+    "y": 0,
+    "definition": "encantador_3"
+  },
+  "encantador_4": {
+    "x": -184,
+    "y": 0,
+    "definition": "encantador_4"
+  },
+  "encantador_5": {
+    "x": -222,
+    "y": 0,
+    "definition": "encantador_5"
+  },
+  "encantador_6": {
+    "x": -260,
+    "y": 0,
+    "definition": "encantador_6"
+  },
+  "encantador_7": {
+    "x": -298,
+    "y": 0,
+    "definition": "encantador_7"
+  },
+  "encantador_8": {
+    "x": -336,
+    "y": 0,
+    "definition": "encantador_8"
+  },
+  "encantador_9": {
+    "x": -374,
+    "y": 0,
+    "definition": "encantador_9"
+  },
+  "encantador_10": {
+    "x": -412,
+    "y": 0,
+    "definition": "encantador_10"
+  },
+  "logistico_1": {
+    "x": -61,
+    "y": -35,
+    "definition": "logistico_1"
+  },
+  "logistico_2": {
+    "x": -94,
+    "y": -54,
+    "definition": "logistico_2"
+  },
+  "logistico_3": {
+    "x": -126,
+    "y": -73,
+    "definition": "logistico_3"
+  },
+  "logistico_4": {
+    "x": -159,
+    "y": -92,
+    "definition": "logistico_4"
+  },
+  "logistico_5": {
+    "x": -192,
+    "y": -111,
+    "definition": "logistico_5"
+  },
+  "logistico_6": {
+    "x": -225,
+    "y": -130,
+    "definition": "logistico_6"
+  },
+  "logistico_7": {
+    "x": -258,
+    "y": -149,
+    "definition": "logistico_7"
+  },
+  "logistico_8": {
+    "x": -291,
+    "y": -168,
+    "definition": "logistico_8"
+  },
+  "logistico_9": {
+    "x": -324,
+    "y": -187,
+    "definition": "logistico_9"
+  },
+  "logistico_10": {
+    "x": -357,
+    "y": -206,
+    "definition": "logistico_10"
+  },
+  "alquimista_1": {
+    "x": -35,
+    "y": -61,
+    "definition": "alquimista_1"
+  },
+  "alquimista_2": {
+    "x": -54,
+    "y": -94,
+    "definition": "alquimista_2"
+  },
+  "alquimista_3": {
+    "x": -73,
+    "y": -126,
+    "definition": "alquimista_3"
+  },
+  "alquimista_4": {
+    "x": -92,
+    "y": -159,
+    "definition": "alquimista_4"
+  },
+  "alquimista_5": {
+    "x": -111,
+    "y": -192,
+    "definition": "alquimista_5"
+  },
+  "alquimista_6": {
+    "x": -130,
+    "y": -225,
+    "definition": "alquimista_6"
+  },
+  "alquimista_7": {
+    "x": -149,
+    "y": -258,
+    "definition": "alquimista_7"
+  },
+  "alquimista_8": {
+    "x": -168,
+    "y": -291,
+    "definition": "alquimista_8"
+  },
+  "alquimista_9": {
+    "x": -187,
+    "y": -324,
+    "definition": "alquimista_9"
+  },
+  "alquimista_10": {
+    "x": -206,
+    "y": -357,
+    "definition": "alquimista_10"
+  }
+}

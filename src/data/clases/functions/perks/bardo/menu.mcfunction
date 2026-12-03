@@ -1,0 +1,22 @@
+tellraw @s [{"text": "── Bardo · nivel ", "color": "gold"}, {"score": {"name": "@s", "objective": "sub_bardo"}, "color": "yellow"}, {"text": " ──", "color": "gold"}]
+tellraw @s {"text": "[← Pestañas de perks]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 1"}, "hoverEvent": {"action": "show_text", "contents": "Volver al selector de pestañas"}}
+execute if score @s sub_bardo matches 1.. run tellraw @s {"text": "Nv 1: Aliados cercanos pierden hambre 5% más lento (general) ", "color": "green"}
+execute unless score @s sub_bardo matches 1.. run tellraw @s {"text": "Nv 1: ???", "color": "dark_gray"}
+execute if score @s sub_bardo matches 2.. run tellraw @s [{"text": "Nv 2: Kit pequeño: bloques de notas y papel ", "color": "green"}, {"text": "[Usar · 3 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 2502"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_bardo matches 2.. run tellraw @s {"text": "Nv 2: ???", "color": "dark_gray"}
+execute if score @s sub_bardo matches 3.. run tellraw @s [{"text": "Nv 3: Prisa en área para aliados cercanos 30 s ", "color": "green"}, {"text": "[Usar · 3 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 2503"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_bardo matches 3.. run tellraw @s {"text": "Nv 3: ???", "color": "dark_gray"}
+execute if score @s sub_bardo matches 4.. run tellraw @s [{"text": "Nv 4: Velocidad en área para aliados cercanos 60 s ", "color": "green"}, {"text": "[Usar · 6 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 2504"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_bardo matches 4.. run tellraw @s {"text": "Nv 4: ???", "color": "dark_gray"}
+execute if score @s sub_bardo matches 5.. run tellraw @s {"text": "Nv 5: Aliados cercanos pierden hambre 10% más lento ", "color": "green"}
+execute unless score @s sub_bardo matches 5.. run tellraw @s {"text": "Nv 5: ???", "color": "dark_gray"}
+execute if score @s sub_bardo matches 6.. run tellraw @s [{"text": "Nv 6: Kit mediano: discos de música, bloques de notas y comida ", "color": "green"}, {"text": "[Usar · 6 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 2506"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_bardo matches 6.. run tellraw @s {"text": "Nv 6: ???", "color": "dark_gray"}
+execute if score @s sub_bardo matches 7.. run tellraw @s [{"text": "Nv 7: Kit grande con un ítem raro: discos de música y un disco raro ", "color": "green"}, {"text": "[Usar · 12 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 2507"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_bardo matches 7.. run tellraw @s {"text": "Nv 7: ???", "color": "dark_gray"}
+execute if score @s sub_bardo matches 8.. run tellraw @s [{"text": "Nv 8: Regeneración y velocidad en área 120 s ", "color": "green"}, {"text": "[Usar · 12 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 2508"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_bardo matches 8.. run tellraw @s {"text": "Nv 8: ???", "color": "dark_gray"}
+execute if score @s sub_bardo matches 9.. run tellraw @s {"text": "Nv 9: Aliados cercanos pierden hambre 15% más lento y regeneran 5% más rápido (general) ", "color": "green"}
+execute unless score @s sub_bardo matches 9.. run tellraw @s {"text": "Nv 9: ???", "color": "dark_gray"}
+execute if score @s sub_bardo matches 10.. run tellraw @s [{"text": "Nv 10: Permanente +20%, efecto en área de 180 s y kit final de discos de música y comida ", "color": "green"}, {"text": "[Usar · 24 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 2510"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_bardo matches 10.. run tellraw @s {"text": "Nv 10: ???", "color": "dark_gray"}

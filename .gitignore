@@ -1,9 +1,14 @@
-# Publish only the delivery artifact, project documentation, public tests, and CI.
+# Solo se publica lo que se permite aquí; dev/ queda fuera.
 /*
 !/.gitignore
+!/.gitattributes
 !/LICENSE
 !/README.md
-!/custom.zip
+!/CHANGELOG.md
+!/src/
+!/tools/
+/tools/*
+!/tools/*.py
 !/docs/
 /docs/*
 !/docs/*.md
@@ -15,3 +20,7 @@
 !/.github/workflows/
 /.github/workflows/*
 !/.github/workflows/*.yml
+
+# Basura del sistema, incluso dentro de carpetas permitidas
+.DS_Store
+__pycache__/

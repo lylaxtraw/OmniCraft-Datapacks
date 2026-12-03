@@ -1,0 +1,1548 @@
+{
+  "level_limit": 400,
+  "reset_on_death": false,
+  "experience_per_level": {
+    "type": "values",
+    "data": {
+      "values": [
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150
+      ]
+    }
+  },
+  "sources": [
+    {
+      "type": "puffish_skills:mine_block",
+      "data": {
+        "variables": {
+          "is_minecraft_mineable_shovel": {
+            "operations": [
+              {
+                "type": "get_mined_block_state"
+              },
+              {
+                "type": "puffish_skills:test",
+                "data": {
+                  "block": "#minecraft:mineable/shovel"
+                }
+              }
+            ]
+          },
+          "is_minecraft_base_stone_overworld": {
+            "operations": [
+              {
+                "type": "get_mined_block_state"
+              },
+              {
+                "type": "puffish_skills:test",
+                "data": {
+                  "block": "#minecraft:base_stone_overworld"
+                }
+              }
+            ]
+          },
+          "sp_bonus": {
+            "operations": [
+              {
+                "type": "get_player"
+              },
+              {
+                "type": "as_entity"
+              },
+              {
+                "type": "puffish_skills:get_score",
+                "data": {
+                  "objective": "spb_s7"
+                }
+              }
+            ]
+          }
+        },
+        "experience": [
+          {
+            "condition": "is_minecraft_mineable_shovel",
+            "expression": "(1) * (1 + sp_bonus * 0.01)"
+          },
+          {
+            "condition": "is_minecraft_base_stone_overworld",
+            "expression": "(1) * (1 + sp_bonus * 0.01)"
+          }
+        ]
+      }
+    },
+    {
+      "type": "puffish_skills:craft_item",
+      "data": {
+        "variables": {
+          "is_minecraft_swords": {
+            "operations": [
+              {
+                "type": "get_crafted_item_stack"
+              },
+              {
+                "type": "puffish_skills:test",
+                "data": {
+                  "item": "#minecraft:swords"
+                }
+              }
+            ]
+          },
+          "is_minecraft_pickaxes": {
+            "operations": [
+              {
+                "type": "get_crafted_item_stack"
+              },
+              {
+                "type": "puffish_skills:test",
+                "data": {
+                  "item": "#minecraft:pickaxes"
+                }
+              }
+            ]
+          },
+          "is_minecraft_axes": {
+            "operations": [
+              {
+                "type": "get_crafted_item_stack"
+              },
+              {
+                "type": "puffish_skills:test",
+                "data": {
+                  "item": "#minecraft:axes"
+                }
+              }
+            ]
+          },
+          "is_minecraft_shovels": {
+            "operations": [
+              {
+                "type": "get_crafted_item_stack"
+              },
+              {
+                "type": "puffish_skills:test",
+                "data": {
+                  "item": "#minecraft:shovels"
+                }
+              }
+            ]
+          },
+          "is_minecraft_hoes": {
+            "operations": [
+              {
+                "type": "get_crafted_item_stack"
+              },
+              {
+                "type": "puffish_skills:test",
+                "data": {
+                  "item": "#minecraft:hoes"
+                }
+              }
+            ]
+          },
+          "is_minecraft_anvil": {
+            "operations": [
+              {
+                "type": "get_crafted_item_stack"
+              },
+              {
+                "type": "puffish_skills:test",
+                "data": {
+                  "item": "minecraft:anvil"
+                }
+              }
+            ]
+          },
+          "sp_bonus": {
+            "operations": [
+              {
+                "type": "get_player"
+              },
+              {
+                "type": "as_entity"
+              },
+              {
+                "type": "puffish_skills:get_score",
+                "data": {
+                  "objective": "spb_s21"
+                }
+              }
+            ]
+          }
+        },
+        "experience": [
+          {
+            "condition": "is_minecraft_swords",
+            "expression": "(3) * (1 + sp_bonus * 0.01)"
+          },
+          {
+            "condition": "is_minecraft_pickaxes",
+            "expression": "(3) * (1 + sp_bonus * 0.01)"
+          },
+          {
+            "condition": "is_minecraft_axes",
+            "expression": "(3) * (1 + sp_bonus * 0.01)"
+          },
+          {
+            "condition": "is_minecraft_shovels",
+            "expression": "(2) * (1 + sp_bonus * 0.01)"
+          },
+          {
+            "condition": "is_minecraft_hoes",
+            "expression": "(2) * (1 + sp_bonus * 0.01)"
+          },
+          {
+            "condition": "is_minecraft_anvil",
+            "expression": "(10) * (1 + sp_bonus * 0.01)"
+          }
+        ]
+      }
+    },
+    {
+      "type": "puffish_skills:increase_stat",
+      "data": {
+        "variables": {
+          "is_stat": {
+            "operations": [
+              {
+                "type": "get_stat"
+              },
+              {
+                "type": "puffish_skills:test",
+                "data": {
+                  "stat": "minecraft.custom:minecraft.traded_with_villager"
+                }
+              }
+            ]
+          },
+          "amount": {
+            "operations": [
+              {
+                "type": "get_increase_amount"
+              }
+            ]
+          },
+          "sp_bonus": {
+            "operations": [
+              {
+                "type": "get_player"
+              },
+              {
+                "type": "as_entity"
+              },
+              {
+                "type": "puffish_skills:get_score",
+                "data": {
+                  "objective": "spb_s27"
+                }
+              }
+            ]
+          }
+        },
+        "experience": [
+          {
+            "condition": "is_stat",
+            "expression": "(amount * 5) * (1 + sp_bonus * 0.01)"
+          }
+        ]
+      }
+    },
+    {
+      "type": "puffish_skills:criterion",
+      "data": {
+        "criterion": {
+          "trigger": "minecraft:bred_animals",
+          "conditions": {}
+        },
+        "variables": {
+          "sp_bonus": {
+            "operations": [
+              {
+                "type": "get_player"
+              },
+              {
+                "type": "as_entity"
+              },
+              {
+                "type": "puffish_skills:get_score",
+                "data": {
+                  "objective": "spb_s32"
+                }
+              }
+            ]
+          }
+        },
+        "experience": "(5) * (1 + sp_bonus * 0.01)"
+      }
+    },
+    {
+      "type": "puffish_skills:mine_block",
+      "data": {
+        "variables": {
+          "is_minecraft_crops": {
+            "operations": [
+              {
+                "type": "get_mined_block_state"
+              },
+              {
+                "type": "puffish_skills:test",
+                "data": {
+                  "block": "#minecraft:crops"
+                }
+              }
+            ]
+          },
+          "sp_bonus": {
+            "operations": [
+              {
+                "type": "get_player"
+              },
+              {
+                "type": "as_entity"
+              },
+              {
+                "type": "puffish_skills:get_score",
+                "data": {
+                  "objective": "spb_s32"
+                }
+              }
+            ]
+          }
+        },
+        "experience": [
+          {
+            "condition": "is_minecraft_crops",
+            "expression": "(1) * (1 + sp_bonus * 0.01)"
+          }
+        ]
+      }
+    },
+    {
+      "type": "puffish_skills:kill_entity",
+      "data": {
+        "variables": {
+          "is_minecraft_cow": {
+            "operations": [
+              {
+                "type": "get_killed_living_entity"
+              },
+              {
+                "type": "get_type"
+              },
+              {
+                "type": "puffish_skills:test",
+                "data": {
+                  "entity_type": "minecraft:cow"
+                }
+              }
+            ]
+          },
+          "is_minecraft_chicken": {
+            "operations": [
+              {
+                "type": "get_killed_living_entity"
+              },
+              {
+                "type": "get_type"
+              },
+              {
+                "type": "puffish_skills:test",
+                "data": {
+                  "entity_type": "minecraft:chicken"
+                }
+              }
+            ]
+          },
+          "sp_bonus": {
+            "operations": [
+              {
+                "type": "get_player"
+              },
+              {
+                "type": "as_entity"
+              },
+              {
+                "type": "puffish_skills:get_score",
+                "data": {
+                  "objective": "spb_s32"
+                }
+              }
+            ]
+          }
+        },
+        "experience": [
+          {
+            "condition": "is_minecraft_cow",
+            "expression": "(1) * (1 + sp_bonus * 0.01)"
+          },
+          {
+            "condition": "is_minecraft_chicken",
+            "expression": "(1) * (1 + sp_bonus * 0.01)"
+          }
+        ]
+      }
+    },
+    {
+      "type": "puffish_skills:craft_item",
+      "data": {
+        "variables": {
+          "is_minecraft_piston": {
+            "operations": [
+              {
+                "type": "get_crafted_item_stack"
+              },
+              {
+                "type": "puffish_skills:test",
+                "data": {
+                  "item": "minecraft:piston"
+                }
+              }
+            ]
+          },
+          "is_minecraft_observer": {
+            "operations": [
+              {
+                "type": "get_crafted_item_stack"
+              },
+              {
+                "type": "puffish_skills:test",
+                "data": {
+                  "item": "minecraft:observer"
+                }
+              }
+            ]
+          },
+          "is_minecraft_repeater": {
+            "operations": [
+              {
+                "type": "get_crafted_item_stack"
+              },
+              {
+                "type": "puffish_skills:test",
+                "data": {
+                  "item": "minecraft:repeater"
+                }
+              }
+            ]
+          },
+          "is_minecraft_comparator": {
+            "operations": [
+              {
+                "type": "get_crafted_item_stack"
+              },
+              {
+                "type": "puffish_skills:test",
+                "data": {
+                  "item": "minecraft:comparator"
+                }
+              }
+            ]
+          },
+          "is_minecraft_hopper": {
+            "operations": [
+              {
+                "type": "get_crafted_item_stack"
+              },
+              {
+                "type": "puffish_skills:test",
+                "data": {
+                  "item": "minecraft:hopper"
+                }
+              }
+            ]
+          },
+          "is_minecraft_dispenser": {
+            "operations": [
+              {
+                "type": "get_crafted_item_stack"
+              },
+              {
+                "type": "puffish_skills:test",
+                "data": {
+                  "item": "minecraft:dispenser"
+                }
+              }
+            ]
+          },
+          "sp_bonus": {
+            "operations": [
+              {
+                "type": "get_player"
+              },
+              {
+                "type": "as_entity"
+              },
+              {
+                "type": "puffish_skills:get_score",
+                "data": {
+                  "objective": "spb_s33"
+                }
+              }
+            ]
+          }
+        },
+        "experience": [
+          {
+            "condition": "is_minecraft_piston",
+            "expression": "(3) * (1 + sp_bonus * 0.01)"
+          },
+          {
+            "condition": "is_minecraft_observer",
+            "expression": "(3) * (1 + sp_bonus * 0.01)"
+          },
+          {
+            "condition": "is_minecraft_repeater",
+            "expression": "(2) * (1 + sp_bonus * 0.01)"
+          },
+          {
+            "condition": "is_minecraft_comparator",
+            "expression": "(3) * (1 + sp_bonus * 0.01)"
+          },
+          {
+            "condition": "is_minecraft_hopper",
+            "expression": "(3) * (1 + sp_bonus * 0.01)"
+          },
+          {
+            "condition": "is_minecraft_dispenser",
+            "expression": "(3) * (1 + sp_bonus * 0.01)"
+          }
+        ]
+      }
+    },
+    {
+      "type": "puffish_skills:craft_item",
+      "data": {
+        "variables": {
+          "is_minecraft_chest": {
+            "operations": [
+              {
+                "type": "get_crafted_item_stack"
+              },
+              {
+                "type": "puffish_skills:test",
+                "data": {
+                  "item": "minecraft:chest"
+                }
+              }
+            ]
+          },
+          "is_minecraft_barrel": {
+            "operations": [
+              {
+                "type": "get_crafted_item_stack"
+              },
+              {
+                "type": "puffish_skills:test",
+                "data": {
+                  "item": "minecraft:barrel"
+                }
+              }
+            ]
+          },
+          "is_minecraft_item_frame": {
+            "operations": [
+              {
+                "type": "get_crafted_item_stack"
+              },
+              {
+                "type": "puffish_skills:test",
+                "data": {
+                  "item": "minecraft:item_frame"
+                }
+              }
+            ]
+          },
+          "sp_bonus": {
+            "operations": [
+              {
+                "type": "get_player"
+              },
+              {
+                "type": "as_entity"
+              },
+              {
+                "type": "puffish_skills:get_score",
+                "data": {
+                  "objective": "spb_s34"
+                }
+              }
+            ]
+          }
+        },
+        "experience": [
+          {
+            "condition": "is_minecraft_chest",
+            "expression": "(1) * (1 + sp_bonus * 0.01)"
+          },
+          {
+            "condition": "is_minecraft_barrel",
+            "expression": "(2) * (1 + sp_bonus * 0.01)"
+          },
+          {
+            "condition": "is_minecraft_item_frame",
+            "expression": "(1) * (1 + sp_bonus * 0.01)"
+          }
+        ]
+      }
+    },
+    {
+      "type": "puffish_skills:craft_item",
+      "data": {
+        "variables": {
+          "is_minecraft_bread": {
+            "operations": [
+              {
+                "type": "get_crafted_item_stack"
+              },
+              {
+                "type": "puffish_skills:test",
+                "data": {
+                  "item": "minecraft:bread"
+                }
+              }
+            ]
+          },
+          "is_minecraft_cake": {
+            "operations": [
+              {
+                "type": "get_crafted_item_stack"
+              },
+              {
+                "type": "puffish_skills:test",
+                "data": {
+                  "item": "minecraft:cake"
+                }
+              }
+            ]
+          },
+          "is_minecraft_pumpkin_pie": {
+            "operations": [
+              {
+                "type": "get_crafted_item_stack"
+              },
+              {
+                "type": "puffish_skills:test",
+                "data": {
+                  "item": "minecraft:pumpkin_pie"
+                }
+              }
+            ]
+          },
+          "is_minecraft_cookie": {
+            "operations": [
+              {
+                "type": "get_crafted_item_stack"
+              },
+              {
+                "type": "puffish_skills:test",
+                "data": {
+                  "item": "minecraft:cookie"
+                }
+              }
+            ]
+          },
+          "sp_bonus": {
+            "operations": [
+              {
+                "type": "get_player"
+              },
+              {
+                "type": "as_entity"
+              },
+              {
+                "type": "puffish_skills:get_score",
+                "data": {
+                  "objective": "spb_s35"
+                }
+              }
+            ]
+          }
+        },
+        "experience": [
+          {
+            "condition": "is_minecraft_bread",
+            "expression": "(1) * (1 + sp_bonus * 0.01)"
+          },
+          {
+            "condition": "is_minecraft_cake",
+            "expression": "(5) * (1 + sp_bonus * 0.01)"
+          },
+          {
+            "condition": "is_minecraft_pumpkin_pie",
+            "expression": "(3) * (1 + sp_bonus * 0.01)"
+          },
+          {
+            "condition": "is_minecraft_cookie",
+            "expression": "(1) * (1 + sp_bonus * 0.01)"
+          }
+        ]
+      }
+    },
+    {
+      "type": "puffish_skills:eat_food",
+      "data": {
+        "variables": {
+          "sp_bonus": {
+            "operations": [
+              {
+                "type": "get_player"
+              },
+              {
+                "type": "as_entity"
+              },
+              {
+                "type": "puffish_skills:get_score",
+                "data": {
+                  "objective": "spb_s35"
+                }
+              }
+            ]
+          }
+        },
+        "experience": [
+          {
+            "expression": "(1) * (1 + sp_bonus * 0.01)"
+          }
+        ]
+      }
+    },
+    {
+      "type": "puffish_skills:mine_block",
+      "data": {
+        "variables": {
+          "is_minecraft_flowers": {
+            "operations": [
+              {
+                "type": "get_mined_block_state"
+              },
+              {
+                "type": "puffish_skills:test",
+                "data": {
+                  "block": "#minecraft:flowers"
+                }
+              }
+            ]
+          },
+          "sp_bonus": {
+            "operations": [
+              {
+                "type": "get_player"
+              },
+              {
+                "type": "as_entity"
+              },
+              {
+                "type": "puffish_skills:get_score",
+                "data": {
+                  "objective": "spb_s36"
+                }
+              }
+            ]
+          }
+        },
+        "experience": [
+          {
+            "condition": "is_minecraft_flowers",
+            "expression": "(1) * (1 + sp_bonus * 0.01)"
+          }
+        ]
+      }
+    },
+    {
+      "type": "puffish_skills:craft_item",
+      "data": {
+        "variables": {
+          "is_minecraft_bone_meal": {
+            "operations": [
+              {
+                "type": "get_crafted_item_stack"
+              },
+              {
+                "type": "puffish_skills:test",
+                "data": {
+                  "item": "minecraft:bone_meal"
+                }
+              }
+            ]
+          },
+          "sp_bonus": {
+            "operations": [
+              {
+                "type": "get_player"
+              },
+              {
+                "type": "as_entity"
+              },
+              {
+                "type": "puffish_skills:get_score",
+                "data": {
+                  "objective": "spb_s36"
+                }
+              }
+            ]
+          }
+        },
+        "experience": [
+          {
+            "condition": "is_minecraft_bone_meal",
+            "expression": "(1) * (1 + sp_bonus * 0.01)"
+          }
+        ]
+      }
+    },
+    {
+      "type": "puffish_skills:increase_stat",
+      "data": {
+        "variables": {
+          "is_stat": {
+            "operations": [
+              {
+                "type": "get_stat"
+              },
+              {
+                "type": "puffish_skills:test",
+                "data": {
+                  "stat": "minecraft.custom:minecraft.enchant_item"
+                }
+              }
+            ]
+          },
+          "amount": {
+            "operations": [
+              {
+                "type": "get_increase_amount"
+              }
+            ]
+          },
+          "sp_bonus": {
+            "operations": [
+              {
+                "type": "get_player"
+              },
+              {
+                "type": "as_entity"
+              },
+              {
+                "type": "puffish_skills:get_score",
+                "data": {
+                  "objective": "spb_s37"
+                }
+              }
+            ]
+          }
+        },
+        "experience": [
+          {
+            "condition": "is_stat",
+            "expression": "(amount * 10) * (1 + sp_bonus * 0.01)"
+          }
+        ]
+      }
+    },
+    {
+      "type": "puffish_skills:craft_item",
+      "data": {
+        "variables": {
+          "is_minecraft_enchanting_table": {
+            "operations": [
+              {
+                "type": "get_crafted_item_stack"
+              },
+              {
+                "type": "puffish_skills:test",
+                "data": {
+                  "item": "minecraft:enchanting_table"
+                }
+              }
+            ]
+          },
+          "sp_bonus": {
+            "operations": [
+              {
+                "type": "get_player"
+              },
+              {
+                "type": "as_entity"
+              },
+              {
+                "type": "puffish_skills:get_score",
+                "data": {
+                  "objective": "spb_s37"
+                }
+              }
+            ]
+          }
+        },
+        "experience": [
+          {
+            "condition": "is_minecraft_enchanting_table",
+            "expression": "(5) * (1 + sp_bonus * 0.01)"
+          }
+        ]
+      }
+    },
+    {
+      "type": "puffish_skills:increase_stat",
+      "data": {
+        "variables": {
+          "is_stat": {
+            "operations": [
+              {
+                "type": "get_stat"
+              },
+              {
+                "type": "puffish_skills:test",
+                "data": {
+                  "stat": "minecraft.custom:minecraft.minecart_one_cm"
+                }
+              }
+            ]
+          },
+          "amount": {
+            "operations": [
+              {
+                "type": "get_increase_amount"
+              }
+            ]
+          },
+          "sp_bonus": {
+            "operations": [
+              {
+                "type": "get_player"
+              },
+              {
+                "type": "as_entity"
+              },
+              {
+                "type": "puffish_skills:get_score",
+                "data": {
+                  "objective": "spb_s38"
+                }
+              }
+            ]
+          }
+        },
+        "experience": [
+          {
+            "condition": "is_stat",
+            "expression": "(amount / 100) * (1 + sp_bonus * 0.01)"
+          }
+        ]
+      }
+    },
+    {
+      "type": "puffish_skills:increase_stat",
+      "data": {
+        "variables": {
+          "is_stat": {
+            "operations": [
+              {
+                "type": "get_stat"
+              },
+              {
+                "type": "puffish_skills:test",
+                "data": {
+                  "stat": "minecraft.custom:minecraft.horse_one_cm"
+                }
+              }
+            ]
+          },
+          "amount": {
+            "operations": [
+              {
+                "type": "get_increase_amount"
+              }
+            ]
+          },
+          "sp_bonus": {
+            "operations": [
+              {
+                "type": "get_player"
+              },
+              {
+                "type": "as_entity"
+              },
+              {
+                "type": "puffish_skills:get_score",
+                "data": {
+                  "objective": "spb_s38"
+                }
+              }
+            ]
+          }
+        },
+        "experience": [
+          {
+            "condition": "is_stat",
+            "expression": "(amount / 200) * (1 + sp_bonus * 0.01)"
+          }
+        ]
+      }
+    },
+    {
+      "type": "puffish_skills:increase_stat",
+      "data": {
+        "variables": {
+          "is_stat": {
+            "operations": [
+              {
+                "type": "get_stat"
+              },
+              {
+                "type": "puffish_skills:test",
+                "data": {
+                  "stat": "minecraft.custom:minecraft.strider_one_cm"
+                }
+              }
+            ]
+          },
+          "amount": {
+            "operations": [
+              {
+                "type": "get_increase_amount"
+              }
+            ]
+          },
+          "sp_bonus": {
+            "operations": [
+              {
+                "type": "get_player"
+              },
+              {
+                "type": "as_entity"
+              },
+              {
+                "type": "puffish_skills:get_score",
+                "data": {
+                  "objective": "spb_s38"
+                }
+              }
+            ]
+          }
+        },
+        "experience": [
+          {
+            "condition": "is_stat",
+            "expression": "(amount / 100) * (1 + sp_bonus * 0.01)"
+          }
+        ]
+      }
+    },
+    {
+      "type": "puffish_skills:increase_stat",
+      "data": {
+        "variables": {
+          "is_stat": {
+            "operations": [
+              {
+                "type": "get_stat"
+              },
+              {
+                "type": "puffish_skills:test",
+                "data": {
+                  "stat": "minecraft.custom:minecraft.interact_with_brewingstand"
+                }
+              }
+            ]
+          },
+          "amount": {
+            "operations": [
+              {
+                "type": "get_increase_amount"
+              }
+            ]
+          },
+          "sp_bonus": {
+            "operations": [
+              {
+                "type": "get_player"
+              },
+              {
+                "type": "as_entity"
+              },
+              {
+                "type": "puffish_skills:get_score",
+                "data": {
+                  "objective": "spb_s39"
+                }
+              }
+            ]
+          }
+        },
+        "experience": [
+          {
+            "condition": "is_stat",
+            "expression": "(2) * (1 + sp_bonus * 0.01)"
+          }
+        ]
+      }
+    },
+    {
+      "type": "puffish_skills:criterion",
+      "data": {
+        "criterion": {
+          "trigger": "minecraft:brewed_potion",
+          "conditions": {}
+        },
+        "variables": {
+          "sp_bonus": {
+            "operations": [
+              {
+                "type": "get_player"
+              },
+              {
+                "type": "as_entity"
+              },
+              {
+                "type": "puffish_skills:get_score",
+                "data": {
+                  "objective": "spb_s39"
+                }
+              }
+            ]
+          }
+        },
+        "experience": "(5) * (1 + sp_bonus * 0.01)"
+      }
+    },
+    {
+      "type": "puffish_skills:craft_item",
+      "data": {
+        "variables": {
+          "is_minecraft_brewing_stand": {
+            "operations": [
+              {
+                "type": "get_crafted_item_stack"
+              },
+              {
+                "type": "puffish_skills:test",
+                "data": {
+                  "item": "minecraft:brewing_stand"
+                }
+              }
+            ]
+          },
+          "sp_bonus": {
+            "operations": [
+              {
+                "type": "get_player"
+              },
+              {
+                "type": "as_entity"
+              },
+              {
+                "type": "puffish_skills:get_score",
+                "data": {
+                  "objective": "spb_s39"
+                }
+              }
+            ]
+          }
+        },
+        "experience": [
+          {
+            "condition": "is_minecraft_brewing_stand",
+            "expression": "(5) * (1 + sp_bonus * 0.01)"
+          }
+        ]
+      }
+    }
+  ]
+}

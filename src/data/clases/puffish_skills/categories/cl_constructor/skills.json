@@ -1,0 +1,708 @@
+{
+  "hub": {
+    "x": 0,
+    "y": 0,
+    "definition": "hub",
+    "root": true
+  },
+  "clase_1": {
+    "x": 0,
+    "y": -70,
+    "definition": "clase_1"
+  },
+  "clase_2": {
+    "x": 0,
+    "y": -108,
+    "definition": "clase_2"
+  },
+  "clase_3": {
+    "x": 0,
+    "y": -146,
+    "definition": "clase_3"
+  },
+  "clase_4": {
+    "x": 0,
+    "y": -184,
+    "definition": "clase_4"
+  },
+  "clase_5": {
+    "x": 0,
+    "y": -222,
+    "definition": "clase_5"
+  },
+  "clase_6": {
+    "x": 0,
+    "y": -260,
+    "definition": "clase_6"
+  },
+  "clase_7": {
+    "x": 0,
+    "y": -298,
+    "definition": "clase_7"
+  },
+  "clase_8": {
+    "x": 0,
+    "y": -336,
+    "definition": "clase_8"
+  },
+  "clase_9": {
+    "x": 0,
+    "y": -374,
+    "definition": "clase_9"
+  },
+  "clase_10": {
+    "x": 0,
+    "y": -412,
+    "definition": "clase_10"
+  },
+  "clase_11": {
+    "x": 0,
+    "y": -450,
+    "definition": "clase_11"
+  },
+  "clase_12": {
+    "x": 0,
+    "y": -488,
+    "definition": "clase_12"
+  },
+  "clase_13": {
+    "x": 0,
+    "y": -526,
+    "definition": "clase_13"
+  },
+  "clase_14": {
+    "x": 0,
+    "y": -564,
+    "definition": "clase_14"
+  },
+  "clase_15": {
+    "x": 0,
+    "y": -602,
+    "definition": "clase_15"
+  },
+  "clase_16": {
+    "x": 0,
+    "y": -640,
+    "definition": "clase_16"
+  },
+  "clase_17": {
+    "x": 0,
+    "y": -678,
+    "definition": "clase_17"
+  },
+  "clase_18": {
+    "x": 0,
+    "y": -716,
+    "definition": "clase_18"
+  },
+  "clase_19": {
+    "x": 0,
+    "y": -754,
+    "definition": "clase_19"
+  },
+  "clase_20": {
+    "x": 0,
+    "y": -792,
+    "definition": "clase_20"
+  },
+  "clase_21": {
+    "x": 0,
+    "y": -830,
+    "definition": "clase_21"
+  },
+  "clase_22": {
+    "x": 0,
+    "y": -868,
+    "definition": "clase_22"
+  },
+  "clase_23": {
+    "x": 0,
+    "y": -906,
+    "definition": "clase_23"
+  },
+  "clase_24": {
+    "x": 0,
+    "y": -944,
+    "definition": "clase_24"
+  },
+  "clase_25": {
+    "x": 0,
+    "y": -982,
+    "definition": "clase_25"
+  },
+  "clase_26": {
+    "x": 0,
+    "y": -1020,
+    "definition": "clase_26"
+  },
+  "clase_27": {
+    "x": 0,
+    "y": -1058,
+    "definition": "clase_27"
+  },
+  "clase_28": {
+    "x": 0,
+    "y": -1096,
+    "definition": "clase_28"
+  },
+  "clase_29": {
+    "x": 0,
+    "y": -1134,
+    "definition": "clase_29"
+  },
+  "clase_30": {
+    "x": 0,
+    "y": -1172,
+    "definition": "clase_30"
+  },
+  "clase_31": {
+    "x": 0,
+    "y": -1210,
+    "definition": "clase_31"
+  },
+  "clase_32": {
+    "x": 0,
+    "y": -1248,
+    "definition": "clase_32"
+  },
+  "clase_33": {
+    "x": 0,
+    "y": -1286,
+    "definition": "clase_33"
+  },
+  "clase_34": {
+    "x": 0,
+    "y": -1324,
+    "definition": "clase_34"
+  },
+  "clase_35": {
+    "x": 0,
+    "y": -1362,
+    "definition": "clase_35"
+  },
+  "clase_36": {
+    "x": 0,
+    "y": -1400,
+    "definition": "clase_36"
+  },
+  "clase_37": {
+    "x": 0,
+    "y": -1438,
+    "definition": "clase_37"
+  },
+  "clase_38": {
+    "x": 0,
+    "y": -1476,
+    "definition": "clase_38"
+  },
+  "clase_39": {
+    "x": 0,
+    "y": -1514,
+    "definition": "clase_39"
+  },
+  "clase_40": {
+    "x": 0,
+    "y": -1552,
+    "definition": "clase_40"
+  },
+  "minero_1": {
+    "x": 38,
+    "y": -59,
+    "definition": "minero_1"
+  },
+  "minero_2": {
+    "x": 58,
+    "y": -91,
+    "definition": "minero_2"
+  },
+  "minero_3": {
+    "x": 79,
+    "y": -123,
+    "definition": "minero_3"
+  },
+  "minero_4": {
+    "x": 99,
+    "y": -155,
+    "definition": "minero_4"
+  },
+  "minero_5": {
+    "x": 120,
+    "y": -187,
+    "definition": "minero_5"
+  },
+  "minero_6": {
+    "x": 141,
+    "y": -219,
+    "definition": "minero_6"
+  },
+  "minero_7": {
+    "x": 161,
+    "y": -251,
+    "definition": "minero_7"
+  },
+  "minero_8": {
+    "x": 182,
+    "y": -283,
+    "definition": "minero_8"
+  },
+  "minero_9": {
+    "x": 202,
+    "y": -315,
+    "definition": "minero_9"
+  },
+  "minero_10": {
+    "x": 223,
+    "y": -347,
+    "definition": "minero_10"
+  },
+  "decorador_1": {
+    "x": 64,
+    "y": -29,
+    "definition": "decorador_1"
+  },
+  "decorador_2": {
+    "x": 98,
+    "y": -45,
+    "definition": "decorador_2"
+  },
+  "decorador_3": {
+    "x": 133,
+    "y": -61,
+    "definition": "decorador_3"
+  },
+  "decorador_4": {
+    "x": 167,
+    "y": -76,
+    "definition": "decorador_4"
+  },
+  "decorador_5": {
+    "x": 202,
+    "y": -92,
+    "definition": "decorador_5"
+  },
+  "decorador_6": {
+    "x": 237,
+    "y": -108,
+    "definition": "decorador_6"
+  },
+  "decorador_7": {
+    "x": 271,
+    "y": -124,
+    "definition": "decorador_7"
+  },
+  "decorador_8": {
+    "x": 306,
+    "y": -140,
+    "definition": "decorador_8"
+  },
+  "decorador_9": {
+    "x": 340,
+    "y": -155,
+    "definition": "decorador_9"
+  },
+  "decorador_10": {
+    "x": 375,
+    "y": -171,
+    "definition": "decorador_10"
+  },
+  "builder_1": {
+    "x": 69,
+    "y": 10,
+    "definition": "builder_1"
+  },
+  "builder_2": {
+    "x": 107,
+    "y": 15,
+    "definition": "builder_2"
+  },
+  "builder_3": {
+    "x": 145,
+    "y": 21,
+    "definition": "builder_3"
+  },
+  "builder_4": {
+    "x": 182,
+    "y": 26,
+    "definition": "builder_4"
+  },
+  "builder_5": {
+    "x": 220,
+    "y": 32,
+    "definition": "builder_5"
+  },
+  "builder_6": {
+    "x": 257,
+    "y": 37,
+    "definition": "builder_6"
+  },
+  "builder_7": {
+    "x": 295,
+    "y": 42,
+    "definition": "builder_7"
+  },
+  "builder_8": {
+    "x": 333,
+    "y": 48,
+    "definition": "builder_8"
+  },
+  "builder_9": {
+    "x": 370,
+    "y": 53,
+    "definition": "builder_9"
+  },
+  "builder_10": {
+    "x": 408,
+    "y": 59,
+    "definition": "builder_10"
+  },
+  "paisajista_1": {
+    "x": 53,
+    "y": 46,
+    "definition": "paisajista_1"
+  },
+  "paisajista_2": {
+    "x": 82,
+    "y": 71,
+    "definition": "paisajista_2"
+  },
+  "paisajista_3": {
+    "x": 110,
+    "y": 96,
+    "definition": "paisajista_3"
+  },
+  "paisajista_4": {
+    "x": 139,
+    "y": 120,
+    "definition": "paisajista_4"
+  },
+  "paisajista_5": {
+    "x": 168,
+    "y": 145,
+    "definition": "paisajista_5"
+  },
+  "paisajista_6": {
+    "x": 196,
+    "y": 170,
+    "definition": "paisajista_6"
+  },
+  "paisajista_7": {
+    "x": 225,
+    "y": 195,
+    "definition": "paisajista_7"
+  },
+  "paisajista_8": {
+    "x": 254,
+    "y": 220,
+    "definition": "paisajista_8"
+  },
+  "paisajista_9": {
+    "x": 283,
+    "y": 245,
+    "definition": "paisajista_9"
+  },
+  "paisajista_10": {
+    "x": 311,
+    "y": 270,
+    "definition": "paisajista_10"
+  },
+  "arquitecto_medieval_1": {
+    "x": 20,
+    "y": 67,
+    "definition": "arquitecto_medieval_1"
+  },
+  "arquitecto_medieval_2": {
+    "x": 30,
+    "y": 104,
+    "definition": "arquitecto_medieval_2"
+  },
+  "arquitecto_medieval_3": {
+    "x": 41,
+    "y": 140,
+    "definition": "arquitecto_medieval_3"
+  },
+  "arquitecto_medieval_4": {
+    "x": 52,
+    "y": 177,
+    "definition": "arquitecto_medieval_4"
+  },
+  "arquitecto_medieval_5": {
+    "x": 63,
+    "y": 213,
+    "definition": "arquitecto_medieval_5"
+  },
+  "arquitecto_medieval_6": {
+    "x": 73,
+    "y": 249,
+    "definition": "arquitecto_medieval_6"
+  },
+  "arquitecto_medieval_7": {
+    "x": 84,
+    "y": 286,
+    "definition": "arquitecto_medieval_7"
+  },
+  "arquitecto_medieval_8": {
+    "x": 95,
+    "y": 322,
+    "definition": "arquitecto_medieval_8"
+  },
+  "arquitecto_medieval_9": {
+    "x": 105,
+    "y": 359,
+    "definition": "arquitecto_medieval_9"
+  },
+  "arquitecto_medieval_10": {
+    "x": 116,
+    "y": 395,
+    "definition": "arquitecto_medieval_10"
+  },
+  "ingeniero_civil_1": {
+    "x": -20,
+    "y": 67,
+    "definition": "ingeniero_civil_1"
+  },
+  "ingeniero_civil_2": {
+    "x": -30,
+    "y": 104,
+    "definition": "ingeniero_civil_2"
+  },
+  "ingeniero_civil_3": {
+    "x": -41,
+    "y": 140,
+    "definition": "ingeniero_civil_3"
+  },
+  "ingeniero_civil_4": {
+    "x": -52,
+    "y": 177,
+    "definition": "ingeniero_civil_4"
+  },
+  "ingeniero_civil_5": {
+    "x": -63,
+    "y": 213,
+    "definition": "ingeniero_civil_5"
+  },
+  "ingeniero_civil_6": {
+    "x": -73,
+    "y": 249,
+    "definition": "ingeniero_civil_6"
+  },
+  "ingeniero_civil_7": {
+    "x": -84,
+    "y": 286,
+    "definition": "ingeniero_civil_7"
+  },
+  "ingeniero_civil_8": {
+    "x": -95,
+    "y": 322,
+    "definition": "ingeniero_civil_8"
+  },
+  "ingeniero_civil_9": {
+    "x": -105,
+    "y": 359,
+    "definition": "ingeniero_civil_9"
+  },
+  "ingeniero_civil_10": {
+    "x": -116,
+    "y": 395,
+    "definition": "ingeniero_civil_10"
+  },
+  "aplanador_1": {
+    "x": -53,
+    "y": 46,
+    "definition": "aplanador_1"
+  },
+  "aplanador_2": {
+    "x": -82,
+    "y": 71,
+    "definition": "aplanador_2"
+  },
+  "aplanador_3": {
+    "x": -110,
+    "y": 96,
+    "definition": "aplanador_3"
+  },
+  "aplanador_4": {
+    "x": -139,
+    "y": 120,
+    "definition": "aplanador_4"
+  },
+  "aplanador_5": {
+    "x": -168,
+    "y": 145,
+    "definition": "aplanador_5"
+  },
+  "aplanador_6": {
+    "x": -196,
+    "y": 170,
+    "definition": "aplanador_6"
+  },
+  "aplanador_7": {
+    "x": -225,
+    "y": 195,
+    "definition": "aplanador_7"
+  },
+  "aplanador_8": {
+    "x": -254,
+    "y": 220,
+    "definition": "aplanador_8"
+  },
+  "aplanador_9": {
+    "x": -283,
+    "y": 245,
+    "definition": "aplanador_9"
+  },
+  "aplanador_10": {
+    "x": -311,
+    "y": 270,
+    "definition": "aplanador_10"
+  },
+  "espeleologo_1": {
+    "x": -69,
+    "y": 10,
+    "definition": "espeleologo_1"
+  },
+  "espeleologo_2": {
+    "x": -107,
+    "y": 15,
+    "definition": "espeleologo_2"
+  },
+  "espeleologo_3": {
+    "x": -145,
+    "y": 21,
+    "definition": "espeleologo_3"
+  },
+  "espeleologo_4": {
+    "x": -182,
+    "y": 26,
+    "definition": "espeleologo_4"
+  },
+  "espeleologo_5": {
+    "x": -220,
+    "y": 32,
+    "definition": "espeleologo_5"
+  },
+  "espeleologo_6": {
+    "x": -257,
+    "y": 37,
+    "definition": "espeleologo_6"
+  },
+  "espeleologo_7": {
+    "x": -295,
+    "y": 42,
+    "definition": "espeleologo_7"
+  },
+  "espeleologo_8": {
+    "x": -333,
+    "y": 48,
+    "definition": "espeleologo_8"
+  },
+  "espeleologo_9": {
+    "x": -370,
+    "y": 53,
+    "definition": "espeleologo_9"
+  },
+  "espeleologo_10": {
+    "x": -408,
+    "y": 59,
+    "definition": "espeleologo_10"
+  },
+  "naviero_1": {
+    "x": -64,
+    "y": -29,
+    "definition": "naviero_1"
+  },
+  "naviero_2": {
+    "x": -98,
+    "y": -45,
+    "definition": "naviero_2"
+  },
+  "naviero_3": {
+    "x": -133,
+    "y": -61,
+    "definition": "naviero_3"
+  },
+  "naviero_4": {
+    "x": -167,
+    "y": -76,
+    "definition": "naviero_4"
+  },
+  "naviero_5": {
+    "x": -202,
+    "y": -92,
+    "definition": "naviero_5"
+  },
+  "naviero_6": {
+    "x": -237,
+    "y": -108,
+    "definition": "naviero_6"
+  },
+  "naviero_7": {
+    "x": -271,
+    "y": -124,
+    "definition": "naviero_7"
+  },
+  "naviero_8": {
+    "x": -306,
+    "y": -140,
+    "definition": "naviero_8"
+  },
+  "naviero_9": {
+    "x": -340,
+    "y": -155,
+    "definition": "naviero_9"
+  },
+  "naviero_10": {
+    "x": -375,
+    "y": -171,
+    "definition": "naviero_10"
+  },
+  "escultor_1": {
+    "x": -38,
+    "y": -59,
+    "definition": "escultor_1"
+  },
+  "escultor_2": {
+    "x": -58,
+    "y": -91,
+    "definition": "escultor_2"
+  },
+  "escultor_3": {
+    "x": -79,
+    "y": -123,
+    "definition": "escultor_3"
+  },
+  "escultor_4": {
+    "x": -99,
+    "y": -155,
+    "definition": "escultor_4"
+  },
+  "escultor_5": {
+    "x": -120,
+    "y": -187,
+    "definition": "escultor_5"
+  },
+  "escultor_6": {
+    "x": -141,
+    "y": -219,
+    "definition": "escultor_6"
+  },
+  "escultor_7": {
+    "x": -161,
+    "y": -251,
+    "definition": "escultor_7"
+  },
+  "escultor_8": {
+    "x": -182,
+    "y": -283,
+    "definition": "escultor_8"
+  },
+  "escultor_9": {
+    "x": -202,
+    "y": -315,
+    "definition": "escultor_9"
+  },
+  "escultor_10": {
+    "x": -223,
+    "y": -347,
+    "definition": "escultor_10"
+  }
+}

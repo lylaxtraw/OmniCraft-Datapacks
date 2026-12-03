@@ -1,0 +1,22 @@
+tellraw @s [{"text": "── Encantador · nivel ", "color": "gold"}, {"score": {"name": "@s", "objective": "sub_encantador"}, "color": "yellow"}, {"text": " ──", "color": "gold"}]
+tellraw @s {"text": "[← Pestañas de perks]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 1"}, "hoverEvent": {"action": "show_text", "contents": "Volver al selector de pestañas"}}
+execute if score @s sub_encantador matches 1.. run tellraw @s {"text": "Nv 1: Fortuna +5% (reemplaza la devolución de lapislázuli)", "color": "green"}
+execute unless score @s sub_encantador matches 1.. run tellraw @s {"text": "Nv 1: ???", "color": "dark_gray"}
+execute if score @s sub_encantador matches 2.. run tellraw @s [{"text": "Nv 2: Kit pequeño: lapislázuli y libros ", "color": "green"}, {"text": "[Usar · 3 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 3702"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_encantador matches 2.. run tellraw @s {"text": "Nv 2: ???", "color": "dark_gray"}
+execute if score @s sub_encantador matches 3.. run tellraw @s [{"text": "Nv 3: Absorción 30 s ", "color": "green"}, {"text": "[Usar · 3 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 3703"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_encantador matches 3.. run tellraw @s {"text": "Nv 3: ???", "color": "dark_gray"}
+execute if score @s sub_encantador matches 4.. run tellraw @s [{"text": "Nv 4: Absorción 60 s ", "color": "green"}, {"text": "[Usar · 6 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 3704"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_encantador matches 4.. run tellraw @s {"text": "Nv 4: ???", "color": "dark_gray"}
+execute if score @s sub_encantador matches 5.. run tellraw @s [{"text": "Nv 5: Kit mediano: lapislázuli, libros y fichas de encantamiento (Token Enchanter, por verificar) ", "color": "green"}, {"text": "[Usar · 6 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 3705"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_encantador matches 5.. run tellraw @s {"text": "Nv 5: ???", "color": "dark_gray"}
+execute if score @s sub_encantador matches 6.. run tellraw @s {"text": "Nv 6: Fortuna +10%", "color": "green"}
+execute unless score @s sub_encantador matches 6.. run tellraw @s {"text": "Nv 6: ???", "color": "dark_gray"}
+execute if score @s sub_encantador matches 7.. run tellraw @s [{"text": "Nv 7: Kit grande con un ítem raro: lapislázuli y una ficha rara (por verificar) ", "color": "green"}, {"text": "[Usar · 12 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 3707"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_encantador matches 7.. run tellraw @s {"text": "Nv 7: ???", "color": "dark_gray"}
+execute if score @s sub_encantador matches 8.. run tellraw @s {"text": "Nv 8: Fortuna +15% y experiencia general +5%", "color": "green"}
+execute unless score @s sub_encantador matches 8.. run tellraw @s {"text": "Nv 8: ???", "color": "dark_gray"}
+execute if score @s sub_encantador matches 9.. run tellraw @s [{"text": "Nv 9: Absorción y resistencia 120 s ", "color": "green"}, {"text": "[Usar · 12 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 3709"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_encantador matches 9.. run tellraw @s {"text": "Nv 9: ???", "color": "dark_gray"}
+execute if score @s sub_encantador matches 10.. run tellraw @s [{"text": "Nv 10: Fortuna +20%, efecto de 180 s y kit final", "color": "green"}, {"text": "[Usar · 24 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 3710"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_encantador matches 10.. run tellraw @s {"text": "Nv 10: ???", "color": "dark_gray"}

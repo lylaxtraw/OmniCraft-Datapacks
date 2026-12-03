@@ -1,0 +1,22 @@
+tellraw @s [{"text": "── Decorador · nivel ", "color": "gold"}, {"score": {"name": "@s", "objective": "sub_decorador"}, "color": "yellow"}, {"text": " ──", "color": "gold"}]
+tellraw @s {"text": "[← Pestañas de perks]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 1"}, "hoverEvent": {"action": "show_text", "contents": "Volver al selector de pestañas"}}
+execute if score @s sub_decorador matches 1.. run tellraw @s [{"text": "Nv 1: Caída lenta y salto mejorado 30 s ", "color": "green"}, {"text": "[Usar · 3 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 201"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_decorador matches 1.. run tellraw @s {"text": "Nv 1: ???", "color": "dark_gray"}
+execute if score @s sub_decorador matches 2.. run tellraw @s [{"text": "Nv 2: Kit pequeño: flores y tintes ", "color": "green"}, {"text": "[Usar · 3 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 202"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_decorador matches 2.. run tellraw @s {"text": "Nv 2: ???", "color": "dark_gray"}
+execute if score @s sub_decorador matches 3.. run tellraw @s {"text": "Nv 3: Fortuna +5% (equivalente a menor consumo al colocar bloques)", "color": "green"}
+execute unless score @s sub_decorador matches 3.. run tellraw @s {"text": "Nv 3: ???", "color": "dark_gray"}
+execute if score @s sub_decorador matches 4.. run tellraw @s {"text": "Nv 4: Fortuna +10% (equivalente al extra de crafteo)", "color": "green"}
+execute unless score @s sub_decorador matches 4.. run tellraw @s {"text": "Nv 4: ???", "color": "dark_gray"}
+execute if score @s sub_decorador matches 5.. run tellraw @s [{"text": "Nv 5: Caída lenta y salto mejorado 60 s ", "color": "green"}, {"text": "[Usar · 6 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 205"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_decorador matches 5.. run tellraw @s {"text": "Nv 5: ???", "color": "dark_gray"}
+execute if score @s sub_decorador matches 6.. run tellraw @s [{"text": "Nv 6: Kit mediano: bloques decorativos y tintes ", "color": "green"}, {"text": "[Usar · 6 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 206"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_decorador matches 6.. run tellraw @s {"text": "Nv 6: ???", "color": "dark_gray"}
+execute if score @s sub_decorador matches 7.. run tellraw @s [{"text": "Nv 7: Kit grande con un ítem raro: bloques decorativos y un tinte raro ", "color": "green"}, {"text": "[Usar · 12 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 207"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_decorador matches 7.. run tellraw @s {"text": "Nv 7: ???", "color": "dark_gray"}
+execute if score @s sub_decorador matches 8.. run tellraw @s [{"text": "Nv 8: Caída lenta y salto mejorado 120 s ", "color": "green"}, {"text": "[Usar · 12 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 208"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_decorador matches 8.. run tellraw @s {"text": "Nv 8: ???", "color": "dark_gray"}
+execute if score @s sub_decorador matches 9.. run tellraw @s {"text": "Nv 9: Fortuna +15% (bono general de botín)", "color": "green"}
+execute unless score @s sub_decorador matches 9.. run tellraw @s {"text": "Nv 9: ???", "color": "dark_gray"}
+execute if score @s sub_decorador matches 10.. run tellraw @s [{"text": "Nv 10: Fortuna +20%, efecto de 180 s y kit final de bloques decorativos", "color": "green"}, {"text": "[Usar · 24 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 210"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_decorador matches 10.. run tellraw @s {"text": "Nv 10: ???", "color": "dark_gray"}

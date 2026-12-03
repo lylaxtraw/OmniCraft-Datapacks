@@ -1,0 +1,12 @@
+{
+  "unlocked_by_default": false,
+  "exclusive_root": false,
+  "title": "Clase Luchador",
+  "icon": {
+    "type": "item",
+    "data": {
+      "item": "iron_sword"
+    }
+  },
+  "background": "textures/gui/advancements/backgrounds/nether.png"
+}

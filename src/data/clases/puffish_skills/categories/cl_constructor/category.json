@@ -1,0 +1,12 @@
+{
+  "unlocked_by_default": false,
+  "exclusive_root": false,
+  "title": "Clase Constructor",
+  "icon": {
+    "type": "item",
+    "data": {
+      "item": "bricks"
+    }
+  },
+  "background": "textures/gui/advancements/backgrounds/stone.png"
+}

@@ -1,0 +1,22 @@
+tellraw @s [{"text": "── Game master · nivel ", "color": "gold"}, {"score": {"name": "@s", "objective": "sub_game_master"}, "color": "yellow"}, {"text": " ──", "color": "gold"}]
+tellraw @s {"text": "[← Pestañas de perks]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 1"}, "hoverEvent": {"action": "show_text", "contents": "Volver al selector de pestañas"}}
+execute if score @s sub_game_master matches 1.. run tellraw @s [{"text": "Nv 1: Visión nocturna en área para jugadores cercanos 30 s ", "color": "green"}, {"text": "[Usar · 3 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 3001"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_game_master matches 1.. run tellraw @s {"text": "Nv 1: ???", "color": "dark_gray"}
+execute if score @s sub_game_master matches 2.. run tellraw @s [{"text": "Nv 2: Kit pequeño: etiquetas de nombre y papel ", "color": "green"}, {"text": "[Usar · 3 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 3002"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_game_master matches 2.. run tellraw @s {"text": "Nv 2: ???", "color": "dark_gray"}
+execute if score @s sub_game_master matches 3.. run tellraw @s {"text": "Nv 3: Curación +5% (reemplaza la duración de pociones)", "color": "green"}
+execute unless score @s sub_game_master matches 3.. run tellraw @s {"text": "Nv 3: ???", "color": "dark_gray"}
+execute if score @s sub_game_master matches 4.. run tellraw @s {"text": "Nv 4: Curación +10%", "color": "green"}
+execute unless score @s sub_game_master matches 4.. run tellraw @s {"text": "Nv 4: ???", "color": "dark_gray"}
+execute if score @s sub_game_master matches 5.. run tellraw @s [{"text": "Nv 5: Kit mediano: etiquetas de nombre, pergaminos y comida ", "color": "green"}, {"text": "[Usar · 6 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 3005"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_game_master matches 5.. run tellraw @s {"text": "Nv 5: ???", "color": "dark_gray"}
+execute if score @s sub_game_master matches 6.. run tellraw @s [{"text": "Nv 6: Resplandor en área para jugadores cercanos 60 s ", "color": "green"}, {"text": "[Usar · 6 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 3006"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_game_master matches 6.. run tellraw @s {"text": "Nv 6: ???", "color": "dark_gray"}
+execute if score @s sub_game_master matches 7.. run tellraw @s [{"text": "Nv 7: Etiquetas y Pase de evento temático; no concede permisos automáticos ", "color": "green"}, {"text": "[Usar · 12 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 3007"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_game_master matches 7.. run tellraw @s {"text": "Nv 7: ???", "color": "dark_gray"}
+execute if score @s sub_game_master matches 8.. run tellraw @s {"text": "Nv 8: Curación +15%", "color": "green"}
+execute unless score @s sub_game_master matches 8.. run tellraw @s {"text": "Nv 8: ???", "color": "dark_gray"}
+execute if score @s sub_game_master matches 9.. run tellraw @s [{"text": "Nv 9: Visión nocturna y caída lenta en área 120 s ", "color": "green"}, {"text": "[Usar · 12 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 3009"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_game_master matches 9.. run tellraw @s {"text": "Nv 9: ???", "color": "dark_gray"}
+execute if score @s sub_game_master matches 10.. run tellraw @s [{"text": "Nv 10: Curación +20%, efecto de área y kit final", "color": "green"}, {"text": "[Usar · 24 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 3010"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_game_master matches 10.. run tellraw @s {"text": "Nv 10: ???", "color": "dark_gray"}

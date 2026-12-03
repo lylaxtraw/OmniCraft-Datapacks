@@ -1,0 +1,12 @@
+tag @s add clases_sync
+tag @s add cl_casual
+puffish_skills category unlock @s clases:cl_casual
+puffish_skills skills reset @s clases:cl_casual
+scoreboard players set @s cl_casual 0
+puffish_skills points set @s clases:cl_casual 6
+puffish_skills skills unlock @s clases:cl_casual nivel_1
+puffish_skills skills unlock @s clases:cl_casual nivel_2
+puffish_skills skills unlock @s clases:cl_casual nivel_3
+scoreboard players set @s cl_casual 3
+function clases:general/recalcular_jugador
+tag @s remove clases_sync

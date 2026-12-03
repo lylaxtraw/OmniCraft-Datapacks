@@ -4,9 +4,10 @@ Datapack de clases para Minecraft Java 1.20.1 con Forge y Pufferfish's Skills.
 
 ## Entrega
 
-- `custom.zip` es el único ZIP de entrega y se instala en `world/datapacks/` sin extraer.
-- `custom/` es una copia de trabajo local, no es la entrega ni se publica en este repositorio.
-- La documentación y la checklist mantenida están en [`docs/`](docs/).
-- Las pruebas públicas de estructura y contenido están en [`tests/`](tests/); el workflow las ejecuta en cada push y pull request.
+- El código del datapack está en `src/` (`pack.mcmeta` y `data/`).
+- `python3 tools/build.py` genera `custom.zip`; se instala en `world/datapacks/` sin extraer.
+- Las versiones publicadas están en la sección Releases del repositorio.
+- La documentación y la checklist están en [`docs/`](docs/).
+- El workflow construye el ZIP y ejecuta las pruebas de [`tests/`](tests/) en `main` y en cada pull request.
 
-Las pruebas automatizadas validan el ZIP y sus datos, pero no sustituyen una prueba en Minecraft/Aternos. Consulta [`docs/checklist.md`](docs/checklist.md) antes de promover una actualización.
+Las pruebas automatizadas no sustituyen una prueba en Minecraft/Aternos. Consulta [`docs/checklist.md`](docs/checklist.md) antes de publicar una versión.

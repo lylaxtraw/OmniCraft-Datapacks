@@ -1,0 +1,2158 @@
+{
+  "hub": {
+    "x": 0,
+    "y": 0,
+    "definition": "hub",
+    "root": true
+  },
+  "clase_1": {
+    "x": 0,
+    "y": -270,
+    "definition": "clase_1"
+  },
+  "clase_2": {
+    "x": 0,
+    "y": -308,
+    "definition": "clase_2"
+  },
+  "clase_3": {
+    "x": 0,
+    "y": -346,
+    "definition": "clase_3"
+  },
+  "clase_4": {
+    "x": 0,
+    "y": -384,
+    "definition": "clase_4"
+  },
+  "clase_5": {
+    "x": 0,
+    "y": -422,
+    "definition": "clase_5"
+  },
+  "clase_6": {
+    "x": 0,
+    "y": -460,
+    "definition": "clase_6"
+  },
+  "clase_7": {
+    "x": 0,
+    "y": -498,
+    "definition": "clase_7"
+  },
+  "clase_8": {
+    "x": 0,
+    "y": -536,
+    "definition": "clase_8"
+  },
+  "clase_9": {
+    "x": 0,
+    "y": -574,
+    "definition": "clase_9"
+  },
+  "clase_10": {
+    "x": 0,
+    "y": -612,
+    "definition": "clase_10"
+  },
+  "clase_11": {
+    "x": 0,
+    "y": -650,
+    "definition": "clase_11"
+  },
+  "clase_12": {
+    "x": 0,
+    "y": -688,
+    "definition": "clase_12"
+  },
+  "clase_13": {
+    "x": 0,
+    "y": -726,
+    "definition": "clase_13"
+  },
+  "clase_14": {
+    "x": 0,
+    "y": -764,
+    "definition": "clase_14"
+  },
+  "clase_15": {
+    "x": 0,
+    "y": -802,
+    "definition": "clase_15"
+  },
+  "clase_16": {
+    "x": 0,
+    "y": -840,
+    "definition": "clase_16"
+  },
+  "clase_17": {
+    "x": 0,
+    "y": -878,
+    "definition": "clase_17"
+  },
+  "clase_18": {
+    "x": 0,
+    "y": -916,
+    "definition": "clase_18"
+  },
+  "clase_19": {
+    "x": 0,
+    "y": -954,
+    "definition": "clase_19"
+  },
+  "clase_20": {
+    "x": 0,
+    "y": -992,
+    "definition": "clase_20"
+  },
+  "clase_21": {
+    "x": 0,
+    "y": -1030,
+    "definition": "clase_21"
+  },
+  "clase_22": {
+    "x": 0,
+    "y": -1068,
+    "definition": "clase_22"
+  },
+  "clase_23": {
+    "x": 0,
+    "y": -1106,
+    "definition": "clase_23"
+  },
+  "clase_24": {
+    "x": 0,
+    "y": -1144,
+    "definition": "clase_24"
+  },
+  "clase_25": {
+    "x": 0,
+    "y": -1182,
+    "definition": "clase_25"
+  },
+  "clase_26": {
+    "x": 0,
+    "y": -1220,
+    "definition": "clase_26"
+  },
+  "clase_27": {
+    "x": 0,
+    "y": -1258,
+    "definition": "clase_27"
+  },
+  "clase_28": {
+    "x": 0,
+    "y": -1296,
+    "definition": "clase_28"
+  },
+  "clase_29": {
+    "x": 0,
+    "y": -1334,
+    "definition": "clase_29"
+  },
+  "clase_30": {
+    "x": 0,
+    "y": -1372,
+    "definition": "clase_30"
+  },
+  "clase_31": {
+    "x": 0,
+    "y": -1410,
+    "definition": "clase_31"
+  },
+  "clase_32": {
+    "x": 0,
+    "y": -1448,
+    "definition": "clase_32"
+  },
+  "clase_33": {
+    "x": 0,
+    "y": -1486,
+    "definition": "clase_33"
+  },
+  "clase_34": {
+    "x": 0,
+    "y": -1524,
+    "definition": "clase_34"
+  },
+  "clase_35": {
+    "x": 0,
+    "y": -1562,
+    "definition": "clase_35"
+  },
+  "clase_36": {
+    "x": 0,
+    "y": -1600,
+    "definition": "clase_36"
+  },
+  "clase_37": {
+    "x": 0,
+    "y": -1638,
+    "definition": "clase_37"
+  },
+  "clase_38": {
+    "x": 0,
+    "y": -1676,
+    "definition": "clase_38"
+  },
+  "clase_39": {
+    "x": 0,
+    "y": -1714,
+    "definition": "clase_39"
+  },
+  "clase_40": {
+    "x": 0,
+    "y": -1752,
+    "definition": "clase_40"
+  },
+  "minero_1": {
+    "x": 42,
+    "y": -267,
+    "definition": "minero_1"
+  },
+  "minero_2": {
+    "x": 48,
+    "y": -304,
+    "definition": "minero_2"
+  },
+  "minero_3": {
+    "x": 54,
+    "y": -342,
+    "definition": "minero_3"
+  },
+  "minero_4": {
+    "x": 60,
+    "y": -379,
+    "definition": "minero_4"
+  },
+  "minero_5": {
+    "x": 66,
+    "y": -417,
+    "definition": "minero_5"
+  },
+  "minero_6": {
+    "x": 72,
+    "y": -454,
+    "definition": "minero_6"
+  },
+  "minero_7": {
+    "x": 78,
+    "y": -492,
+    "definition": "minero_7"
+  },
+  "minero_8": {
+    "x": 84,
+    "y": -529,
+    "definition": "minero_8"
+  },
+  "minero_9": {
+    "x": 90,
+    "y": -567,
+    "definition": "minero_9"
+  },
+  "minero_10": {
+    "x": 96,
+    "y": -604,
+    "definition": "minero_10"
+  },
+  "decorador_1": {
+    "x": 83,
+    "y": -257,
+    "definition": "decorador_1"
+  },
+  "decorador_2": {
+    "x": 95,
+    "y": -293,
+    "definition": "decorador_2"
+  },
+  "decorador_3": {
+    "x": 107,
+    "y": -329,
+    "definition": "decorador_3"
+  },
+  "decorador_4": {
+    "x": 119,
+    "y": -365,
+    "definition": "decorador_4"
+  },
+  "decorador_5": {
+    "x": 130,
+    "y": -401,
+    "definition": "decorador_5"
+  },
+  "decorador_6": {
+    "x": 142,
+    "y": -437,
+    "definition": "decorador_6"
+  },
+  "decorador_7": {
+    "x": 154,
+    "y": -474,
+    "definition": "decorador_7"
+  },
+  "decorador_8": {
+    "x": 166,
+    "y": -510,
+    "definition": "decorador_8"
+  },
+  "decorador_9": {
+    "x": 177,
+    "y": -546,
+    "definition": "decorador_9"
+  },
+  "decorador_10": {
+    "x": 189,
+    "y": -582,
+    "definition": "decorador_10"
+  },
+  "builder_1": {
+    "x": 123,
+    "y": -241,
+    "definition": "builder_1"
+  },
+  "builder_2": {
+    "x": 140,
+    "y": -274,
+    "definition": "builder_2"
+  },
+  "builder_3": {
+    "x": 157,
+    "y": -308,
+    "definition": "builder_3"
+  },
+  "builder_4": {
+    "x": 174,
+    "y": -342,
+    "definition": "builder_4"
+  },
+  "builder_5": {
+    "x": 192,
+    "y": -376,
+    "definition": "builder_5"
+  },
+  "builder_6": {
+    "x": 209,
+    "y": -410,
+    "definition": "builder_6"
+  },
+  "builder_7": {
+    "x": 226,
+    "y": -444,
+    "definition": "builder_7"
+  },
+  "builder_8": {
+    "x": 243,
+    "y": -478,
+    "definition": "builder_8"
+  },
+  "builder_9": {
+    "x": 261,
+    "y": -511,
+    "definition": "builder_9"
+  },
+  "builder_10": {
+    "x": 278,
+    "y": -545,
+    "definition": "builder_10"
+  },
+  "paisajista_1": {
+    "x": 159,
+    "y": -218,
+    "definition": "paisajista_1"
+  },
+  "paisajista_2": {
+    "x": 181,
+    "y": -249,
+    "definition": "paisajista_2"
+  },
+  "paisajista_3": {
+    "x": 203,
+    "y": -280,
+    "definition": "paisajista_3"
+  },
+  "paisajista_4": {
+    "x": 226,
+    "y": -311,
+    "definition": "paisajista_4"
+  },
+  "paisajista_5": {
+    "x": 248,
+    "y": -341,
+    "definition": "paisajista_5"
+  },
+  "paisajista_6": {
+    "x": 270,
+    "y": -372,
+    "definition": "paisajista_6"
+  },
+  "paisajista_7": {
+    "x": 293,
+    "y": -403,
+    "definition": "paisajista_7"
+  },
+  "paisajista_8": {
+    "x": 315,
+    "y": -434,
+    "definition": "paisajista_8"
+  },
+  "paisajista_9": {
+    "x": 337,
+    "y": -464,
+    "definition": "paisajista_9"
+  },
+  "paisajista_10": {
+    "x": 360,
+    "y": -495,
+    "definition": "paisajista_10"
+  },
+  "arquitecto_medieval_1": {
+    "x": 191,
+    "y": -191,
+    "definition": "arquitecto_medieval_1"
+  },
+  "arquitecto_medieval_2": {
+    "x": 218,
+    "y": -218,
+    "definition": "arquitecto_medieval_2"
+  },
+  "arquitecto_medieval_3": {
+    "x": 245,
+    "y": -245,
+    "definition": "arquitecto_medieval_3"
+  },
+  "arquitecto_medieval_4": {
+    "x": 272,
+    "y": -272,
+    "definition": "arquitecto_medieval_4"
+  },
+  "arquitecto_medieval_5": {
+    "x": 298,
+    "y": -298,
+    "definition": "arquitecto_medieval_5"
+  },
+  "arquitecto_medieval_6": {
+    "x": 325,
+    "y": -325,
+    "definition": "arquitecto_medieval_6"
+  },
+  "arquitecto_medieval_7": {
+    "x": 352,
+    "y": -352,
+    "definition": "arquitecto_medieval_7"
+  },
+  "arquitecto_medieval_8": {
+    "x": 379,
+    "y": -379,
+    "definition": "arquitecto_medieval_8"
+  },
+  "arquitecto_medieval_9": {
+    "x": 406,
+    "y": -406,
+    "definition": "arquitecto_medieval_9"
+  },
+  "arquitecto_medieval_10": {
+    "x": 433,
+    "y": -433,
+    "definition": "arquitecto_medieval_10"
+  },
+  "ingeniero_civil_1": {
+    "x": 218,
+    "y": -159,
+    "definition": "ingeniero_civil_1"
+  },
+  "ingeniero_civil_2": {
+    "x": 249,
+    "y": -181,
+    "definition": "ingeniero_civil_2"
+  },
+  "ingeniero_civil_3": {
+    "x": 280,
+    "y": -203,
+    "definition": "ingeniero_civil_3"
+  },
+  "ingeniero_civil_4": {
+    "x": 311,
+    "y": -226,
+    "definition": "ingeniero_civil_4"
+  },
+  "ingeniero_civil_5": {
+    "x": 341,
+    "y": -248,
+    "definition": "ingeniero_civil_5"
+  },
+  "ingeniero_civil_6": {
+    "x": 372,
+    "y": -270,
+    "definition": "ingeniero_civil_6"
+  },
+  "ingeniero_civil_7": {
+    "x": 403,
+    "y": -293,
+    "definition": "ingeniero_civil_7"
+  },
+  "ingeniero_civil_8": {
+    "x": 434,
+    "y": -315,
+    "definition": "ingeniero_civil_8"
+  },
+  "ingeniero_civil_9": {
+    "x": 464,
+    "y": -337,
+    "definition": "ingeniero_civil_9"
+  },
+  "ingeniero_civil_10": {
+    "x": 495,
+    "y": -360,
+    "definition": "ingeniero_civil_10"
+  },
+  "aplanador_1": {
+    "x": 241,
+    "y": -123,
+    "definition": "aplanador_1"
+  },
+  "aplanador_2": {
+    "x": 274,
+    "y": -140,
+    "definition": "aplanador_2"
+  },
+  "aplanador_3": {
+    "x": 308,
+    "y": -157,
+    "definition": "aplanador_3"
+  },
+  "aplanador_4": {
+    "x": 342,
+    "y": -174,
+    "definition": "aplanador_4"
+  },
+  "aplanador_5": {
+    "x": 376,
+    "y": -192,
+    "definition": "aplanador_5"
+  },
+  "aplanador_6": {
+    "x": 410,
+    "y": -209,
+    "definition": "aplanador_6"
+  },
+  "aplanador_7": {
+    "x": 444,
+    "y": -226,
+    "definition": "aplanador_7"
+  },
+  "aplanador_8": {
+    "x": 478,
+    "y": -243,
+    "definition": "aplanador_8"
+  },
+  "aplanador_9": {
+    "x": 511,
+    "y": -261,
+    "definition": "aplanador_9"
+  },
+  "aplanador_10": {
+    "x": 545,
+    "y": -278,
+    "definition": "aplanador_10"
+  },
+  "espeleologo_1": {
+    "x": 257,
+    "y": -83,
+    "definition": "espeleologo_1"
+  },
+  "espeleologo_2": {
+    "x": 293,
+    "y": -95,
+    "definition": "espeleologo_2"
+  },
+  "espeleologo_3": {
+    "x": 329,
+    "y": -107,
+    "definition": "espeleologo_3"
+  },
+  "espeleologo_4": {
+    "x": 365,
+    "y": -119,
+    "definition": "espeleologo_4"
+  },
+  "espeleologo_5": {
+    "x": 401,
+    "y": -130,
+    "definition": "espeleologo_5"
+  },
+  "espeleologo_6": {
+    "x": 437,
+    "y": -142,
+    "definition": "espeleologo_6"
+  },
+  "espeleologo_7": {
+    "x": 474,
+    "y": -154,
+    "definition": "espeleologo_7"
+  },
+  "espeleologo_8": {
+    "x": 510,
+    "y": -166,
+    "definition": "espeleologo_8"
+  },
+  "espeleologo_9": {
+    "x": 546,
+    "y": -177,
+    "definition": "espeleologo_9"
+  },
+  "espeleologo_10": {
+    "x": 582,
+    "y": -189,
+    "definition": "espeleologo_10"
+  },
+  "naviero_1": {
+    "x": 267,
+    "y": -42,
+    "definition": "naviero_1"
+  },
+  "naviero_2": {
+    "x": 304,
+    "y": -48,
+    "definition": "naviero_2"
+  },
+  "naviero_3": {
+    "x": 342,
+    "y": -54,
+    "definition": "naviero_3"
+  },
+  "naviero_4": {
+    "x": 379,
+    "y": -60,
+    "definition": "naviero_4"
+  },
+  "naviero_5": {
+    "x": 417,
+    "y": -66,
+    "definition": "naviero_5"
+  },
+  "naviero_6": {
+    "x": 454,
+    "y": -72,
+    "definition": "naviero_6"
+  },
+  "naviero_7": {
+    "x": 492,
+    "y": -78,
+    "definition": "naviero_7"
+  },
+  "naviero_8": {
+    "x": 529,
+    "y": -84,
+    "definition": "naviero_8"
+  },
+  "naviero_9": {
+    "x": 567,
+    "y": -90,
+    "definition": "naviero_9"
+  },
+  "naviero_10": {
+    "x": 604,
+    "y": -96,
+    "definition": "naviero_10"
+  },
+  "escultor_1": {
+    "x": 270,
+    "y": 0,
+    "definition": "escultor_1"
+  },
+  "escultor_2": {
+    "x": 308,
+    "y": 0,
+    "definition": "escultor_2"
+  },
+  "escultor_3": {
+    "x": 346,
+    "y": 0,
+    "definition": "escultor_3"
+  },
+  "escultor_4": {
+    "x": 384,
+    "y": 0,
+    "definition": "escultor_4"
+  },
+  "escultor_5": {
+    "x": 422,
+    "y": 0,
+    "definition": "escultor_5"
+  },
+  "escultor_6": {
+    "x": 460,
+    "y": 0,
+    "definition": "escultor_6"
+  },
+  "escultor_7": {
+    "x": 498,
+    "y": 0,
+    "definition": "escultor_7"
+  },
+  "escultor_8": {
+    "x": 536,
+    "y": 0,
+    "definition": "escultor_8"
+  },
+  "escultor_9": {
+    "x": 574,
+    "y": 0,
+    "definition": "escultor_9"
+  },
+  "escultor_10": {
+    "x": 612,
+    "y": 0,
+    "definition": "escultor_10"
+  },
+  "pvp_1": {
+    "x": 267,
+    "y": 42,
+    "definition": "pvp_1"
+  },
+  "pvp_2": {
+    "x": 304,
+    "y": 48,
+    "definition": "pvp_2"
+  },
+  "pvp_3": {
+    "x": 342,
+    "y": 54,
+    "definition": "pvp_3"
+  },
+  "pvp_4": {
+    "x": 379,
+    "y": 60,
+    "definition": "pvp_4"
+  },
+  "pvp_5": {
+    "x": 417,
+    "y": 66,
+    "definition": "pvp_5"
+  },
+  "pvp_6": {
+    "x": 454,
+    "y": 72,
+    "definition": "pvp_6"
+  },
+  "pvp_7": {
+    "x": 492,
+    "y": 78,
+    "definition": "pvp_7"
+  },
+  "pvp_8": {
+    "x": 529,
+    "y": 84,
+    "definition": "pvp_8"
+  },
+  "pvp_9": {
+    "x": 567,
+    "y": 90,
+    "definition": "pvp_9"
+  },
+  "pvp_10": {
+    "x": 604,
+    "y": 96,
+    "definition": "pvp_10"
+  },
+  "pve_1": {
+    "x": 257,
+    "y": 83,
+    "definition": "pve_1"
+  },
+  "pve_2": {
+    "x": 293,
+    "y": 95,
+    "definition": "pve_2"
+  },
+  "pve_3": {
+    "x": 329,
+    "y": 107,
+    "definition": "pve_3"
+  },
+  "pve_4": {
+    "x": 365,
+    "y": 119,
+    "definition": "pve_4"
+  },
+  "pve_5": {
+    "x": 401,
+    "y": 130,
+    "definition": "pve_5"
+  },
+  "pve_6": {
+    "x": 437,
+    "y": 142,
+    "definition": "pve_6"
+  },
+  "pve_7": {
+    "x": 474,
+    "y": 154,
+    "definition": "pve_7"
+  },
+  "pve_8": {
+    "x": 510,
+    "y": 166,
+    "definition": "pve_8"
+  },
+  "pve_9": {
+    "x": 546,
+    "y": 177,
+    "definition": "pve_9"
+  },
+  "pve_10": {
+    "x": 582,
+    "y": 189,
+    "definition": "pve_10"
+  },
+  "tanque_1": {
+    "x": 241,
+    "y": 123,
+    "definition": "tanque_1"
+  },
+  "tanque_2": {
+    "x": 274,
+    "y": 140,
+    "definition": "tanque_2"
+  },
+  "tanque_3": {
+    "x": 308,
+    "y": 157,
+    "definition": "tanque_3"
+  },
+  "tanque_4": {
+    "x": 342,
+    "y": 174,
+    "definition": "tanque_4"
+  },
+  "tanque_5": {
+    "x": 376,
+    "y": 192,
+    "definition": "tanque_5"
+  },
+  "tanque_6": {
+    "x": 410,
+    "y": 209,
+    "definition": "tanque_6"
+  },
+  "tanque_7": {
+    "x": 444,
+    "y": 226,
+    "definition": "tanque_7"
+  },
+  "tanque_8": {
+    "x": 478,
+    "y": 243,
+    "definition": "tanque_8"
+  },
+  "tanque_9": {
+    "x": 511,
+    "y": 261,
+    "definition": "tanque_9"
+  },
+  "tanque_10": {
+    "x": 545,
+    "y": 278,
+    "definition": "tanque_10"
+  },
+  "healer_1": {
+    "x": 218,
+    "y": 159,
+    "definition": "healer_1"
+  },
+  "healer_2": {
+    "x": 249,
+    "y": 181,
+    "definition": "healer_2"
+  },
+  "healer_3": {
+    "x": 280,
+    "y": 203,
+    "definition": "healer_3"
+  },
+  "healer_4": {
+    "x": 311,
+    "y": 226,
+    "definition": "healer_4"
+  },
+  "healer_5": {
+    "x": 341,
+    "y": 248,
+    "definition": "healer_5"
+  },
+  "healer_6": {
+    "x": 372,
+    "y": 270,
+    "definition": "healer_6"
+  },
+  "healer_7": {
+    "x": 403,
+    "y": 293,
+    "definition": "healer_7"
+  },
+  "healer_8": {
+    "x": 434,
+    "y": 315,
+    "definition": "healer_8"
+  },
+  "healer_9": {
+    "x": 464,
+    "y": 337,
+    "definition": "healer_9"
+  },
+  "healer_10": {
+    "x": 495,
+    "y": 360,
+    "definition": "healer_10"
+  },
+  "arquero_1": {
+    "x": 191,
+    "y": 191,
+    "definition": "arquero_1"
+  },
+  "arquero_2": {
+    "x": 218,
+    "y": 218,
+    "definition": "arquero_2"
+  },
+  "arquero_3": {
+    "x": 245,
+    "y": 245,
+    "definition": "arquero_3"
+  },
+  "arquero_4": {
+    "x": 272,
+    "y": 272,
+    "definition": "arquero_4"
+  },
+  "arquero_5": {
+    "x": 298,
+    "y": 298,
+    "definition": "arquero_5"
+  },
+  "arquero_6": {
+    "x": 325,
+    "y": 325,
+    "definition": "arquero_6"
+  },
+  "arquero_7": {
+    "x": 352,
+    "y": 352,
+    "definition": "arquero_7"
+  },
+  "arquero_8": {
+    "x": 379,
+    "y": 379,
+    "definition": "arquero_8"
+  },
+  "arquero_9": {
+    "x": 406,
+    "y": 406,
+    "definition": "arquero_9"
+  },
+  "arquero_10": {
+    "x": 433,
+    "y": 433,
+    "definition": "arquero_10"
+  },
+  "mago_batalla_1": {
+    "x": 159,
+    "y": 218,
+    "definition": "mago_batalla_1"
+  },
+  "mago_batalla_2": {
+    "x": 181,
+    "y": 249,
+    "definition": "mago_batalla_2"
+  },
+  "mago_batalla_3": {
+    "x": 203,
+    "y": 280,
+    "definition": "mago_batalla_3"
+  },
+  "mago_batalla_4": {
+    "x": 226,
+    "y": 311,
+    "definition": "mago_batalla_4"
+  },
+  "mago_batalla_5": {
+    "x": 248,
+    "y": 341,
+    "definition": "mago_batalla_5"
+  },
+  "mago_batalla_6": {
+    "x": 270,
+    "y": 372,
+    "definition": "mago_batalla_6"
+  },
+  "mago_batalla_7": {
+    "x": 293,
+    "y": 403,
+    "definition": "mago_batalla_7"
+  },
+  "mago_batalla_8": {
+    "x": 315,
+    "y": 434,
+    "definition": "mago_batalla_8"
+  },
+  "mago_batalla_9": {
+    "x": 337,
+    "y": 464,
+    "definition": "mago_batalla_9"
+  },
+  "mago_batalla_10": {
+    "x": 360,
+    "y": 495,
+    "definition": "mago_batalla_10"
+  },
+  "asesino_1": {
+    "x": 123,
+    "y": 241,
+    "definition": "asesino_1"
+  },
+  "asesino_2": {
+    "x": 140,
+    "y": 274,
+    "definition": "asesino_2"
+  },
+  "asesino_3": {
+    "x": 157,
+    "y": 308,
+    "definition": "asesino_3"
+  },
+  "asesino_4": {
+    "x": 174,
+    "y": 342,
+    "definition": "asesino_4"
+  },
+  "asesino_5": {
+    "x": 192,
+    "y": 376,
+    "definition": "asesino_5"
+  },
+  "asesino_6": {
+    "x": 209,
+    "y": 410,
+    "definition": "asesino_6"
+  },
+  "asesino_7": {
+    "x": 226,
+    "y": 444,
+    "definition": "asesino_7"
+  },
+  "asesino_8": {
+    "x": 243,
+    "y": 478,
+    "definition": "asesino_8"
+  },
+  "asesino_9": {
+    "x": 261,
+    "y": 511,
+    "definition": "asesino_9"
+  },
+  "asesino_10": {
+    "x": 278,
+    "y": 545,
+    "definition": "asesino_10"
+  },
+  "domador_1": {
+    "x": 83,
+    "y": 257,
+    "definition": "domador_1"
+  },
+  "domador_2": {
+    "x": 95,
+    "y": 293,
+    "definition": "domador_2"
+  },
+  "domador_3": {
+    "x": 107,
+    "y": 329,
+    "definition": "domador_3"
+  },
+  "domador_4": {
+    "x": 119,
+    "y": 365,
+    "definition": "domador_4"
+  },
+  "domador_5": {
+    "x": 130,
+    "y": 401,
+    "definition": "domador_5"
+  },
+  "domador_6": {
+    "x": 142,
+    "y": 437,
+    "definition": "domador_6"
+  },
+  "domador_7": {
+    "x": 154,
+    "y": 474,
+    "definition": "domador_7"
+  },
+  "domador_8": {
+    "x": 166,
+    "y": 510,
+    "definition": "domador_8"
+  },
+  "domador_9": {
+    "x": 177,
+    "y": 546,
+    "definition": "domador_9"
+  },
+  "domador_10": {
+    "x": 189,
+    "y": 582,
+    "definition": "domador_10"
+  },
+  "cazador_jefes_1": {
+    "x": 42,
+    "y": 267,
+    "definition": "cazador_jefes_1"
+  },
+  "cazador_jefes_2": {
+    "x": 48,
+    "y": 304,
+    "definition": "cazador_jefes_2"
+  },
+  "cazador_jefes_3": {
+    "x": 54,
+    "y": 342,
+    "definition": "cazador_jefes_3"
+  },
+  "cazador_jefes_4": {
+    "x": 60,
+    "y": 379,
+    "definition": "cazador_jefes_4"
+  },
+  "cazador_jefes_5": {
+    "x": 66,
+    "y": 417,
+    "definition": "cazador_jefes_5"
+  },
+  "cazador_jefes_6": {
+    "x": 72,
+    "y": 454,
+    "definition": "cazador_jefes_6"
+  },
+  "cazador_jefes_7": {
+    "x": 78,
+    "y": 492,
+    "definition": "cazador_jefes_7"
+  },
+  "cazador_jefes_8": {
+    "x": 84,
+    "y": 529,
+    "definition": "cazador_jefes_8"
+  },
+  "cazador_jefes_9": {
+    "x": 90,
+    "y": 567,
+    "definition": "cazador_jefes_9"
+  },
+  "cazador_jefes_10": {
+    "x": 96,
+    "y": 604,
+    "definition": "cazador_jefes_10"
+  },
+  "comandante_1": {
+    "x": 0,
+    "y": 270,
+    "definition": "comandante_1"
+  },
+  "comandante_2": {
+    "x": 0,
+    "y": 308,
+    "definition": "comandante_2"
+  },
+  "comandante_3": {
+    "x": 0,
+    "y": 346,
+    "definition": "comandante_3"
+  },
+  "comandante_4": {
+    "x": 0,
+    "y": 384,
+    "definition": "comandante_4"
+  },
+  "comandante_5": {
+    "x": 0,
+    "y": 422,
+    "definition": "comandante_5"
+  },
+  "comandante_6": {
+    "x": 0,
+    "y": 460,
+    "definition": "comandante_6"
+  },
+  "comandante_7": {
+    "x": 0,
+    "y": 498,
+    "definition": "comandante_7"
+  },
+  "comandante_8": {
+    "x": 0,
+    "y": 536,
+    "definition": "comandante_8"
+  },
+  "comandante_9": {
+    "x": 0,
+    "y": 574,
+    "definition": "comandante_9"
+  },
+  "comandante_10": {
+    "x": 0,
+    "y": 612,
+    "definition": "comandante_10"
+  },
+  "herrero_1": {
+    "x": -42,
+    "y": 267,
+    "definition": "herrero_1"
+  },
+  "herrero_2": {
+    "x": -48,
+    "y": 304,
+    "definition": "herrero_2"
+  },
+  "herrero_3": {
+    "x": -54,
+    "y": 342,
+    "definition": "herrero_3"
+  },
+  "herrero_4": {
+    "x": -60,
+    "y": 379,
+    "definition": "herrero_4"
+  },
+  "herrero_5": {
+    "x": -66,
+    "y": 417,
+    "definition": "herrero_5"
+  },
+  "herrero_6": {
+    "x": -72,
+    "y": 454,
+    "definition": "herrero_6"
+  },
+  "herrero_7": {
+    "x": -78,
+    "y": 492,
+    "definition": "herrero_7"
+  },
+  "herrero_8": {
+    "x": -84,
+    "y": 529,
+    "definition": "herrero_8"
+  },
+  "herrero_9": {
+    "x": -90,
+    "y": 567,
+    "definition": "herrero_9"
+  },
+  "herrero_10": {
+    "x": -96,
+    "y": 604,
+    "definition": "herrero_10"
+  },
+  "lore_builder_1": {
+    "x": -83,
+    "y": 257,
+    "definition": "lore_builder_1"
+  },
+  "lore_builder_2": {
+    "x": -95,
+    "y": 293,
+    "definition": "lore_builder_2"
+  },
+  "lore_builder_3": {
+    "x": -107,
+    "y": 329,
+    "definition": "lore_builder_3"
+  },
+  "lore_builder_4": {
+    "x": -119,
+    "y": 365,
+    "definition": "lore_builder_4"
+  },
+  "lore_builder_5": {
+    "x": -130,
+    "y": 401,
+    "definition": "lore_builder_5"
+  },
+  "lore_builder_6": {
+    "x": -142,
+    "y": 437,
+    "definition": "lore_builder_6"
+  },
+  "lore_builder_7": {
+    "x": -154,
+    "y": 474,
+    "definition": "lore_builder_7"
+  },
+  "lore_builder_8": {
+    "x": -166,
+    "y": 510,
+    "definition": "lore_builder_8"
+  },
+  "lore_builder_9": {
+    "x": -177,
+    "y": 546,
+    "definition": "lore_builder_9"
+  },
+  "lore_builder_10": {
+    "x": -189,
+    "y": 582,
+    "definition": "lore_builder_10"
+  },
+  "roleplayer_1": {
+    "x": -123,
+    "y": 241,
+    "definition": "roleplayer_1"
+  },
+  "roleplayer_2": {
+    "x": -140,
+    "y": 274,
+    "definition": "roleplayer_2"
+  },
+  "roleplayer_3": {
+    "x": -157,
+    "y": 308,
+    "definition": "roleplayer_3"
+  },
+  "roleplayer_4": {
+    "x": -174,
+    "y": 342,
+    "definition": "roleplayer_4"
+  },
+  "roleplayer_5": {
+    "x": -192,
+    "y": 376,
+    "definition": "roleplayer_5"
+  },
+  "roleplayer_6": {
+    "x": -209,
+    "y": 410,
+    "definition": "roleplayer_6"
+  },
+  "roleplayer_7": {
+    "x": -226,
+    "y": 444,
+    "definition": "roleplayer_7"
+  },
+  "roleplayer_8": {
+    "x": -243,
+    "y": 478,
+    "definition": "roleplayer_8"
+  },
+  "roleplayer_9": {
+    "x": -261,
+    "y": 511,
+    "definition": "roleplayer_9"
+  },
+  "roleplayer_10": {
+    "x": -278,
+    "y": 545,
+    "definition": "roleplayer_10"
+  },
+  "storyteller_1": {
+    "x": -159,
+    "y": 218,
+    "definition": "storyteller_1"
+  },
+  "storyteller_2": {
+    "x": -181,
+    "y": 249,
+    "definition": "storyteller_2"
+  },
+  "storyteller_3": {
+    "x": -203,
+    "y": 280,
+    "definition": "storyteller_3"
+  },
+  "storyteller_4": {
+    "x": -226,
+    "y": 311,
+    "definition": "storyteller_4"
+  },
+  "storyteller_5": {
+    "x": -248,
+    "y": 341,
+    "definition": "storyteller_5"
+  },
+  "storyteller_6": {
+    "x": -270,
+    "y": 372,
+    "definition": "storyteller_6"
+  },
+  "storyteller_7": {
+    "x": -293,
+    "y": 403,
+    "definition": "storyteller_7"
+  },
+  "storyteller_8": {
+    "x": -315,
+    "y": 434,
+    "definition": "storyteller_8"
+  },
+  "storyteller_9": {
+    "x": -337,
+    "y": 464,
+    "definition": "storyteller_9"
+  },
+  "storyteller_10": {
+    "x": -360,
+    "y": 495,
+    "definition": "storyteller_10"
+  },
+  "bardo_1": {
+    "x": -191,
+    "y": 191,
+    "definition": "bardo_1"
+  },
+  "bardo_2": {
+    "x": -218,
+    "y": 218,
+    "definition": "bardo_2"
+  },
+  "bardo_3": {
+    "x": -245,
+    "y": 245,
+    "definition": "bardo_3"
+  },
+  "bardo_4": {
+    "x": -272,
+    "y": 272,
+    "definition": "bardo_4"
+  },
+  "bardo_5": {
+    "x": -298,
+    "y": 298,
+    "definition": "bardo_5"
+  },
+  "bardo_6": {
+    "x": -325,
+    "y": 325,
+    "definition": "bardo_6"
+  },
+  "bardo_7": {
+    "x": -352,
+    "y": 352,
+    "definition": "bardo_7"
+  },
+  "bardo_8": {
+    "x": -379,
+    "y": 379,
+    "definition": "bardo_8"
+  },
+  "bardo_9": {
+    "x": -406,
+    "y": 406,
+    "definition": "bardo_9"
+  },
+  "bardo_10": {
+    "x": -433,
+    "y": 433,
+    "definition": "bardo_10"
+  },
+  "cronista_1": {
+    "x": -218,
+    "y": 159,
+    "definition": "cronista_1"
+  },
+  "cronista_2": {
+    "x": -249,
+    "y": 181,
+    "definition": "cronista_2"
+  },
+  "cronista_3": {
+    "x": -280,
+    "y": 203,
+    "definition": "cronista_3"
+  },
+  "cronista_4": {
+    "x": -311,
+    "y": 226,
+    "definition": "cronista_4"
+  },
+  "cronista_5": {
+    "x": -341,
+    "y": 248,
+    "definition": "cronista_5"
+  },
+  "cronista_6": {
+    "x": -372,
+    "y": 270,
+    "definition": "cronista_6"
+  },
+  "cronista_7": {
+    "x": -403,
+    "y": 293,
+    "definition": "cronista_7"
+  },
+  "cronista_8": {
+    "x": -434,
+    "y": 315,
+    "definition": "cronista_8"
+  },
+  "cronista_9": {
+    "x": -464,
+    "y": 337,
+    "definition": "cronista_9"
+  },
+  "cronista_10": {
+    "x": -495,
+    "y": 360,
+    "definition": "cronista_10"
+  },
+  "mercader_1": {
+    "x": -241,
+    "y": 123,
+    "definition": "mercader_1"
+  },
+  "mercader_2": {
+    "x": -274,
+    "y": 140,
+    "definition": "mercader_2"
+  },
+  "mercader_3": {
+    "x": -308,
+    "y": 157,
+    "definition": "mercader_3"
+  },
+  "mercader_4": {
+    "x": -342,
+    "y": 174,
+    "definition": "mercader_4"
+  },
+  "mercader_5": {
+    "x": -376,
+    "y": 192,
+    "definition": "mercader_5"
+  },
+  "mercader_6": {
+    "x": -410,
+    "y": 209,
+    "definition": "mercader_6"
+  },
+  "mercader_7": {
+    "x": -444,
+    "y": 226,
+    "definition": "mercader_7"
+  },
+  "mercader_8": {
+    "x": -478,
+    "y": 243,
+    "definition": "mercader_8"
+  },
+  "mercader_9": {
+    "x": -511,
+    "y": 261,
+    "definition": "mercader_9"
+  },
+  "mercader_10": {
+    "x": -545,
+    "y": 278,
+    "definition": "mercader_10"
+  },
+  "lider_faccion_1": {
+    "x": -257,
+    "y": 83,
+    "definition": "lider_faccion_1"
+  },
+  "lider_faccion_2": {
+    "x": -293,
+    "y": 95,
+    "definition": "lider_faccion_2"
+  },
+  "lider_faccion_3": {
+    "x": -329,
+    "y": 107,
+    "definition": "lider_faccion_3"
+  },
+  "lider_faccion_4": {
+    "x": -365,
+    "y": 119,
+    "definition": "lider_faccion_4"
+  },
+  "lider_faccion_5": {
+    "x": -401,
+    "y": 130,
+    "definition": "lider_faccion_5"
+  },
+  "lider_faccion_6": {
+    "x": -437,
+    "y": 142,
+    "definition": "lider_faccion_6"
+  },
+  "lider_faccion_7": {
+    "x": -474,
+    "y": 154,
+    "definition": "lider_faccion_7"
+  },
+  "lider_faccion_8": {
+    "x": -510,
+    "y": 166,
+    "definition": "lider_faccion_8"
+  },
+  "lider_faccion_9": {
+    "x": -546,
+    "y": 177,
+    "definition": "lider_faccion_9"
+  },
+  "lider_faccion_10": {
+    "x": -582,
+    "y": 189,
+    "definition": "lider_faccion_10"
+  },
+  "investigador_1": {
+    "x": -267,
+    "y": 42,
+    "definition": "investigador_1"
+  },
+  "investigador_2": {
+    "x": -304,
+    "y": 48,
+    "definition": "investigador_2"
+  },
+  "investigador_3": {
+    "x": -342,
+    "y": 54,
+    "definition": "investigador_3"
+  },
+  "investigador_4": {
+    "x": -379,
+    "y": 60,
+    "definition": "investigador_4"
+  },
+  "investigador_5": {
+    "x": -417,
+    "y": 66,
+    "definition": "investigador_5"
+  },
+  "investigador_6": {
+    "x": -454,
+    "y": 72,
+    "definition": "investigador_6"
+  },
+  "investigador_7": {
+    "x": -492,
+    "y": 78,
+    "definition": "investigador_7"
+  },
+  "investigador_8": {
+    "x": -529,
+    "y": 84,
+    "definition": "investigador_8"
+  },
+  "investigador_9": {
+    "x": -567,
+    "y": 90,
+    "definition": "investigador_9"
+  },
+  "investigador_10": {
+    "x": -604,
+    "y": 96,
+    "definition": "investigador_10"
+  },
+  "game_master_1": {
+    "x": -270,
+    "y": 0,
+    "definition": "game_master_1"
+  },
+  "game_master_2": {
+    "x": -308,
+    "y": 0,
+    "definition": "game_master_2"
+  },
+  "game_master_3": {
+    "x": -346,
+    "y": 0,
+    "definition": "game_master_3"
+  },
+  "game_master_4": {
+    "x": -384,
+    "y": 0,
+    "definition": "game_master_4"
+  },
+  "game_master_5": {
+    "x": -422,
+    "y": 0,
+    "definition": "game_master_5"
+  },
+  "game_master_6": {
+    "x": -460,
+    "y": 0,
+    "definition": "game_master_6"
+  },
+  "game_master_7": {
+    "x": -498,
+    "y": 0,
+    "definition": "game_master_7"
+  },
+  "game_master_8": {
+    "x": -536,
+    "y": 0,
+    "definition": "game_master_8"
+  },
+  "game_master_9": {
+    "x": -574,
+    "y": 0,
+    "definition": "game_master_9"
+  },
+  "game_master_10": {
+    "x": -612,
+    "y": 0,
+    "definition": "game_master_10"
+  },
+  "cartografo_1": {
+    "x": -267,
+    "y": -42,
+    "definition": "cartografo_1"
+  },
+  "cartografo_2": {
+    "x": -304,
+    "y": -48,
+    "definition": "cartografo_2"
+  },
+  "cartografo_3": {
+    "x": -342,
+    "y": -54,
+    "definition": "cartografo_3"
+  },
+  "cartografo_4": {
+    "x": -379,
+    "y": -60,
+    "definition": "cartografo_4"
+  },
+  "cartografo_5": {
+    "x": -417,
+    "y": -66,
+    "definition": "cartografo_5"
+  },
+  "cartografo_6": {
+    "x": -454,
+    "y": -72,
+    "definition": "cartografo_6"
+  },
+  "cartografo_7": {
+    "x": -492,
+    "y": -78,
+    "definition": "cartografo_7"
+  },
+  "cartografo_8": {
+    "x": -529,
+    "y": -84,
+    "definition": "cartografo_8"
+  },
+  "cartografo_9": {
+    "x": -567,
+    "y": -90,
+    "definition": "cartografo_9"
+  },
+  "cartografo_10": {
+    "x": -604,
+    "y": -96,
+    "definition": "cartografo_10"
+  },
+  "farmer_1": {
+    "x": -257,
+    "y": -83,
+    "definition": "farmer_1"
+  },
+  "farmer_2": {
+    "x": -293,
+    "y": -95,
+    "definition": "farmer_2"
+  },
+  "farmer_3": {
+    "x": -329,
+    "y": -107,
+    "definition": "farmer_3"
+  },
+  "farmer_4": {
+    "x": -365,
+    "y": -119,
+    "definition": "farmer_4"
+  },
+  "farmer_5": {
+    "x": -401,
+    "y": -130,
+    "definition": "farmer_5"
+  },
+  "farmer_6": {
+    "x": -437,
+    "y": -142,
+    "definition": "farmer_6"
+  },
+  "farmer_7": {
+    "x": -474,
+    "y": -154,
+    "definition": "farmer_7"
+  },
+  "farmer_8": {
+    "x": -510,
+    "y": -166,
+    "definition": "farmer_8"
+  },
+  "farmer_9": {
+    "x": -546,
+    "y": -177,
+    "definition": "farmer_9"
+  },
+  "farmer_10": {
+    "x": -582,
+    "y": -189,
+    "definition": "farmer_10"
+  },
+  "machinery_1": {
+    "x": -241,
+    "y": -123,
+    "definition": "machinery_1"
+  },
+  "machinery_2": {
+    "x": -274,
+    "y": -140,
+    "definition": "machinery_2"
+  },
+  "machinery_3": {
+    "x": -308,
+    "y": -157,
+    "definition": "machinery_3"
+  },
+  "machinery_4": {
+    "x": -342,
+    "y": -174,
+    "definition": "machinery_4"
+  },
+  "machinery_5": {
+    "x": -376,
+    "y": -192,
+    "definition": "machinery_5"
+  },
+  "machinery_6": {
+    "x": -410,
+    "y": -209,
+    "definition": "machinery_6"
+  },
+  "machinery_7": {
+    "x": -444,
+    "y": -226,
+    "definition": "machinery_7"
+  },
+  "machinery_8": {
+    "x": -478,
+    "y": -243,
+    "definition": "machinery_8"
+  },
+  "machinery_9": {
+    "x": -511,
+    "y": -261,
+    "definition": "machinery_9"
+  },
+  "machinery_10": {
+    "x": -545,
+    "y": -278,
+    "definition": "machinery_10"
+  },
+  "organizer_1": {
+    "x": -218,
+    "y": -159,
+    "definition": "organizer_1"
+  },
+  "organizer_2": {
+    "x": -249,
+    "y": -181,
+    "definition": "organizer_2"
+  },
+  "organizer_3": {
+    "x": -280,
+    "y": -203,
+    "definition": "organizer_3"
+  },
+  "organizer_4": {
+    "x": -311,
+    "y": -226,
+    "definition": "organizer_4"
+  },
+  "organizer_5": {
+    "x": -341,
+    "y": -248,
+    "definition": "organizer_5"
+  },
+  "organizer_6": {
+    "x": -372,
+    "y": -270,
+    "definition": "organizer_6"
+  },
+  "organizer_7": {
+    "x": -403,
+    "y": -293,
+    "definition": "organizer_7"
+  },
+  "organizer_8": {
+    "x": -434,
+    "y": -315,
+    "definition": "organizer_8"
+  },
+  "organizer_9": {
+    "x": -464,
+    "y": -337,
+    "definition": "organizer_9"
+  },
+  "organizer_10": {
+    "x": -495,
+    "y": -360,
+    "definition": "organizer_10"
+  },
+  "cocinero_1": {
+    "x": -191,
+    "y": -191,
+    "definition": "cocinero_1"
+  },
+  "cocinero_2": {
+    "x": -218,
+    "y": -218,
+    "definition": "cocinero_2"
+  },
+  "cocinero_3": {
+    "x": -245,
+    "y": -245,
+    "definition": "cocinero_3"
+  },
+  "cocinero_4": {
+    "x": -272,
+    "y": -272,
+    "definition": "cocinero_4"
+  },
+  "cocinero_5": {
+    "x": -298,
+    "y": -298,
+    "definition": "cocinero_5"
+  },
+  "cocinero_6": {
+    "x": -325,
+    "y": -325,
+    "definition": "cocinero_6"
+  },
+  "cocinero_7": {
+    "x": -352,
+    "y": -352,
+    "definition": "cocinero_7"
+  },
+  "cocinero_8": {
+    "x": -379,
+    "y": -379,
+    "definition": "cocinero_8"
+  },
+  "cocinero_9": {
+    "x": -406,
+    "y": -406,
+    "definition": "cocinero_9"
+  },
+  "cocinero_10": {
+    "x": -433,
+    "y": -433,
+    "definition": "cocinero_10"
+  },
+  "botanico_1": {
+    "x": -159,
+    "y": -218,
+    "definition": "botanico_1"
+  },
+  "botanico_2": {
+    "x": -181,
+    "y": -249,
+    "definition": "botanico_2"
+  },
+  "botanico_3": {
+    "x": -203,
+    "y": -280,
+    "definition": "botanico_3"
+  },
+  "botanico_4": {
+    "x": -226,
+    "y": -311,
+    "definition": "botanico_4"
+  },
+  "botanico_5": {
+    "x": -248,
+    "y": -341,
+    "definition": "botanico_5"
+  },
+  "botanico_6": {
+    "x": -270,
+    "y": -372,
+    "definition": "botanico_6"
+  },
+  "botanico_7": {
+    "x": -293,
+    "y": -403,
+    "definition": "botanico_7"
+  },
+  "botanico_8": {
+    "x": -315,
+    "y": -434,
+    "definition": "botanico_8"
+  },
+  "botanico_9": {
+    "x": -337,
+    "y": -464,
+    "definition": "botanico_9"
+  },
+  "botanico_10": {
+    "x": -360,
+    "y": -495,
+    "definition": "botanico_10"
+  },
+  "encantador_1": {
+    "x": -123,
+    "y": -241,
+    "definition": "encantador_1"
+  },
+  "encantador_2": {
+    "x": -140,
+    "y": -274,
+    "definition": "encantador_2"
+  },
+  "encantador_3": {
+    "x": -157,
+    "y": -308,
+    "definition": "encantador_3"
+  },
+  "encantador_4": {
+    "x": -174,
+    "y": -342,
+    "definition": "encantador_4"
+  },
+  "encantador_5": {
+    "x": -192,
+    "y": -376,
+    "definition": "encantador_5"
+  },
+  "encantador_6": {
+    "x": -209,
+    "y": -410,
+    "definition": "encantador_6"
+  },
+  "encantador_7": {
+    "x": -226,
+    "y": -444,
+    "definition": "encantador_7"
+  },
+  "encantador_8": {
+    "x": -243,
+    "y": -478,
+    "definition": "encantador_8"
+  },
+  "encantador_9": {
+    "x": -261,
+    "y": -511,
+    "definition": "encantador_9"
+  },
+  "encantador_10": {
+    "x": -278,
+    "y": -545,
+    "definition": "encantador_10"
+  },
+  "logistico_1": {
+    "x": -83,
+    "y": -257,
+    "definition": "logistico_1"
+  },
+  "logistico_2": {
+    "x": -95,
+    "y": -293,
+    "definition": "logistico_2"
+  },
+  "logistico_3": {
+    "x": -107,
+    "y": -329,
+    "definition": "logistico_3"
+  },
+  "logistico_4": {
+    "x": -119,
+    "y": -365,
+    "definition": "logistico_4"
+  },
+  "logistico_5": {
+    "x": -130,
+    "y": -401,
+    "definition": "logistico_5"
+  },
+  "logistico_6": {
+    "x": -142,
+    "y": -437,
+    "definition": "logistico_6"
+  },
+  "logistico_7": {
+    "x": -154,
+    "y": -474,
+    "definition": "logistico_7"
+  },
+  "logistico_8": {
+    "x": -166,
+    "y": -510,
+    "definition": "logistico_8"
+  },
+  "logistico_9": {
+    "x": -177,
+    "y": -546,
+    "definition": "logistico_9"
+  },
+  "logistico_10": {
+    "x": -189,
+    "y": -582,
+    "definition": "logistico_10"
+  },
+  "alquimista_1": {
+    "x": -42,
+    "y": -267,
+    "definition": "alquimista_1"
+  },
+  "alquimista_2": {
+    "x": -48,
+    "y": -304,
+    "definition": "alquimista_2"
+  },
+  "alquimista_3": {
+    "x": -54,
+    "y": -342,
+    "definition": "alquimista_3"
+  },
+  "alquimista_4": {
+    "x": -60,
+    "y": -379,
+    "definition": "alquimista_4"
+  },
+  "alquimista_5": {
+    "x": -66,
+    "y": -417,
+    "definition": "alquimista_5"
+  },
+  "alquimista_6": {
+    "x": -72,
+    "y": -454,
+    "definition": "alquimista_6"
+  },
+  "alquimista_7": {
+    "x": -78,
+    "y": -492,
+    "definition": "alquimista_7"
+  },
+  "alquimista_8": {
+    "x": -84,
+    "y": -529,
+    "definition": "alquimista_8"
+  },
+  "alquimista_9": {
+    "x": -90,
+    "y": -567,
+    "definition": "alquimista_9"
+  },
+  "alquimista_10": {
+    "x": -96,
+    "y": -604,
+    "definition": "alquimista_10"
+  }
+}

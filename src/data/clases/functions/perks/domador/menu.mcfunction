@@ -1,0 +1,22 @@
+tellraw @s [{"text": "── Domador de bestias · nivel ", "color": "gold"}, {"score": {"name": "@s", "objective": "sub_domador"}, "color": "yellow"}, {"text": " ──", "color": "gold"}]
+tellraw @s {"text": "[← Pestañas de perks]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 1"}, "hoverEvent": {"action": "show_text", "contents": "Volver al selector de pestañas"}}
+execute if score @s sub_domador matches 1.. run tellraw @s [{"text": "Nv 1: Kit pequeño: comida para animales y correas ", "color": "green"}, {"text": "[Usar · 3 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 1801"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_domador matches 1.. run tellraw @s {"text": "Nv 1: ???", "color": "dark_gray"}
+execute if score @s sub_domador matches 2.. run tellraw @s [{"text": "Nv 2: Velocidad II para ti y mascotas domesticadas cercanas durante 30 s ", "color": "green"}, {"text": "[Usar · 3 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 1802"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_domador matches 2.. run tellraw @s {"text": "Nv 2: ???", "color": "dark_gray"}
+execute if score @s sub_domador matches 3.. run tellraw @s {"text": "Nv 3: Tus mascotas reciben 5% menos daño ", "color": "green"}
+execute unless score @s sub_domador matches 3.. run tellraw @s {"text": "Nv 3: ???", "color": "dark_gray"}
+execute if score @s sub_domador matches 4.. run tellraw @s [{"text": "Nv 4: Regeneración II para mascotas domesticadas cercanas durante 60 s ", "color": "green"}, {"text": "[Usar · 6 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 1804"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_domador matches 4.. run tellraw @s {"text": "Nv 4: ???", "color": "dark_gray"}
+execute if score @s sub_domador matches 5.. run tellraw @s {"text": "Nv 5: Tus mascotas hacen 10% más daño y reciben 10% menos ", "color": "green"}
+execute unless score @s sub_domador matches 5.. run tellraw @s {"text": "Nv 5: ???", "color": "dark_gray"}
+execute if score @s sub_domador matches 6.. run tellraw @s [{"text": "Nv 6: Kit mediano: comida para animales y cebos ", "color": "green"}, {"text": "[Usar · 6 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 1806"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_domador matches 6.. run tellraw @s {"text": "Nv 6: ???", "color": "dark_gray"}
+execute if score @s sub_domador matches 7.. run tellraw @s {"text": "Nv 7: Mascotas +15% y monturas 5% más rápidas (general) ", "color": "green"}
+execute unless score @s sub_domador matches 7.. run tellraw @s {"text": "Nv 7: ???", "color": "dark_gray"}
+execute if score @s sub_domador matches 8.. run tellraw @s [{"text": "Nv 8: Comida, correas y etiqueta para mascotas (alternativa vanilla a Alex's Mobs) ", "color": "green"}, {"text": "[Usar · 12 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 1808"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_domador matches 8.. run tellraw @s {"text": "Nv 8: ???", "color": "dark_gray"}
+execute if score @s sub_domador matches 9.. run tellraw @s [{"text": "Nv 9: Fuerza II para ti y mascotas domesticadas cercanas durante 120 s ", "color": "green"}, {"text": "[Usar · 12 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 1809"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_domador matches 9.. run tellraw @s {"text": "Nv 9: ???", "color": "dark_gray"}
+execute if score @s sub_domador matches 10.. run tellraw @s [{"text": "Nv 10: Bonos pasivos de mascotas, efectos cercanos durante 180 s y kit final ", "color": "green"}, {"text": "[Usar · 24 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 1810"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_domador matches 10.. run tellraw @s {"text": "Nv 10: ???", "color": "dark_gray"}

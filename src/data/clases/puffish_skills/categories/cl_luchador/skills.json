@@ -1,0 +1,758 @@
+{
+  "hub": {
+    "x": 0,
+    "y": 0,
+    "definition": "hub",
+    "root": true
+  },
+  "clase_1": {
+    "x": 0,
+    "y": -70,
+    "definition": "clase_1"
+  },
+  "clase_2": {
+    "x": 0,
+    "y": -108,
+    "definition": "clase_2"
+  },
+  "clase_3": {
+    "x": 0,
+    "y": -146,
+    "definition": "clase_3"
+  },
+  "clase_4": {
+    "x": 0,
+    "y": -184,
+    "definition": "clase_4"
+  },
+  "clase_5": {
+    "x": 0,
+    "y": -222,
+    "definition": "clase_5"
+  },
+  "clase_6": {
+    "x": 0,
+    "y": -260,
+    "definition": "clase_6"
+  },
+  "clase_7": {
+    "x": 0,
+    "y": -298,
+    "definition": "clase_7"
+  },
+  "clase_8": {
+    "x": 0,
+    "y": -336,
+    "definition": "clase_8"
+  },
+  "clase_9": {
+    "x": 0,
+    "y": -374,
+    "definition": "clase_9"
+  },
+  "clase_10": {
+    "x": 0,
+    "y": -412,
+    "definition": "clase_10"
+  },
+  "clase_11": {
+    "x": 0,
+    "y": -450,
+    "definition": "clase_11"
+  },
+  "clase_12": {
+    "x": 0,
+    "y": -488,
+    "definition": "clase_12"
+  },
+  "clase_13": {
+    "x": 0,
+    "y": -526,
+    "definition": "clase_13"
+  },
+  "clase_14": {
+    "x": 0,
+    "y": -564,
+    "definition": "clase_14"
+  },
+  "clase_15": {
+    "x": 0,
+    "y": -602,
+    "definition": "clase_15"
+  },
+  "clase_16": {
+    "x": 0,
+    "y": -640,
+    "definition": "clase_16"
+  },
+  "clase_17": {
+    "x": 0,
+    "y": -678,
+    "definition": "clase_17"
+  },
+  "clase_18": {
+    "x": 0,
+    "y": -716,
+    "definition": "clase_18"
+  },
+  "clase_19": {
+    "x": 0,
+    "y": -754,
+    "definition": "clase_19"
+  },
+  "clase_20": {
+    "x": 0,
+    "y": -792,
+    "definition": "clase_20"
+  },
+  "clase_21": {
+    "x": 0,
+    "y": -830,
+    "definition": "clase_21"
+  },
+  "clase_22": {
+    "x": 0,
+    "y": -868,
+    "definition": "clase_22"
+  },
+  "clase_23": {
+    "x": 0,
+    "y": -906,
+    "definition": "clase_23"
+  },
+  "clase_24": {
+    "x": 0,
+    "y": -944,
+    "definition": "clase_24"
+  },
+  "clase_25": {
+    "x": 0,
+    "y": -982,
+    "definition": "clase_25"
+  },
+  "clase_26": {
+    "x": 0,
+    "y": -1020,
+    "definition": "clase_26"
+  },
+  "clase_27": {
+    "x": 0,
+    "y": -1058,
+    "definition": "clase_27"
+  },
+  "clase_28": {
+    "x": 0,
+    "y": -1096,
+    "definition": "clase_28"
+  },
+  "clase_29": {
+    "x": 0,
+    "y": -1134,
+    "definition": "clase_29"
+  },
+  "clase_30": {
+    "x": 0,
+    "y": -1172,
+    "definition": "clase_30"
+  },
+  "clase_31": {
+    "x": 0,
+    "y": -1210,
+    "definition": "clase_31"
+  },
+  "clase_32": {
+    "x": 0,
+    "y": -1248,
+    "definition": "clase_32"
+  },
+  "clase_33": {
+    "x": 0,
+    "y": -1286,
+    "definition": "clase_33"
+  },
+  "clase_34": {
+    "x": 0,
+    "y": -1324,
+    "definition": "clase_34"
+  },
+  "clase_35": {
+    "x": 0,
+    "y": -1362,
+    "definition": "clase_35"
+  },
+  "clase_36": {
+    "x": 0,
+    "y": -1400,
+    "definition": "clase_36"
+  },
+  "clase_37": {
+    "x": 0,
+    "y": -1438,
+    "definition": "clase_37"
+  },
+  "clase_38": {
+    "x": 0,
+    "y": -1476,
+    "definition": "clase_38"
+  },
+  "clase_39": {
+    "x": 0,
+    "y": -1514,
+    "definition": "clase_39"
+  },
+  "clase_40": {
+    "x": 0,
+    "y": -1552,
+    "definition": "clase_40"
+  },
+  "pvp_1": {
+    "x": 35,
+    "y": -61,
+    "definition": "pvp_1"
+  },
+  "pvp_2": {
+    "x": 54,
+    "y": -94,
+    "definition": "pvp_2"
+  },
+  "pvp_3": {
+    "x": 73,
+    "y": -126,
+    "definition": "pvp_3"
+  },
+  "pvp_4": {
+    "x": 92,
+    "y": -159,
+    "definition": "pvp_4"
+  },
+  "pvp_5": {
+    "x": 111,
+    "y": -192,
+    "definition": "pvp_5"
+  },
+  "pvp_6": {
+    "x": 130,
+    "y": -225,
+    "definition": "pvp_6"
+  },
+  "pvp_7": {
+    "x": 149,
+    "y": -258,
+    "definition": "pvp_7"
+  },
+  "pvp_8": {
+    "x": 168,
+    "y": -291,
+    "definition": "pvp_8"
+  },
+  "pvp_9": {
+    "x": 187,
+    "y": -324,
+    "definition": "pvp_9"
+  },
+  "pvp_10": {
+    "x": 206,
+    "y": -357,
+    "definition": "pvp_10"
+  },
+  "pve_1": {
+    "x": 61,
+    "y": -35,
+    "definition": "pve_1"
+  },
+  "pve_2": {
+    "x": 94,
+    "y": -54,
+    "definition": "pve_2"
+  },
+  "pve_3": {
+    "x": 126,
+    "y": -73,
+    "definition": "pve_3"
+  },
+  "pve_4": {
+    "x": 159,
+    "y": -92,
+    "definition": "pve_4"
+  },
+  "pve_5": {
+    "x": 192,
+    "y": -111,
+    "definition": "pve_5"
+  },
+  "pve_6": {
+    "x": 225,
+    "y": -130,
+    "definition": "pve_6"
+  },
+  "pve_7": {
+    "x": 258,
+    "y": -149,
+    "definition": "pve_7"
+  },
+  "pve_8": {
+    "x": 291,
+    "y": -168,
+    "definition": "pve_8"
+  },
+  "pve_9": {
+    "x": 324,
+    "y": -187,
+    "definition": "pve_9"
+  },
+  "pve_10": {
+    "x": 357,
+    "y": -206,
+    "definition": "pve_10"
+  },
+  "tanque_1": {
+    "x": 70,
+    "y": 0,
+    "definition": "tanque_1"
+  },
+  "tanque_2": {
+    "x": 108,
+    "y": 0,
+    "definition": "tanque_2"
+  },
+  "tanque_3": {
+    "x": 146,
+    "y": 0,
+    "definition": "tanque_3"
+  },
+  "tanque_4": {
+    "x": 184,
+    "y": 0,
+    "definition": "tanque_4"
+  },
+  "tanque_5": {
+    "x": 222,
+    "y": 0,
+    "definition": "tanque_5"
+  },
+  "tanque_6": {
+    "x": 260,
+    "y": 0,
+    "definition": "tanque_6"
+  },
+  "tanque_7": {
+    "x": 298,
+    "y": 0,
+    "definition": "tanque_7"
+  },
+  "tanque_8": {
+    "x": 336,
+    "y": 0,
+    "definition": "tanque_8"
+  },
+  "tanque_9": {
+    "x": 374,
+    "y": 0,
+    "definition": "tanque_9"
+  },
+  "tanque_10": {
+    "x": 412,
+    "y": 0,
+    "definition": "tanque_10"
+  },
+  "healer_1": {
+    "x": 61,
+    "y": 35,
+    "definition": "healer_1"
+  },
+  "healer_2": {
+    "x": 94,
+    "y": 54,
+    "definition": "healer_2"
+  },
+  "healer_3": {
+    "x": 126,
+    "y": 73,
+    "definition": "healer_3"
+  },
+  "healer_4": {
+    "x": 159,
+    "y": 92,
+    "definition": "healer_4"
+  },
+  "healer_5": {
+    "x": 192,
+    "y": 111,
+    "definition": "healer_5"
+  },
+  "healer_6": {
+    "x": 225,
+    "y": 130,
+    "definition": "healer_6"
+  },
+  "healer_7": {
+    "x": 258,
+    "y": 149,
+    "definition": "healer_7"
+  },
+  "healer_8": {
+    "x": 291,
+    "y": 168,
+    "definition": "healer_8"
+  },
+  "healer_9": {
+    "x": 324,
+    "y": 187,
+    "definition": "healer_9"
+  },
+  "healer_10": {
+    "x": 357,
+    "y": 206,
+    "definition": "healer_10"
+  },
+  "arquero_1": {
+    "x": 35,
+    "y": 61,
+    "definition": "arquero_1"
+  },
+  "arquero_2": {
+    "x": 54,
+    "y": 94,
+    "definition": "arquero_2"
+  },
+  "arquero_3": {
+    "x": 73,
+    "y": 126,
+    "definition": "arquero_3"
+  },
+  "arquero_4": {
+    "x": 92,
+    "y": 159,
+    "definition": "arquero_4"
+  },
+  "arquero_5": {
+    "x": 111,
+    "y": 192,
+    "definition": "arquero_5"
+  },
+  "arquero_6": {
+    "x": 130,
+    "y": 225,
+    "definition": "arquero_6"
+  },
+  "arquero_7": {
+    "x": 149,
+    "y": 258,
+    "definition": "arquero_7"
+  },
+  "arquero_8": {
+    "x": 168,
+    "y": 291,
+    "definition": "arquero_8"
+  },
+  "arquero_9": {
+    "x": 187,
+    "y": 324,
+    "definition": "arquero_9"
+  },
+  "arquero_10": {
+    "x": 206,
+    "y": 357,
+    "definition": "arquero_10"
+  },
+  "mago_batalla_1": {
+    "x": 0,
+    "y": 70,
+    "definition": "mago_batalla_1"
+  },
+  "mago_batalla_2": {
+    "x": 0,
+    "y": 108,
+    "definition": "mago_batalla_2"
+  },
+  "mago_batalla_3": {
+    "x": 0,
+    "y": 146,
+    "definition": "mago_batalla_3"
+  },
+  "mago_batalla_4": {
+    "x": 0,
+    "y": 184,
+    "definition": "mago_batalla_4"
+  },
+  "mago_batalla_5": {
+    "x": 0,
+    "y": 222,
+    "definition": "mago_batalla_5"
+  },
+  "mago_batalla_6": {
+    "x": 0,
+    "y": 260,
+    "definition": "mago_batalla_6"
+  },
+  "mago_batalla_7": {
+    "x": 0,
+    "y": 298,
+    "definition": "mago_batalla_7"
+  },
+  "mago_batalla_8": {
+    "x": 0,
+    "y": 336,
+    "definition": "mago_batalla_8"
+  },
+  "mago_batalla_9": {
+    "x": 0,
+    "y": 374,
+    "definition": "mago_batalla_9"
+  },
+  "mago_batalla_10": {
+    "x": 0,
+    "y": 412,
+    "definition": "mago_batalla_10"
+  },
+  "asesino_1": {
+    "x": -35,
+    "y": 61,
+    "definition": "asesino_1"
+  },
+  "asesino_2": {
+    "x": -54,
+    "y": 94,
+    "definition": "asesino_2"
+  },
+  "asesino_3": {
+    "x": -73,
+    "y": 126,
+    "definition": "asesino_3"
+  },
+  "asesino_4": {
+    "x": -92,
+    "y": 159,
+    "definition": "asesino_4"
+  },
+  "asesino_5": {
+    "x": -111,
+    "y": 192,
+    "definition": "asesino_5"
+  },
+  "asesino_6": {
+    "x": -130,
+    "y": 225,
+    "definition": "asesino_6"
+  },
+  "asesino_7": {
+    "x": -149,
+    "y": 258,
+    "definition": "asesino_7"
+  },
+  "asesino_8": {
+    "x": -168,
+    "y": 291,
+    "definition": "asesino_8"
+  },
+  "asesino_9": {
+    "x": -187,
+    "y": 324,
+    "definition": "asesino_9"
+  },
+  "asesino_10": {
+    "x": -206,
+    "y": 357,
+    "definition": "asesino_10"
+  },
+  "domador_1": {
+    "x": -61,
+    "y": 35,
+    "definition": "domador_1"
+  },
+  "domador_2": {
+    "x": -94,
+    "y": 54,
+    "definition": "domador_2"
+  },
+  "domador_3": {
+    "x": -126,
+    "y": 73,
+    "definition": "domador_3"
+  },
+  "domador_4": {
+    "x": -159,
+    "y": 92,
+    "definition": "domador_4"
+  },
+  "domador_5": {
+    "x": -192,
+    "y": 111,
+    "definition": "domador_5"
+  },
+  "domador_6": {
+    "x": -225,
+    "y": 130,
+    "definition": "domador_6"
+  },
+  "domador_7": {
+    "x": -258,
+    "y": 149,
+    "definition": "domador_7"
+  },
+  "domador_8": {
+    "x": -291,
+    "y": 168,
+    "definition": "domador_8"
+  },
+  "domador_9": {
+    "x": -324,
+    "y": 187,
+    "definition": "domador_9"
+  },
+  "domador_10": {
+    "x": -357,
+    "y": 206,
+    "definition": "domador_10"
+  },
+  "cazador_jefes_1": {
+    "x": -70,
+    "y": 0,
+    "definition": "cazador_jefes_1"
+  },
+  "cazador_jefes_2": {
+    "x": -108,
+    "y": 0,
+    "definition": "cazador_jefes_2"
+  },
+  "cazador_jefes_3": {
+    "x": -146,
+    "y": 0,
+    "definition": "cazador_jefes_3"
+  },
+  "cazador_jefes_4": {
+    "x": -184,
+    "y": 0,
+    "definition": "cazador_jefes_4"
+  },
+  "cazador_jefes_5": {
+    "x": -222,
+    "y": 0,
+    "definition": "cazador_jefes_5"
+  },
+  "cazador_jefes_6": {
+    "x": -260,
+    "y": 0,
+    "definition": "cazador_jefes_6"
+  },
+  "cazador_jefes_7": {
+    "x": -298,
+    "y": 0,
+    "definition": "cazador_jefes_7"
+  },
+  "cazador_jefes_8": {
+    "x": -336,
+    "y": 0,
+    "definition": "cazador_jefes_8"
+  },
+  "cazador_jefes_9": {
+    "x": -374,
+    "y": 0,
+    "definition": "cazador_jefes_9"
+  },
+  "cazador_jefes_10": {
+    "x": -412,
+    "y": 0,
+    "definition": "cazador_jefes_10"
+  },
+  "comandante_1": {
+    "x": -61,
+    "y": -35,
+    "definition": "comandante_1"
+  },
+  "comandante_2": {
+    "x": -94,
+    "y": -54,
+    "definition": "comandante_2"
+  },
+  "comandante_3": {
+    "x": -126,
+    "y": -73,
+    "definition": "comandante_3"
+  },
+  "comandante_4": {
+    "x": -159,
+    "y": -92,
+    "definition": "comandante_4"
+  },
+  "comandante_5": {
+    "x": -192,
+    "y": -111,
+    "definition": "comandante_5"
+  },
+  "comandante_6": {
+    "x": -225,
+    "y": -130,
+    "definition": "comandante_6"
+  },
+  "comandante_7": {
+    "x": -258,
+    "y": -149,
+    "definition": "comandante_7"
+  },
+  "comandante_8": {
+    "x": -291,
+    "y": -168,
+    "definition": "comandante_8"
+  },
+  "comandante_9": {
+    "x": -324,
+    "y": -187,
+    "definition": "comandante_9"
+  },
+  "comandante_10": {
+    "x": -357,
+    "y": -206,
+    "definition": "comandante_10"
+  },
+  "herrero_1": {
+    "x": -35,
+    "y": -61,
+    "definition": "herrero_1"
+  },
+  "herrero_2": {
+    "x": -54,
+    "y": -94,
+    "definition": "herrero_2"
+  },
+  "herrero_3": {
+    "x": -73,
+    "y": -126,
+    "definition": "herrero_3"
+  },
+  "herrero_4": {
+    "x": -92,
+    "y": -159,
+    "definition": "herrero_4"
+  },
+  "herrero_5": {
+    "x": -111,
+    "y": -192,
+    "definition": "herrero_5"
+  },
+  "herrero_6": {
+    "x": -130,
+    "y": -225,
+    "definition": "herrero_6"
+  },
+  "herrero_7": {
+    "x": -149,
+    "y": -258,
+    "definition": "herrero_7"
+  },
+  "herrero_8": {
+    "x": -168,
+    "y": -291,
+    "definition": "herrero_8"
+  },
+  "herrero_9": {
+    "x": -187,
+    "y": -324,
+    "definition": "herrero_9"
+  },
+  "herrero_10": {
+    "x": -206,
+    "y": -357,
+    "definition": "herrero_10"
+  }
+}

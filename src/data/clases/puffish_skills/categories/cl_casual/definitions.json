@@ -1,0 +1,1570 @@
+{
+  "nivel_1": {
+    "cost": 1,
+    "title": "Clase Casual - nivel 1",
+    "description": "Nivel 1 de Clase Casual. Los perks se aplican por función según el marcador cl_casual.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "wooden_pickaxe"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless score @s cl_casual matches 1.. run scoreboard players set @s cl_casual 1",
+          "lock_command": "execute unless entity @s[tag=clases_sync] if score @s cl_casual matches 1 run scoreboard players set @s cl_casual 0"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s times 10 50 20"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s subtitle {\"text\": \"Clase Casual\", \"color\": \"aqua\"}"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s title {\"text\": \"¡Nivel 1!\", \"color\": \"gold\", \"bold\": true}"
+        }
+      }
+    ]
+  },
+  "nivel_2": {
+    "cost": 2,
+    "title": "Clase Casual - nivel 2",
+    "description": "Nivel 2 de Clase Casual. Los perks se aplican por función según el marcador cl_casual.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "wooden_pickaxe"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless score @s cl_casual matches 2.. run scoreboard players set @s cl_casual 2",
+          "lock_command": "execute unless entity @s[tag=clases_sync] if score @s cl_casual matches 2 run scoreboard players set @s cl_casual 1"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s times 10 50 20"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s subtitle {\"text\": \"Clase Casual\", \"color\": \"aqua\"}"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s title {\"text\": \"¡Nivel 2!\", \"color\": \"gold\", \"bold\": true}"
+        }
+      }
+    ]
+  },
+  "nivel_3": {
+    "cost": 3,
+    "title": "Clase Casual - nivel 3",
+    "description": "Nivel 3 de Clase Casual. Los perks se aplican por función según el marcador cl_casual.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "wooden_pickaxe"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless score @s cl_casual matches 3.. run scoreboard players set @s cl_casual 3",
+          "lock_command": "execute unless entity @s[tag=clases_sync] if score @s cl_casual matches 3 run scoreboard players set @s cl_casual 2"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s times 10 50 20"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s subtitle {\"text\": \"Clase Casual\", \"color\": \"aqua\"}"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s title {\"text\": \"¡Nivel 3!\", \"color\": \"gold\", \"bold\": true}"
+        }
+      }
+    ]
+  },
+  "nivel_4": {
+    "cost": 6,
+    "title": "Clase Casual - nivel 4",
+    "description": "Nivel 4 de Clase Casual. Los perks se aplican por función según el marcador cl_casual.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "wooden_pickaxe"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless score @s cl_casual matches 4.. run scoreboard players set @s cl_casual 4",
+          "lock_command": "execute unless entity @s[tag=clases_sync] if score @s cl_casual matches 4 run scoreboard players set @s cl_casual 3"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s times 10 50 20"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s subtitle {\"text\": \"Clase Casual\", \"color\": \"aqua\"}"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s title {\"text\": \"¡Nivel 4!\", \"color\": \"gold\", \"bold\": true}"
+        }
+      }
+    ]
+  },
+  "nivel_5": {
+    "cost": 10,
+    "title": "Clase Casual - nivel 5",
+    "description": "Nivel 5 de Clase Casual. Los perks se aplican por función según el marcador cl_casual.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "wooden_pickaxe"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless score @s cl_casual matches 5.. run scoreboard players set @s cl_casual 5",
+          "lock_command": "execute unless entity @s[tag=clases_sync] if score @s cl_casual matches 5 run scoreboard players set @s cl_casual 4"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s times 10 50 20"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s subtitle {\"text\": \"Clase Casual\", \"color\": \"aqua\"}"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s title {\"text\": \"¡Nivel 5!\", \"color\": \"gold\", \"bold\": true}"
+        }
+      }
+    ]
+  },
+  "nivel_6": {
+    "cost": 19,
+    "title": "Clase Casual - nivel 6",
+    "description": "Nivel 6 de Clase Casual. Los perks se aplican por función según el marcador cl_casual.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "wooden_pickaxe"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless score @s cl_casual matches 6.. run scoreboard players set @s cl_casual 6",
+          "lock_command": "execute unless entity @s[tag=clases_sync] if score @s cl_casual matches 6 run scoreboard players set @s cl_casual 5"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s times 10 50 20"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s subtitle {\"text\": \"Clase Casual\", \"color\": \"aqua\"}"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s title {\"text\": \"¡Nivel 6!\", \"color\": \"gold\", \"bold\": true}"
+        }
+      }
+    ]
+  },
+  "nivel_7": {
+    "cost": 34,
+    "title": "Clase Casual - nivel 7",
+    "description": "Nivel 7 de Clase Casual. Los perks se aplican por función según el marcador cl_casual.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "wooden_pickaxe"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless score @s cl_casual matches 7.. run scoreboard players set @s cl_casual 7",
+          "lock_command": "execute unless entity @s[tag=clases_sync] if score @s cl_casual matches 7 run scoreboard players set @s cl_casual 6"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s times 10 50 20"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s subtitle {\"text\": \"Clase Casual\", \"color\": \"aqua\"}"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s title {\"text\": \"¡Nivel 7!\", \"color\": \"gold\", \"bold\": true}"
+        }
+      }
+    ]
+  },
+  "nivel_8": {
+    "cost": 61,
+    "title": "Clase Casual - nivel 8",
+    "description": "Nivel 8 de Clase Casual. Los perks se aplican por función según el marcador cl_casual.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "wooden_pickaxe"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless score @s cl_casual matches 8.. run scoreboard players set @s cl_casual 8",
+          "lock_command": "execute unless entity @s[tag=clases_sync] if score @s cl_casual matches 8 run scoreboard players set @s cl_casual 7"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s times 10 50 20"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s subtitle {\"text\": \"Clase Casual\", \"color\": \"aqua\"}"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s title {\"text\": \"¡Nivel 8!\", \"color\": \"gold\", \"bold\": true}"
+        }
+      }
+    ]
+  },
+  "nivel_9": {
+    "cost": 110,
+    "title": "Clase Casual - nivel 9",
+    "description": "Nivel 9 de Clase Casual. Los perks se aplican por función según el marcador cl_casual.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "wooden_pickaxe"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless score @s cl_casual matches 9.. run scoreboard players set @s cl_casual 9",
+          "lock_command": "execute unless entity @s[tag=clases_sync] if score @s cl_casual matches 9 run scoreboard players set @s cl_casual 8"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s times 10 50 20"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s subtitle {\"text\": \"Clase Casual\", \"color\": \"aqua\"}"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s title {\"text\": \"¡Nivel 9!\", \"color\": \"gold\", \"bold\": true}"
+        }
+      }
+    ]
+  },
+  "nivel_10": {
+    "cost": 397,
+    "title": "Clase Casual - nivel 10",
+    "description": "Nivel 10 de Clase Casual. Los perks se aplican por función según el marcador cl_casual.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "wooden_pickaxe"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless score @s cl_casual matches 10.. run scoreboard players set @s cl_casual 10",
+          "lock_command": "execute unless entity @s[tag=clases_sync] if score @s cl_casual matches 10 run scoreboard players set @s cl_casual 9"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "scoreboard players add @s casual_picks 1"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s times 10 70 20"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s subtitle {\"text\": \"Tienes un punto de perk para elegir\", \"color\": \"aqua\"}"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s title {\"text\": \"¡Hito de Casual 10!\", \"color\": \"gold\", \"bold\": true}"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run tellraw @s [{\"text\": \"Abre /trigger skilltree y elige tu recompensa de Casual.\", \"color\": \"green\"}]"
+        }
+      }
+    ]
+  },
+  "nivel_11": {
+    "cost": 397,
+    "title": "Clase Casual - nivel 11",
+    "description": "Nivel 11 de Clase Casual. Los perks se aplican por función según el marcador cl_casual.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "wooden_pickaxe"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless score @s cl_casual matches 11.. run scoreboard players set @s cl_casual 11",
+          "lock_command": "execute unless entity @s[tag=clases_sync] if score @s cl_casual matches 11 run scoreboard players set @s cl_casual 10"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s times 10 50 20"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s subtitle {\"text\": \"Clase Casual\", \"color\": \"aqua\"}"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s title {\"text\": \"¡Nivel 11!\", \"color\": \"gold\", \"bold\": true}"
+        }
+      }
+    ]
+  },
+  "nivel_12": {
+    "cost": 397,
+    "title": "Clase Casual - nivel 12",
+    "description": "Nivel 12 de Clase Casual. Los perks se aplican por función según el marcador cl_casual.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "wooden_pickaxe"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless score @s cl_casual matches 12.. run scoreboard players set @s cl_casual 12",
+          "lock_command": "execute unless entity @s[tag=clases_sync] if score @s cl_casual matches 12 run scoreboard players set @s cl_casual 11"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s times 10 50 20"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s subtitle {\"text\": \"Clase Casual\", \"color\": \"aqua\"}"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s title {\"text\": \"¡Nivel 12!\", \"color\": \"gold\", \"bold\": true}"
+        }
+      }
+    ]
+  },
+  "nivel_13": {
+    "cost": 397,
+    "title": "Clase Casual - nivel 13",
+    "description": "Nivel 13 de Clase Casual. Los perks se aplican por función según el marcador cl_casual.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "wooden_pickaxe"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless score @s cl_casual matches 13.. run scoreboard players set @s cl_casual 13",
+          "lock_command": "execute unless entity @s[tag=clases_sync] if score @s cl_casual matches 13 run scoreboard players set @s cl_casual 12"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s times 10 50 20"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s subtitle {\"text\": \"Clase Casual\", \"color\": \"aqua\"}"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s title {\"text\": \"¡Nivel 13!\", \"color\": \"gold\", \"bold\": true}"
+        }
+      }
+    ]
+  },
+  "nivel_14": {
+    "cost": 397,
+    "title": "Clase Casual - nivel 14",
+    "description": "Nivel 14 de Clase Casual. Los perks se aplican por función según el marcador cl_casual.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "wooden_pickaxe"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless score @s cl_casual matches 14.. run scoreboard players set @s cl_casual 14",
+          "lock_command": "execute unless entity @s[tag=clases_sync] if score @s cl_casual matches 14 run scoreboard players set @s cl_casual 13"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s times 10 50 20"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s subtitle {\"text\": \"Clase Casual\", \"color\": \"aqua\"}"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s title {\"text\": \"¡Nivel 14!\", \"color\": \"gold\", \"bold\": true}"
+        }
+      }
+    ]
+  },
+  "nivel_15": {
+    "cost": 397,
+    "title": "Clase Casual - nivel 15",
+    "description": "Nivel 15 de Clase Casual. Los perks se aplican por función según el marcador cl_casual.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "wooden_pickaxe"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless score @s cl_casual matches 15.. run scoreboard players set @s cl_casual 15",
+          "lock_command": "execute unless entity @s[tag=clases_sync] if score @s cl_casual matches 15 run scoreboard players set @s cl_casual 14"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s times 10 50 20"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s subtitle {\"text\": \"Clase Casual\", \"color\": \"aqua\"}"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s title {\"text\": \"¡Nivel 15!\", \"color\": \"gold\", \"bold\": true}"
+        }
+      }
+    ]
+  },
+  "nivel_16": {
+    "cost": 397,
+    "title": "Clase Casual - nivel 16",
+    "description": "Nivel 16 de Clase Casual. Los perks se aplican por función según el marcador cl_casual.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "wooden_pickaxe"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless score @s cl_casual matches 16.. run scoreboard players set @s cl_casual 16",
+          "lock_command": "execute unless entity @s[tag=clases_sync] if score @s cl_casual matches 16 run scoreboard players set @s cl_casual 15"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s times 10 50 20"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s subtitle {\"text\": \"Clase Casual\", \"color\": \"aqua\"}"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s title {\"text\": \"¡Nivel 16!\", \"color\": \"gold\", \"bold\": true}"
+        }
+      }
+    ]
+  },
+  "nivel_17": {
+    "cost": 397,
+    "title": "Clase Casual - nivel 17",
+    "description": "Nivel 17 de Clase Casual. Los perks se aplican por función según el marcador cl_casual.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "wooden_pickaxe"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless score @s cl_casual matches 17.. run scoreboard players set @s cl_casual 17",
+          "lock_command": "execute unless entity @s[tag=clases_sync] if score @s cl_casual matches 17 run scoreboard players set @s cl_casual 16"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s times 10 50 20"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s subtitle {\"text\": \"Clase Casual\", \"color\": \"aqua\"}"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s title {\"text\": \"¡Nivel 17!\", \"color\": \"gold\", \"bold\": true}"
+        }
+      }
+    ]
+  },
+  "nivel_18": {
+    "cost": 397,
+    "title": "Clase Casual - nivel 18",
+    "description": "Nivel 18 de Clase Casual. Los perks se aplican por función según el marcador cl_casual.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "wooden_pickaxe"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless score @s cl_casual matches 18.. run scoreboard players set @s cl_casual 18",
+          "lock_command": "execute unless entity @s[tag=clases_sync] if score @s cl_casual matches 18 run scoreboard players set @s cl_casual 17"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s times 10 50 20"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s subtitle {\"text\": \"Clase Casual\", \"color\": \"aqua\"}"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s title {\"text\": \"¡Nivel 18!\", \"color\": \"gold\", \"bold\": true}"
+        }
+      }
+    ]
+  },
+  "nivel_19": {
+    "cost": 397,
+    "title": "Clase Casual - nivel 19",
+    "description": "Nivel 19 de Clase Casual. Los perks se aplican por función según el marcador cl_casual.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "wooden_pickaxe"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless score @s cl_casual matches 19.. run scoreboard players set @s cl_casual 19",
+          "lock_command": "execute unless entity @s[tag=clases_sync] if score @s cl_casual matches 19 run scoreboard players set @s cl_casual 18"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s times 10 50 20"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s subtitle {\"text\": \"Clase Casual\", \"color\": \"aqua\"}"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s title {\"text\": \"¡Nivel 19!\", \"color\": \"gold\", \"bold\": true}"
+        }
+      }
+    ]
+  },
+  "nivel_20": {
+    "cost": 793,
+    "title": "Clase Casual - nivel 20",
+    "description": "Nivel 20 de Clase Casual. Los perks se aplican por función según el marcador cl_casual.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "wooden_pickaxe"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless score @s cl_casual matches 20.. run scoreboard players set @s cl_casual 20",
+          "lock_command": "execute unless entity @s[tag=clases_sync] if score @s cl_casual matches 20 run scoreboard players set @s cl_casual 19"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "scoreboard players add @s casual_picks 1"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s times 10 70 20"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s subtitle {\"text\": \"Tienes un punto de perk para elegir\", \"color\": \"aqua\"}"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s title {\"text\": \"¡Hito de Casual 20!\", \"color\": \"gold\", \"bold\": true}"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run tellraw @s [{\"text\": \"Abre /trigger skilltree y elige tu recompensa de Casual.\", \"color\": \"green\"}]"
+        }
+      }
+    ]
+  },
+  "nivel_21": {
+    "cost": 793,
+    "title": "Clase Casual - nivel 21",
+    "description": "Nivel 21 de Clase Casual. Los perks se aplican por función según el marcador cl_casual.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "wooden_pickaxe"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless score @s cl_casual matches 21.. run scoreboard players set @s cl_casual 21",
+          "lock_command": "execute unless entity @s[tag=clases_sync] if score @s cl_casual matches 21 run scoreboard players set @s cl_casual 20"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s times 10 50 20"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s subtitle {\"text\": \"Clase Casual\", \"color\": \"aqua\"}"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s title {\"text\": \"¡Nivel 21!\", \"color\": \"gold\", \"bold\": true}"
+        }
+      }
+    ]
+  },
+  "nivel_22": {
+    "cost": 793,
+    "title": "Clase Casual - nivel 22",
+    "description": "Nivel 22 de Clase Casual. Los perks se aplican por función según el marcador cl_casual.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "wooden_pickaxe"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless score @s cl_casual matches 22.. run scoreboard players set @s cl_casual 22",
+          "lock_command": "execute unless entity @s[tag=clases_sync] if score @s cl_casual matches 22 run scoreboard players set @s cl_casual 21"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s times 10 50 20"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s subtitle {\"text\": \"Clase Casual\", \"color\": \"aqua\"}"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s title {\"text\": \"¡Nivel 22!\", \"color\": \"gold\", \"bold\": true}"
+        }
+      }
+    ]
+  },
+  "nivel_23": {
+    "cost": 793,
+    "title": "Clase Casual - nivel 23",
+    "description": "Nivel 23 de Clase Casual. Los perks se aplican por función según el marcador cl_casual.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "wooden_pickaxe"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless score @s cl_casual matches 23.. run scoreboard players set @s cl_casual 23",
+          "lock_command": "execute unless entity @s[tag=clases_sync] if score @s cl_casual matches 23 run scoreboard players set @s cl_casual 22"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s times 10 50 20"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s subtitle {\"text\": \"Clase Casual\", \"color\": \"aqua\"}"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s title {\"text\": \"¡Nivel 23!\", \"color\": \"gold\", \"bold\": true}"
+        }
+      }
+    ]
+  },
+  "nivel_24": {
+    "cost": 793,
+    "title": "Clase Casual - nivel 24",
+    "description": "Nivel 24 de Clase Casual. Los perks se aplican por función según el marcador cl_casual.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "wooden_pickaxe"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless score @s cl_casual matches 24.. run scoreboard players set @s cl_casual 24",
+          "lock_command": "execute unless entity @s[tag=clases_sync] if score @s cl_casual matches 24 run scoreboard players set @s cl_casual 23"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s times 10 50 20"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s subtitle {\"text\": \"Clase Casual\", \"color\": \"aqua\"}"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s title {\"text\": \"¡Nivel 24!\", \"color\": \"gold\", \"bold\": true}"
+        }
+      }
+    ]
+  },
+  "nivel_25": {
+    "cost": 793,
+    "title": "Clase Casual - nivel 25",
+    "description": "Nivel 25 de Clase Casual. Los perks se aplican por función según el marcador cl_casual.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "wooden_pickaxe"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless score @s cl_casual matches 25.. run scoreboard players set @s cl_casual 25",
+          "lock_command": "execute unless entity @s[tag=clases_sync] if score @s cl_casual matches 25 run scoreboard players set @s cl_casual 24"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s times 10 50 20"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s subtitle {\"text\": \"Clase Casual\", \"color\": \"aqua\"}"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s title {\"text\": \"¡Nivel 25!\", \"color\": \"gold\", \"bold\": true}"
+        }
+      }
+    ]
+  },
+  "nivel_26": {
+    "cost": 793,
+    "title": "Clase Casual - nivel 26",
+    "description": "Nivel 26 de Clase Casual. Los perks se aplican por función según el marcador cl_casual.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "wooden_pickaxe"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless score @s cl_casual matches 26.. run scoreboard players set @s cl_casual 26",
+          "lock_command": "execute unless entity @s[tag=clases_sync] if score @s cl_casual matches 26 run scoreboard players set @s cl_casual 25"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s times 10 50 20"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s subtitle {\"text\": \"Clase Casual\", \"color\": \"aqua\"}"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s title {\"text\": \"¡Nivel 26!\", \"color\": \"gold\", \"bold\": true}"
+        }
+      }
+    ]
+  },
+  "nivel_27": {
+    "cost": 793,
+    "title": "Clase Casual - nivel 27",
+    "description": "Nivel 27 de Clase Casual. Los perks se aplican por función según el marcador cl_casual.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "wooden_pickaxe"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless score @s cl_casual matches 27.. run scoreboard players set @s cl_casual 27",
+          "lock_command": "execute unless entity @s[tag=clases_sync] if score @s cl_casual matches 27 run scoreboard players set @s cl_casual 26"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s times 10 50 20"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s subtitle {\"text\": \"Clase Casual\", \"color\": \"aqua\"}"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s title {\"text\": \"¡Nivel 27!\", \"color\": \"gold\", \"bold\": true}"
+        }
+      }
+    ]
+  },
+  "nivel_28": {
+    "cost": 793,
+    "title": "Clase Casual - nivel 28",
+    "description": "Nivel 28 de Clase Casual. Los perks se aplican por función según el marcador cl_casual.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "wooden_pickaxe"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless score @s cl_casual matches 28.. run scoreboard players set @s cl_casual 28",
+          "lock_command": "execute unless entity @s[tag=clases_sync] if score @s cl_casual matches 28 run scoreboard players set @s cl_casual 27"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s times 10 50 20"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s subtitle {\"text\": \"Clase Casual\", \"color\": \"aqua\"}"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s title {\"text\": \"¡Nivel 28!\", \"color\": \"gold\", \"bold\": true}"
+        }
+      }
+    ]
+  },
+  "nivel_29": {
+    "cost": 793,
+    "title": "Clase Casual - nivel 29",
+    "description": "Nivel 29 de Clase Casual. Los perks se aplican por función según el marcador cl_casual.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "wooden_pickaxe"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless score @s cl_casual matches 29.. run scoreboard players set @s cl_casual 29",
+          "lock_command": "execute unless entity @s[tag=clases_sync] if score @s cl_casual matches 29 run scoreboard players set @s cl_casual 28"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s times 10 50 20"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s subtitle {\"text\": \"Clase Casual\", \"color\": \"aqua\"}"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s title {\"text\": \"¡Nivel 29!\", \"color\": \"gold\", \"bold\": true}"
+        }
+      }
+    ]
+  },
+  "nivel_30": {
+    "cost": 1587,
+    "title": "Clase Casual - nivel 30",
+    "description": "Nivel 30 de Clase Casual. Los perks se aplican por función según el marcador cl_casual.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "wooden_pickaxe"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless score @s cl_casual matches 30.. run scoreboard players set @s cl_casual 30",
+          "lock_command": "execute unless entity @s[tag=clases_sync] if score @s cl_casual matches 30 run scoreboard players set @s cl_casual 29"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "scoreboard players add @s casual_picks 1"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s times 10 70 20"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s subtitle {\"text\": \"Tienes un punto de perk para elegir\", \"color\": \"aqua\"}"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s title {\"text\": \"¡Hito de Casual 30!\", \"color\": \"gold\", \"bold\": true}"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run tellraw @s [{\"text\": \"Abre /trigger skilltree y elige tu recompensa de Casual.\", \"color\": \"green\"}]"
+        }
+      }
+    ]
+  },
+  "nivel_31": {
+    "cost": 1587,
+    "title": "Clase Casual - nivel 31",
+    "description": "Nivel 31 de Clase Casual. Los perks se aplican por función según el marcador cl_casual.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "wooden_pickaxe"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless score @s cl_casual matches 31.. run scoreboard players set @s cl_casual 31",
+          "lock_command": "execute unless entity @s[tag=clases_sync] if score @s cl_casual matches 31 run scoreboard players set @s cl_casual 30"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s times 10 50 20"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s subtitle {\"text\": \"Clase Casual\", \"color\": \"aqua\"}"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s title {\"text\": \"¡Nivel 31!\", \"color\": \"gold\", \"bold\": true}"
+        }
+      }
+    ]
+  },
+  "nivel_32": {
+    "cost": 1587,
+    "title": "Clase Casual - nivel 32",
+    "description": "Nivel 32 de Clase Casual. Los perks se aplican por función según el marcador cl_casual.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "wooden_pickaxe"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless score @s cl_casual matches 32.. run scoreboard players set @s cl_casual 32",
+          "lock_command": "execute unless entity @s[tag=clases_sync] if score @s cl_casual matches 32 run scoreboard players set @s cl_casual 31"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s times 10 50 20"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s subtitle {\"text\": \"Clase Casual\", \"color\": \"aqua\"}"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s title {\"text\": \"¡Nivel 32!\", \"color\": \"gold\", \"bold\": true}"
+        }
+      }
+    ]
+  },
+  "nivel_33": {
+    "cost": 1587,
+    "title": "Clase Casual - nivel 33",
+    "description": "Nivel 33 de Clase Casual. Los perks se aplican por función según el marcador cl_casual.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "wooden_pickaxe"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless score @s cl_casual matches 33.. run scoreboard players set @s cl_casual 33",
+          "lock_command": "execute unless entity @s[tag=clases_sync] if score @s cl_casual matches 33 run scoreboard players set @s cl_casual 32"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s times 10 50 20"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s subtitle {\"text\": \"Clase Casual\", \"color\": \"aqua\"}"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s title {\"text\": \"¡Nivel 33!\", \"color\": \"gold\", \"bold\": true}"
+        }
+      }
+    ]
+  },
+  "nivel_34": {
+    "cost": 1587,
+    "title": "Clase Casual - nivel 34",
+    "description": "Nivel 34 de Clase Casual. Los perks se aplican por función según el marcador cl_casual.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "wooden_pickaxe"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless score @s cl_casual matches 34.. run scoreboard players set @s cl_casual 34",
+          "lock_command": "execute unless entity @s[tag=clases_sync] if score @s cl_casual matches 34 run scoreboard players set @s cl_casual 33"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s times 10 50 20"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s subtitle {\"text\": \"Clase Casual\", \"color\": \"aqua\"}"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s title {\"text\": \"¡Nivel 34!\", \"color\": \"gold\", \"bold\": true}"
+        }
+      }
+    ]
+  },
+  "nivel_35": {
+    "cost": 1587,
+    "title": "Clase Casual - nivel 35",
+    "description": "Nivel 35 de Clase Casual. Los perks se aplican por función según el marcador cl_casual.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "wooden_pickaxe"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless score @s cl_casual matches 35.. run scoreboard players set @s cl_casual 35",
+          "lock_command": "execute unless entity @s[tag=clases_sync] if score @s cl_casual matches 35 run scoreboard players set @s cl_casual 34"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s times 10 50 20"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s subtitle {\"text\": \"Clase Casual\", \"color\": \"aqua\"}"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s title {\"text\": \"¡Nivel 35!\", \"color\": \"gold\", \"bold\": true}"
+        }
+      }
+    ]
+  },
+  "nivel_36": {
+    "cost": 1587,
+    "title": "Clase Casual - nivel 36",
+    "description": "Nivel 36 de Clase Casual. Los perks se aplican por función según el marcador cl_casual.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "wooden_pickaxe"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless score @s cl_casual matches 36.. run scoreboard players set @s cl_casual 36",
+          "lock_command": "execute unless entity @s[tag=clases_sync] if score @s cl_casual matches 36 run scoreboard players set @s cl_casual 35"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s times 10 50 20"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s subtitle {\"text\": \"Clase Casual\", \"color\": \"aqua\"}"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s title {\"text\": \"¡Nivel 36!\", \"color\": \"gold\", \"bold\": true}"
+        }
+      }
+    ]
+  },
+  "nivel_37": {
+    "cost": 1587,
+    "title": "Clase Casual - nivel 37",
+    "description": "Nivel 37 de Clase Casual. Los perks se aplican por función según el marcador cl_casual.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "wooden_pickaxe"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless score @s cl_casual matches 37.. run scoreboard players set @s cl_casual 37",
+          "lock_command": "execute unless entity @s[tag=clases_sync] if score @s cl_casual matches 37 run scoreboard players set @s cl_casual 36"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s times 10 50 20"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s subtitle {\"text\": \"Clase Casual\", \"color\": \"aqua\"}"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s title {\"text\": \"¡Nivel 37!\", \"color\": \"gold\", \"bold\": true}"
+        }
+      }
+    ]
+  },
+  "nivel_38": {
+    "cost": 1587,
+    "title": "Clase Casual - nivel 38",
+    "description": "Nivel 38 de Clase Casual. Los perks se aplican por función según el marcador cl_casual.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "wooden_pickaxe"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless score @s cl_casual matches 38.. run scoreboard players set @s cl_casual 38",
+          "lock_command": "execute unless entity @s[tag=clases_sync] if score @s cl_casual matches 38 run scoreboard players set @s cl_casual 37"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s times 10 50 20"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s subtitle {\"text\": \"Clase Casual\", \"color\": \"aqua\"}"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s title {\"text\": \"¡Nivel 38!\", \"color\": \"gold\", \"bold\": true}"
+        }
+      }
+    ]
+  },
+  "nivel_39": {
+    "cost": 1587,
+    "title": "Clase Casual - nivel 39",
+    "description": "Nivel 39 de Clase Casual. Los perks se aplican por función según el marcador cl_casual.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "wooden_pickaxe"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless score @s cl_casual matches 39.. run scoreboard players set @s cl_casual 39",
+          "lock_command": "execute unless entity @s[tag=clases_sync] if score @s cl_casual matches 39 run scoreboard players set @s cl_casual 38"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s times 10 50 20"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s subtitle {\"text\": \"Clase Casual\", \"color\": \"aqua\"}"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s title {\"text\": \"¡Nivel 39!\", \"color\": \"gold\", \"bold\": true}"
+        }
+      }
+    ]
+  },
+  "nivel_40": {
+    "cost": 3174,
+    "title": "Clase Casual - nivel 40",
+    "description": "Nivel 40 de Clase Casual. Los perks se aplican por función según el marcador cl_casual.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "wooden_pickaxe"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless score @s cl_casual matches 40.. run scoreboard players set @s cl_casual 40",
+          "lock_command": "execute unless entity @s[tag=clases_sync] if score @s cl_casual matches 40 run scoreboard players set @s cl_casual 39"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "scoreboard players add @s casual_picks 1"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s times 10 70 20"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s subtitle {\"text\": \"Tienes un punto de perk para elegir\", \"color\": \"aqua\"}"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run title @s title {\"text\": \"¡Hito de Casual 40!\", \"color\": \"gold\", \"bold\": true}"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "execute unless entity @s[tag=clases_sync] run tellraw @s [{\"text\": \"Abre /trigger skilltree y elige tu recompensa de Casual.\", \"color\": \"green\"}]"
+        }
+      }
+    ]
+  }
+}

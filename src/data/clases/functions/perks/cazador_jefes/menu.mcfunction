@@ -1,0 +1,22 @@
+tellraw @s [{"text": "── Cazador de jefes · nivel ", "color": "gold"}, {"score": {"name": "@s", "objective": "sub_cazador_jefes"}, "color": "yellow"}, {"text": " ──", "color": "gold"}]
+tellraw @s {"text": "[← Pestañas de perks]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 1"}, "hoverEvent": {"action": "show_text", "contents": "Volver al selector de pestañas"}}
+execute if score @s sub_cazador_jefes matches 1.. run tellraw @s [{"text": "Nv 1: Fuerza 30 s ", "color": "green"}, {"text": "[Usar · 3 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 1901"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_cazador_jefes matches 1.. run tellraw @s {"text": "Nv 1: ???", "color": "dark_gray"}
+execute if score @s sub_cazador_jefes matches 2.. run tellraw @s {"text": "Nv 2: Daño contra jefes y mobs élite +5% ", "color": "green"}
+execute unless score @s sub_cazador_jefes matches 2.. run tellraw @s {"text": "Nv 2: ???", "color": "dark_gray"}
+execute if score @s sub_cazador_jefes matches 3.. run tellraw @s [{"text": "Nv 3: Kit pequeño: pociones de curación y comida ", "color": "green"}, {"text": "[Usar · 3 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 1903"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_cazador_jefes matches 3.. run tellraw @s {"text": "Nv 3: ???", "color": "dark_gray"}
+execute if score @s sub_cazador_jefes matches 4.. run tellraw @s {"text": "Nv 4: Daño contra jefes y mobs élite +10% ", "color": "green"}
+execute unless score @s sub_cazador_jefes matches 4.. run tellraw @s {"text": "Nv 4: ???", "color": "dark_gray"}
+execute if score @s sub_cazador_jefes matches 5.. run tellraw @s [{"text": "Nv 5: Kit mediano: una manzana dorada y pociones de curación ", "color": "green"}, {"text": "[Usar · 6 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 1905"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_cazador_jefes matches 5.. run tellraw @s {"text": "Nv 5: ???", "color": "dark_gray"}
+execute if score @s sub_cazador_jefes matches 6.. run tellraw @s [{"text": "Nv 6: Resistencia 60 s ", "color": "green"}, {"text": "[Usar · 6 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 1906"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_cazador_jefes matches 6.. run tellraw @s {"text": "Nv 6: ???", "color": "dark_gray"}
+execute if score @s sub_cazador_jefes matches 7.. run tellraw @s [{"text": "Nv 7: Pociones de fuerza y aliento de dragón como trofeo de jefe vanilla ", "color": "green"}, {"text": "[Usar · 12 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 1907"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_cazador_jefes matches 7.. run tellraw @s {"text": "Nv 7: ???", "color": "dark_gray"}
+execute if score @s sub_cazador_jefes matches 8.. run tellraw @s [{"text": "Nv 8: Fuerza y resistencia 120 s ", "color": "green"}, {"text": "[Usar · 12 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 1908"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_cazador_jefes matches 8.. run tellraw @s {"text": "Nv 8: ???", "color": "dark_gray"}
+execute if score @s sub_cazador_jefes matches 9.. run tellraw @s {"text": "Nv 9: Daño +15% y resistencia cuerpo a cuerpo +5% (no solo contra élites)", "color": "green"}
+execute unless score @s sub_cazador_jefes matches 9.. run tellraw @s {"text": "Nv 9: ???", "color": "dark_gray"}
+execute if score @s sub_cazador_jefes matches 10.. run tellraw @s [{"text": "Nv 10: Permanente +20%, efecto de 180 s y kit final de pociones y comida ", "color": "green"}, {"text": "[Usar · 24 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 1910"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_cazador_jefes matches 10.. run tellraw @s {"text": "Nv 10: ???", "color": "dark_gray"}

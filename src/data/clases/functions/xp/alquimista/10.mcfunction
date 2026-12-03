@@ -1,0 +1,11 @@
+execute if score @s spb_s39 matches 0 run puffish_skills experience add @s clases:cl_tecnico 10
+execute if score @s spb_s39 matches 1 run puffish_skills experience add @s clases:cl_tecnico 10
+execute if score @s spb_s39 matches 2 run puffish_skills experience add @s clases:cl_tecnico 10
+execute if score @s spb_s39 matches 3 run puffish_skills experience add @s clases:cl_tecnico 10
+execute if score @s spb_s39 matches 4 run puffish_skills experience add @s clases:cl_tecnico 10
+execute if score @s spb_s39 matches 5 run puffish_skills experience add @s clases:cl_tecnico 11
+execute if score @s spb_s39 matches 6 run puffish_skills experience add @s clases:cl_tecnico 11
+execute if score @s spb_s39 matches 7 run puffish_skills experience add @s clases:cl_tecnico 11
+execute if score @s spb_s39 matches 8 run puffish_skills experience add @s clases:cl_tecnico 11
+execute if score @s spb_s39 matches 9 run puffish_skills experience add @s clases:cl_tecnico 11
+execute if score @s spb_s39 matches 10 run puffish_skills experience add @s clases:cl_tecnico 11

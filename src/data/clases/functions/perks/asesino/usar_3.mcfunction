@@ -1,0 +1,2 @@
+execute if score @s cd_asesino_3 matches 1.. run function clases:perks/asesino/espera_3
+execute unless score @s cd_asesino_3 matches 1.. run function clases:perks/asesino/hacer_3

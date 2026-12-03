@@ -1,0 +1,12 @@
+{
+  "unlocked_by_default": false,
+  "exclusive_root": false,
+  "title": "Clase Roleador",
+  "icon": {
+    "type": "item",
+    "data": {
+      "item": "writable_book"
+    }
+  },
+  "background": "textures/gui/advancements/backgrounds/adventure.png"
+}

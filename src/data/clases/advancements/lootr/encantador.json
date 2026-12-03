@@ -1,0 +1,13 @@
+{
+  "criteria": {
+    "opened": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "clases:lootr/encantador"
+      }
+    }
+  },
+  "rewards": {
+    "function": "clases:lootr/feedback/encantador"
+  }
+}

@@ -1,0 +1,20 @@
+execute if score @s am_b00 matches 0.. run scoreboard players operation @s am_l00 = @s am_b00
+execute if score @s am_b01 matches 0.. run scoreboard players operation @s am_l01 = @s am_b01
+execute if score @s am_b02 matches 0.. run scoreboard players operation @s am_l02 = @s am_b02
+execute if score @s am_b03 matches 0.. run scoreboard players operation @s am_l03 = @s am_b03
+execute if score @s am_b04 matches 0.. run scoreboard players operation @s am_l04 = @s am_b04
+execute if score @s am_b05 matches 0.. run scoreboard players operation @s am_l05 = @s am_b05
+execute if score @s am_b06 matches 0.. run scoreboard players operation @s am_l06 = @s am_b06
+execute if score @s am_b07 matches 0.. run scoreboard players operation @s am_l07 = @s am_b07
+execute if score @s am_b08 matches 0.. run scoreboard players operation @s am_l08 = @s am_b08
+execute if score @s am_b09 matches 0.. run scoreboard players operation @s am_l09 = @s am_b09
+execute if score @s am_b10 matches 0.. run scoreboard players operation @s am_l10 = @s am_b10
+execute if score @s am_b11 matches 0.. run scoreboard players operation @s am_l11 = @s am_b11
+execute if score @s am_b12 matches 0.. run scoreboard players operation @s am_l12 = @s am_b12
+execute if score @s am_b13 matches 0.. run scoreboard players operation @s am_l13 = @s am_b13
+execute if score @s am_b14 matches 0.. run scoreboard players operation @s am_l14 = @s am_b14
+execute if score @s am_b15 matches 0.. run scoreboard players operation @s am_l15 = @s am_b15
+execute if score @s am_b16 matches 0.. run scoreboard players operation @s am_l16 = @s am_b16
+execute if score @s am_b17 matches 0.. run scoreboard players operation @s am_l17 = @s am_b17
+execute if score @s am_b18 matches 0.. run scoreboard players operation @s am_l18 = @s am_b18
+scoreboard players set @s am_init 1
