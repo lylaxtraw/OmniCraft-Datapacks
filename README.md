@@ -83,3 +83,7 @@ python3 -m unittest discover -s tests -v
 ```
 
 Consulta las [releases](https://github.com/lylaxtraw/OmniCraft-Datapacks/releases) para descargar versiones publicadas.
+
+## Licencia
+
+El software original de este repositorio se ofrece bajo la [PolyForm Noncommercial License 1.0.0](LICENSE). Esta licencia permite usos no comerciales según sus términos; no concede permiso para usos comerciales. Los mods, dependencias y marcas de terceros mantienen sus propias licencias.
