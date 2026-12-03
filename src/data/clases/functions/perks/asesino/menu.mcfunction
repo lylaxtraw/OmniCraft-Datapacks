@@ -1,0 +1,22 @@
+tellraw @s [{"text": "── Asesino · nivel ", "color": "gold"}, {"score": {"name": "@s", "objective": "sub_asesino"}, "color": "yellow"}, {"text": " ──", "color": "gold"}]
+tellraw @s {"text": "[← Pestañas de perks]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 1"}, "hoverEvent": {"action": "show_text", "contents": "Volver al selector de pestañas"}}
+execute if score @s sub_asesino matches 1.. run tellraw @s {"text": "Nv 1: Velocidad de ataque +5% ", "color": "green"}
+execute unless score @s sub_asesino matches 1.. run tellraw @s {"text": "Nv 1: ???", "color": "dark_gray"}
+execute if score @s sub_asesino matches 2.. run tellraw @s [{"text": "Nv 2: Invisibilidad 30 s ", "color": "green"}, {"text": "[Usar · 3 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 1702"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_asesino matches 2.. run tellraw @s {"text": "Nv 2: ???", "color": "dark_gray"}
+execute if score @s sub_asesino matches 3.. run tellraw @s [{"text": "Nv 3: Kit pequeño: flechas y pociones de velocidad ", "color": "green"}, {"text": "[Usar · 3 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 1703"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_asesino matches 3.. run tellraw @s {"text": "Nv 3: ???", "color": "dark_gray"}
+execute if score @s sub_asesino matches 4.. run tellraw @s [{"text": "Nv 4: Kit mediano: pociones de invisibilidad y comida ", "color": "green"}, {"text": "[Usar · 6 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 1704"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_asesino matches 4.. run tellraw @s {"text": "Nv 4: ???", "color": "dark_gray"}
+execute if score @s sub_asesino matches 5.. run tellraw @s {"text": "Nv 5: Velocidad de ataque +10% y velocidad de movimiento +3% (general) ", "color": "green"}
+execute unless score @s sub_asesino matches 5.. run tellraw @s {"text": "Nv 5: ???", "color": "dark_gray"}
+execute if score @s sub_asesino matches 6.. run tellraw @s [{"text": "Nv 6: Invisibilidad y velocidad 60 s ", "color": "green"}, {"text": "[Usar · 6 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 1706"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_asesino matches 6.. run tellraw @s {"text": "Nv 6: ???", "color": "dark_gray"}
+execute if score @s sub_asesino matches 7.. run tellraw @s [{"text": "Nv 7: Invisibilidad, velocidad y salto mejorado 120 s ", "color": "green"}, {"text": "[Usar · 12 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 1707"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_asesino matches 7.. run tellraw @s {"text": "Nv 7: ???", "color": "dark_gray"}
+execute if score @s sub_asesino matches 8.. run tellraw @s [{"text": "Nv 8: Kit grande con un ítem raro: perlas de ender y pociones de invisibilidad ", "color": "green"}, {"text": "[Usar · 12 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 1708"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_asesino matches 8.. run tellraw @s {"text": "Nv 8: ???", "color": "dark_gray"}
+execute if score @s sub_asesino matches 9.. run tellraw @s {"text": "Nv 9: Velocidad de ataque +15% y velocidad de movimiento +5% (general) ", "color": "green"}
+execute unless score @s sub_asesino matches 9.. run tellraw @s {"text": "Nv 9: ???", "color": "dark_gray"}
+execute if score @s sub_asesino matches 10.. run tellraw @s [{"text": "Nv 10: Permanente +20%, efecto de 180 s y kit final de pociones de invisibilidad ", "color": "green"}, {"text": "[Usar · 24 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 1710"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_asesino matches 10.. run tellraw @s {"text": "Nv 10: ???", "color": "dark_gray"}

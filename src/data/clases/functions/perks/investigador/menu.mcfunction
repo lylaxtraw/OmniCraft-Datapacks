@@ -1,0 +1,22 @@
+tellraw @s [{"text": "── Investigador · nivel ", "color": "gold"}, {"score": {"name": "@s", "objective": "sub_investigador"}, "color": "yellow"}, {"text": " ──", "color": "gold"}]
+tellraw @s {"text": "[← Pestañas de perks]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 1"}, "hoverEvent": {"action": "show_text", "contents": "Volver al selector de pestañas"}}
+execute if score @s sub_investigador matches 1.. run tellraw @s [{"text": "Nv 1: Visión nocturna 30 s ", "color": "green"}, {"text": "[Usar · 3 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 2901"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_investigador matches 1.. run tellraw @s {"text": "Nv 1: ???", "color": "dark_gray"}
+execute if score @s sub_investigador matches 2.. run tellraw @s [{"text": "Nv 2: Kit pequeño: catalejo y papel ", "color": "green"}, {"text": "[Usar · 3 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 2902"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_investigador matches 2.. run tellraw @s {"text": "Nv 2: ???", "color": "dark_gray"}
+execute if score @s sub_investigador matches 3.. run tellraw @s {"text": "Nv 3: Resistencia +5% (no solo contra trampas y explosiones)", "color": "green"}
+execute unless score @s sub_investigador matches 3.. run tellraw @s {"text": "Nv 3: ???", "color": "dark_gray"}
+execute if score @s sub_investigador matches 4.. run tellraw @s [{"text": "Nv 4: Kit mediano: catalejo, brújula y papel ", "color": "green"}, {"text": "[Usar · 6 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 2904"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_investigador matches 4.. run tellraw @s {"text": "Nv 4: ???", "color": "dark_gray"}
+execute if score @s sub_investigador matches 5.. run tellraw @s {"text": "Nv 5: Resistencia +10%", "color": "green"}
+execute unless score @s sub_investigador matches 5.. run tellraw @s {"text": "Nv 5: ???", "color": "dark_gray"}
+execute if score @s sub_investigador matches 6.. run tellraw @s [{"text": "Nv 6: Resplandor a objetivos cercanos 60 s ", "color": "green"}, {"text": "[Usar · 6 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 2906"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_investigador matches 6.. run tellraw @s {"text": "Nv 6: ???", "color": "dark_gray"}
+execute if score @s sub_investigador matches 7.. run tellraw @s {"text": "Nv 7: Resistencia +15%", "color": "green"}
+execute unless score @s sub_investigador matches 7.. run tellraw @s {"text": "Nv 7: ???", "color": "dark_gray"}
+execute if score @s sub_investigador matches 8.. run tellraw @s [{"text": "Nv 8: Visión nocturna y resplandor 120 s ", "color": "green"}, {"text": "[Usar · 12 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 2908"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_investigador matches 8.. run tellraw @s {"text": "Nv 8: ???", "color": "dark_gray"}
+execute if score @s sub_investigador matches 9.. run tellraw @s [{"text": "Nv 9: Kit grande con un ítem raro: catalejo y una brújula de recuperación ", "color": "green"}, {"text": "[Usar · 12 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 2909"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_investigador matches 9.. run tellraw @s {"text": "Nv 9: ???", "color": "dark_gray"}
+execute if score @s sub_investigador matches 10.. run tellraw @s [{"text": "Nv 10: Resistencia +20%, efecto de 180 s y kit final", "color": "green"}, {"text": "[Usar · 24 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 2910"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_investigador matches 10.. run tellraw @s {"text": "Nv 10: ???", "color": "dark_gray"}

@@ -1,0 +1,11 @@
+execute if score @s spb_s8 matches 0 run puffish_skills experience add @s clases:cl_constructor 50
+execute if score @s spb_s8 matches 1 run puffish_skills experience add @s clases:cl_constructor 51
+execute if score @s spb_s8 matches 2 run puffish_skills experience add @s clases:cl_constructor 51
+execute if score @s spb_s8 matches 3 run puffish_skills experience add @s clases:cl_constructor 52
+execute if score @s spb_s8 matches 4 run puffish_skills experience add @s clases:cl_constructor 52
+execute if score @s spb_s8 matches 5 run puffish_skills experience add @s clases:cl_constructor 53
+execute if score @s spb_s8 matches 6 run puffish_skills experience add @s clases:cl_constructor 53
+execute if score @s spb_s8 matches 7 run puffish_skills experience add @s clases:cl_constructor 54
+execute if score @s spb_s8 matches 8 run puffish_skills experience add @s clases:cl_constructor 54
+execute if score @s spb_s8 matches 9 run puffish_skills experience add @s clases:cl_constructor 55
+execute if score @s spb_s8 matches 10 run puffish_skills experience add @s clases:cl_constructor 55

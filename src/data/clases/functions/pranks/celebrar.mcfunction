@@ -1,0 +1,5 @@
+execute unless entity @a[distance=0.1..5,scores={prank_consent=1..},sort=nearest,limit=1] run tellraw @s {"text":"No hay jugadores con consentimiento activo a cinco bloques.","color":"red"}
+execute if entity @a[distance=0.1..5,scores={prank_consent=1..},sort=nearest,limit=1] at @a[distance=0.1..5,scores={prank_consent=1..},sort=nearest,limit=1] run particle minecraft:happy_villager ~ ~1 ~ 0.5 0.7 0.5 0.05 20 force
+execute if entity @a[distance=0.1..5,scores={prank_consent=1..},sort=nearest,limit=1] at @a[distance=0.1..5,scores={prank_consent=1..},sort=nearest,limit=1] run playsound minecraft:block.bell.use master @a[distance=..8] ~ ~ ~ 0.8 1.2
+execute as @a[distance=0.1..5,scores={prank_consent=1..},sort=nearest,limit=1] run tellraw @s {"text":"Un jugador cercano te dedicó una celebración segura. Desactiva tu consentimiento con /trigger pranks set 3.","color":"green"}
+execute if entity @a[distance=0.1..5,scores={prank_consent=1..},sort=nearest,limit=1] run tellraw @s {"text":"Celebración visual enviada; no se modificó ningún objeto, bloque o atributo.","color":"green"}

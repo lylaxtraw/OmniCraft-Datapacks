@@ -1,33 +1,34 @@
 # Guía de trabajo y publicación
 
-## Archivos de esta carpeta
+## Carpetas
 
-- `custom.zip`: único ZIP de entrega; no editarlo directamente.
-- `custom/`: copia de trabajo local, ignorada por Git.
-- `dev/`: herramientas, logs, capturas y notas locales; no se publica.
-- `docs/`, `tests/`, `.github/workflows/`, `README.md` y `LICENSE`: contenido mantenido en el repositorio.
+- `src/`: fuente del datapack. Se edita aquí.
+- `tools/`, `tests/`, `docs/`, `.github/workflows/`: se publican.
+- `custom.zip`: se genera; no se edita ni se sube a Git.
+- `dev/`: logs, capturas, mods y notas locales; no se publica.
 
-El `custom/` actual es ligeramente más reciente que el ZIP solo por la descripción de `pack.mcmeta`; el resto de los 2.681 archivos coincide con el contenido del ZIP. No promociones una copia de trabajo por fecha: usa la checklist y valida el candidato que vayas a entregar.
+## Construir y validar
 
-## Validación local
-
-Con Python 3.11 o posterior, ejecuta desde la raíz:
+Con Python 3.11 o posterior, desde la raíz:
 
 ```sh
+python3 tools/build.py
 python3 -m unittest discover -s tests -v
 ```
 
-Estas pruebas validan el ZIP oficial: CRC, entradas, JSON, pack format y los regresos conocidos de RTP/Lootr. No ejecutan Minecraft ni Forge.
+## Probar en juego
 
-Para comprobar un candidato empaquetado fuera de la raíz, puedes validar temporalmente sustituyendo `custom.zip` solo en una copia de trabajo limpia del repositorio. No guardes ZIPs candidatos en la raíz y no reemplaces el ZIP oficial antes de las pruebas de juego y de actualizar la checklist/checksum.
+1. Haz una copia del mundo.
+2. Copia `custom.zip` a `world/datapacks/` sin extraer.
+3. Ejecuta `/reload`, revisa el log y completa [`checklist.md`](checklist.md).
 
-## Pruebas en juego y promoción
+## Publicar una versión
 
-1. Conserva una copia del mundo y usa Minecraft Java 1.20.1 con Forge y las mismas versiones de mods que Aternos.
-2. Instala el candidato como ZIP en `saves/<mundo>/datapacks/`, ejecuta `/reload` y revisa `latest.log`.
-3. Completa las pruebas pendientes en [`checklist.md`](checklist.md). Distingue claramente entre validación estática y comportamiento probado dentro del juego.
-4. Comprueba CRC, rutas duplicadas, archivos JSON, llamadas a funciones y SHA-256 del candidato.
-5. Actualiza el SHA-256 y el estado de pruebas en la checklist antes de promover el candidato como `custom.zip`.
-6. Deja un solo ZIP de entrega en la raíz. Sube ese ZIP a `world/datapacks/` sin descomprimir y conserva la copia de seguridad del mundo.
+Con los cambios ya en `main` y probados:
 
-El workflow de GitHub comprueba el `custom.zip` versionado. No incluye las herramientas ni los logs locales de `dev/`.
+```sh
+git tag v1.0.0
+git push origin v1.0.0
+```
+
+El workflow construye, prueba y publica `custom.zip` con su SHA-256 en Releases.

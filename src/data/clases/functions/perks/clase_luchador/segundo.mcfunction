@@ -1,0 +1,14 @@
+execute if score @s cl_luchador matches 10..19 unless score @s ap_clase_luchador_0 matches 1 run attribute @s minecraft:generic.attack_damage modifier remove 9d77c846-f33a-51d7-80aa-5723f50c171a
+execute if score @s cl_luchador matches 10..19 unless score @s ap_clase_luchador_0 matches 1 run execute store success score @s tmp run attribute @s minecraft:generic.attack_damage modifier add 9d77c846-f33a-51d7-80aa-5723f50c171a "clase_luchador" 0.02 multiply_base
+execute if score @s cl_luchador matches 10..19 unless score @s ap_clase_luchador_0 matches 1 run execute if score @s tmp matches 1 run scoreboard players set @s ap_clase_luchador_0 1
+execute if score @s cl_luchador matches 20..29 unless score @s ap_clase_luchador_0 matches 2 run attribute @s minecraft:generic.attack_damage modifier remove 9d77c846-f33a-51d7-80aa-5723f50c171a
+execute if score @s cl_luchador matches 20..29 unless score @s ap_clase_luchador_0 matches 2 run execute store success score @s tmp run attribute @s minecraft:generic.attack_damage modifier add 9d77c846-f33a-51d7-80aa-5723f50c171a "clase_luchador" 0.04 multiply_base
+execute if score @s cl_luchador matches 20..29 unless score @s ap_clase_luchador_0 matches 2 run execute if score @s tmp matches 1 run scoreboard players set @s ap_clase_luchador_0 2
+execute if score @s cl_luchador matches 30..39 unless score @s ap_clase_luchador_0 matches 3 run attribute @s minecraft:generic.attack_damage modifier remove 9d77c846-f33a-51d7-80aa-5723f50c171a
+execute if score @s cl_luchador matches 30..39 unless score @s ap_clase_luchador_0 matches 3 run execute store success score @s tmp run attribute @s minecraft:generic.attack_damage modifier add 9d77c846-f33a-51d7-80aa-5723f50c171a "clase_luchador" 0.06 multiply_base
+execute if score @s cl_luchador matches 30..39 unless score @s ap_clase_luchador_0 matches 3 run execute if score @s tmp matches 1 run scoreboard players set @s ap_clase_luchador_0 3
+execute if score @s cl_luchador matches 40..49 unless score @s ap_clase_luchador_0 matches 4 run attribute @s minecraft:generic.attack_damage modifier remove 9d77c846-f33a-51d7-80aa-5723f50c171a
+execute if score @s cl_luchador matches 40..49 unless score @s ap_clase_luchador_0 matches 4 run execute store success score @s tmp run attribute @s minecraft:generic.attack_damage modifier add 9d77c846-f33a-51d7-80aa-5723f50c171a "clase_luchador" 0.08 multiply_base
+execute if score @s cl_luchador matches 40..49 unless score @s ap_clase_luchador_0 matches 4 run execute if score @s tmp matches 1 run scoreboard players set @s ap_clase_luchador_0 4
+execute unless score @s cl_luchador matches 10.. run attribute @s minecraft:generic.attack_damage modifier remove 9d77c846-f33a-51d7-80aa-5723f50c171a
+execute unless score @s cl_luchador matches 10.. run scoreboard players set @s ap_clase_luchador_0 0

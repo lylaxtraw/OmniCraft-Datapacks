@@ -1,0 +1,22 @@
+tellraw @s [{"text": "── Ingeniero civil · nivel ", "color": "gold"}, {"score": {"name": "@s", "objective": "sub_ingeniero_civil"}, "color": "yellow"}, {"text": " ──", "color": "gold"}]
+tellraw @s {"text": "[← Pestañas de perks]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 1"}, "hoverEvent": {"action": "show_text", "contents": "Volver al selector de pestañas"}}
+execute if score @s sub_ingeniero_civil matches 1.. run tellraw @s {"text": "Nv 1: Velocidad de movimiento +5% (aplica en general)", "color": "green"}
+execute unless score @s sub_ingeniero_civil matches 1.. run tellraw @s {"text": "Nv 1: ???", "color": "dark_gray"}
+execute if score @s sub_ingeniero_civil matches 2.. run tellraw @s [{"text": "Nv 2: Kit pequeño: rieles y bloques de camino ", "color": "green"}, {"text": "[Usar · 3 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 602"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_ingeniero_civil matches 2.. run tellraw @s {"text": "Nv 2: ???", "color": "dark_gray"}
+execute if score @s sub_ingeniero_civil matches 3.. run tellraw @s [{"text": "Nv 3: Velocidad 30 s ", "color": "green"}, {"text": "[Usar · 3 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 603"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_ingeniero_civil matches 3.. run tellraw @s {"text": "Nv 3: ???", "color": "dark_gray"}
+execute if score @s sub_ingeniero_civil matches 4.. run tellraw @s [{"text": "Nv 4: Kit mediano: rieles, barandillas y bloques de camino ", "color": "green"}, {"text": "[Usar · 6 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 604"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_ingeniero_civil matches 4.. run tellraw @s {"text": "Nv 4: ???", "color": "dark_gray"}
+execute if score @s sub_ingeniero_civil matches 5.. run tellraw @s [{"text": "Nv 5: Velocidad 60 s ", "color": "green"}, {"text": "[Usar · 6 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 605"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_ingeniero_civil matches 5.. run tellraw @s {"text": "Nv 5: ???", "color": "dark_gray"}
+execute if score @s sub_ingeniero_civil matches 6.. run tellraw @s {"text": "Nv 6: Velocidad de movimiento +10% (aplica en general)", "color": "green"}
+execute unless score @s sub_ingeniero_civil matches 6.. run tellraw @s {"text": "Nv 6: ???", "color": "dark_gray"}
+execute if score @s sub_ingeniero_civil matches 7.. run tellraw @s [{"text": "Nv 7: Velocidad y salto mejorado 120 s ", "color": "green"}, {"text": "[Usar · 12 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 607"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_ingeniero_civil matches 7.. run tellraw @s {"text": "Nv 7: ???", "color": "dark_gray"}
+execute if score @s sub_ingeniero_civil matches 8.. run tellraw @s {"text": "Nv 8: Velocidad de movimiento +15% (aplica en general)", "color": "green"}
+execute unless score @s sub_ingeniero_civil matches 8.. run tellraw @s {"text": "Nv 8: ???", "color": "dark_gray"}
+execute if score @s sub_ingeniero_civil matches 9.. run tellraw @s [{"text": "Nv 9: Rieles, brújula y perlas de viaje (alternativa vanilla a Waystones) ", "color": "green"}, {"text": "[Usar · 12 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 609"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_ingeniero_civil matches 9.. run tellraw @s {"text": "Nv 9: ???", "color": "dark_gray"}
+execute if score @s sub_ingeniero_civil matches 10.. run tellraw @s [{"text": "Nv 10: Velocidad de movimiento +20%, efecto de área y kit final", "color": "green"}, {"text": "[Usar · 24 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 610"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_ingeniero_civil matches 10.. run tellraw @s {"text": "Nv 10: ???", "color": "dark_gray"}

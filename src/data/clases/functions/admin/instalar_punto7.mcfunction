@@ -1,0 +1,14 @@
+scoreboard objectives add horas trigger
+scoreboard objectives add hplay dummy
+scoreboard objectives add hreq dummy
+scoreboard objectives add hweekid dummy
+scoreboard objectives add hweek dummy
+scoreboard objectives add hcfg dummy
+scoreboard objectives add hcalc dummy
+scoreboard objectives add hrem dummy
+scoreboard objectives add hleft dummy
+scoreboard objectives add top_ticks dummy
+scoreboard objectives add top_slot dummy
+scoreboard objectives add fac_id dummy
+scoreboard objectives add ui_ok dummy
+scoreboard objectives add action_ok dummy

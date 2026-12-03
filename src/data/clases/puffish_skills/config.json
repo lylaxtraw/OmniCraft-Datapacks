@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "categories": [
+    "cl_constructor",
+    "cl_luchador",
+    "cl_roleador",
+    "cl_tecnico",
+    "cl_casual",
+    "cl_terreneitor"
+  ]
+}

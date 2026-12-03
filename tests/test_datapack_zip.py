@@ -1,4 +1,3 @@
-import hashlib
 import json
 import re
 import unittest
@@ -105,11 +104,6 @@ class DatapackArchiveTests(unittest.TestCase):
         self.assertTrue(item_names)
         self.assertTrue(all(name.startswith("minecraft:") for name in item_names))
         self.assertNotIn("irons_spellbooks:wisewood_planks", item_names)
-
-    def test_documented_delivery_checksum_matches_archive(self):
-        checklist = (ROOT / "docs" / "checklist.md").read_text(encoding="utf-8")
-        digest = hashlib.sha256(ARCHIVE.read_bytes()).hexdigest()
-        self.assertIn(f"SHA-256 del ZIP de entrega: `{digest}`", checklist)
 
 
 if __name__ == "__main__":

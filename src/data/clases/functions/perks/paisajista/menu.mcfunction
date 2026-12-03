@@ -1,0 +1,22 @@
+tellraw @s [{"text": "── Paisajista · nivel ", "color": "gold"}, {"score": {"name": "@s", "objective": "sub_paisajista"}, "color": "yellow"}, {"text": " ──", "color": "gold"}]
+tellraw @s {"text": "[← Pestañas de perks]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 1"}, "hoverEvent": {"action": "show_text", "contents": "Volver al selector de pestañas"}}
+execute if score @s sub_paisajista matches 1.. run tellraw @s {"text": "Nv 1: Velocidad con hacha +5% al talar y recolectar hojas", "color": "green"}
+execute unless score @s sub_paisajista matches 1.. run tellraw @s {"text": "Nv 1: ???", "color": "dark_gray"}
+execute if score @s sub_paisajista matches 2.. run tellraw @s [{"text": "Nv 2: Prisa 30 s ", "color": "green"}, {"text": "[Usar · 3 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 402"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_paisajista matches 2.. run tellraw @s {"text": "Nv 2: ???", "color": "dark_gray"}
+execute if score @s sub_paisajista matches 3.. run tellraw @s [{"text": "Nv 3: Kit pequeño: semillas y esquejes ", "color": "green"}, {"text": "[Usar · 3 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 403"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_paisajista matches 3.. run tellraw @s {"text": "Nv 3: ???", "color": "dark_gray"}
+execute if score @s sub_paisajista matches 4.. run tellraw @s [{"text": "Nv 4: Kit mediano: harina de hueso y plantones ", "color": "green"}, {"text": "[Usar · 6 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 404"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_paisajista matches 4.. run tellraw @s {"text": "Nv 4: ???", "color": "dark_gray"}
+execute if score @s sub_paisajista matches 5.. run tellraw @s {"text": "Nv 5: Fortuna +10% al recolectar (reemplaza la cosecha extra)", "color": "green"}
+execute unless score @s sub_paisajista matches 5.. run tellraw @s {"text": "Nv 5: ???", "color": "dark_gray"}
+execute if score @s sub_paisajista matches 6.. run tellraw @s [{"text": "Nv 6: Regeneración 60 s (general) ", "color": "green"}, {"text": "[Usar · 6 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 406"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_paisajista matches 6.. run tellraw @s {"text": "Nv 6: ???", "color": "dark_gray"}
+execute if score @s sub_paisajista matches 7.. run tellraw @s [{"text": "Nv 7: Regeneración y prisa 120 s ", "color": "green"}, {"text": "[Usar · 12 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 407"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_paisajista matches 7.. run tellraw @s {"text": "Nv 7: ???", "color": "dark_gray"}
+execute if score @s sub_paisajista matches 8.. run tellraw @s [{"text": "Nv 8: Kit grande con un ítem raro: harina de hueso y tierra rica ", "color": "green"}, {"text": "[Usar · 12 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 408"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_paisajista matches 8.. run tellraw @s {"text": "Nv 8: ???", "color": "dark_gray"}
+execute if score @s sub_paisajista matches 9.. run tellraw @s {"text": "Nv 9: Velocidad con hacha +15% y fortuna +15%", "color": "green"}
+execute unless score @s sub_paisajista matches 9.. run tellraw @s {"text": "Nv 9: ???", "color": "dark_gray"}
+execute if score @s sub_paisajista matches 10.. run tellraw @s [{"text": "Nv 10: Velocidad con hacha +20%, fortuna +20% y kit final de semillas", "color": "green"}, {"text": "[Usar · 24 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 410"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_paisajista matches 10.. run tellraw @s {"text": "Nv 10: ???", "color": "dark_gray"}

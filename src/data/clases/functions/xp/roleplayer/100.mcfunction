@@ -1,0 +1,11 @@
+execute if score @s spb_s23 matches 0 run puffish_skills experience add @s clases:cl_roleador 100
+execute if score @s spb_s23 matches 1 run puffish_skills experience add @s clases:cl_roleador 101
+execute if score @s spb_s23 matches 2 run puffish_skills experience add @s clases:cl_roleador 102
+execute if score @s spb_s23 matches 3 run puffish_skills experience add @s clases:cl_roleador 103
+execute if score @s spb_s23 matches 4 run puffish_skills experience add @s clases:cl_roleador 104
+execute if score @s spb_s23 matches 5 run puffish_skills experience add @s clases:cl_roleador 105
+execute if score @s spb_s23 matches 6 run puffish_skills experience add @s clases:cl_roleador 106
+execute if score @s spb_s23 matches 7 run puffish_skills experience add @s clases:cl_roleador 107
+execute if score @s spb_s23 matches 8 run puffish_skills experience add @s clases:cl_roleador 108
+execute if score @s spb_s23 matches 9 run puffish_skills experience add @s clases:cl_roleador 109
+execute if score @s spb_s23 matches 10 run puffish_skills experience add @s clases:cl_roleador 110

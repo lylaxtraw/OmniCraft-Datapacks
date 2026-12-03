@@ -1,0 +1,22 @@
+tellraw @s [{"text": "── Mago de batalla · nivel ", "color": "gold"}, {"score": {"name": "@s", "objective": "sub_mago_batalla"}, "color": "yellow"}, {"text": " ──", "color": "gold"}]
+tellraw @s {"text": "[← Pestañas de perks]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 1"}, "hoverEvent": {"action": "show_text", "contents": "Volver al selector de pestañas"}}
+execute if score @s sub_mago_batalla matches 1.. run tellraw @s [{"text": "Nv 1: Regeneración de maná +30% durante 30 s ", "color": "green"}, {"text": "[Usar · 3 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 1601"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_mago_batalla matches 1.. run tellraw @s {"text": "Nv 1: ???", "color": "dark_gray"}
+execute if score @s sub_mago_batalla matches 2.. run tellraw @s [{"text": "Nv 2: Kit pequeño: tinta común y esencia arcana ", "color": "green"}, {"text": "[Usar · 3 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 1602"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_mago_batalla matches 2.. run tellraw @s {"text": "Nv 2: ???", "color": "dark_gray"}
+execute if score @s sub_mago_batalla matches 3.. run tellraw @s {"text": "Nv 3: Maná máximo +5% ", "color": "green"}
+execute unless score @s sub_mago_batalla matches 3.. run tellraw @s {"text": "Nv 3: ???", "color": "dark_gray"}
+execute if score @s sub_mago_batalla matches 4.. run tellraw @s {"text": "Nv 4: Maná máximo +10% ", "color": "green"}
+execute unless score @s sub_mago_batalla matches 4.. run tellraw @s {"text": "Nv 4: ???", "color": "dark_gray"}
+execute if score @s sub_mago_batalla matches 5.. run tellraw @s [{"text": "Nv 5: Regeneración de maná +30% durante 60 s ", "color": "green"}, {"text": "[Usar · 6 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 1605"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_mago_batalla matches 5.. run tellraw @s {"text": "Nv 5: ???", "color": "dark_gray"}
+execute if score @s sub_mago_batalla matches 6.. run tellraw @s [{"text": "Nv 6: Kit mediano: tinta poco común y esencia arcana ", "color": "green"}, {"text": "[Usar · 6 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 1606"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_mago_batalla matches 6.. run tellraw @s {"text": "Nv 6: ???", "color": "dark_gray"}
+execute if score @s sub_mago_batalla matches 7.. run tellraw @s [{"text": "Nv 7: Kit grande con un ítem raro: tinta rara y un pergamino de hechizo ", "color": "green"}, {"text": "[Usar · 12 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 1607"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_mago_batalla matches 7.. run tellraw @s {"text": "Nv 7: ???", "color": "dark_gray"}
+execute if score @s sub_mago_batalla matches 8.. run tellraw @s [{"text": "Nv 8: Escudo mágico: absorción 120 s (general) ", "color": "green"}, {"text": "[Usar · 12 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 1608"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_mago_batalla matches 8.. run tellraw @s {"text": "Nv 8: ???", "color": "dark_gray"}
+execute if score @s sub_mago_batalla matches 9.. run tellraw @s {"text": "Nv 9: Maná máximo +15% y resistencia a hechizos +10% (general) ", "color": "green"}
+execute unless score @s sub_mago_batalla matches 9.. run tellraw @s {"text": "Nv 9: ???", "color": "dark_gray"}
+execute if score @s sub_mago_batalla matches 10.. run tellraw @s [{"text": "Nv 10: Permanente +20%, efecto de 180 s y kit final de tinta y esencia arcana ", "color": "green"}, {"text": "[Usar · 24 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 1610"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_mago_batalla matches 10.. run tellraw @s {"text": "Nv 10: ???", "color": "dark_gray"}

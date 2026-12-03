@@ -1,0 +1,22 @@
+tellraw @s [{"text": "── Líder de facción · nivel ", "color": "gold"}, {"score": {"name": "@s", "objective": "sub_lider_faccion"}, "color": "yellow"}, {"text": " ──", "color": "gold"}]
+tellraw @s {"text": "[← Pestañas de perks]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 1"}, "hoverEvent": {"action": "show_text", "contents": "Volver al selector de pestañas"}}
+execute if score @s sub_lider_faccion matches 1.. run tellraw @s [{"text": "Nv 1: Kit pequeño: estandartes y mapas ", "color": "green"}, {"text": "[Usar · 3 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 2801"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_lider_faccion matches 1.. run tellraw @s {"text": "Nv 1: ???", "color": "dark_gray"}
+execute if score @s sub_lider_faccion matches 2.. run tellraw @s {"text": "Nv 2: Experiencia recibida por ti +5% (no se comparte con el equipo)", "color": "green"}
+execute unless score @s sub_lider_faccion matches 2.. run tellraw @s {"text": "Nv 2: ???", "color": "dark_gray"}
+execute if score @s sub_lider_faccion matches 3.. run tellraw @s [{"text": "Nv 3: Resplandor a los miembros de tu equipo 30 s ", "color": "green"}, {"text": "[Usar · 3 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 2803"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_lider_faccion matches 3.. run tellraw @s {"text": "Nv 3: ???", "color": "dark_gray"}
+execute if score @s sub_lider_faccion matches 4.. run tellraw @s [{"text": "Nv 4: Velocidad en área para tu equipo 60 s ", "color": "green"}, {"text": "[Usar · 6 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 2804"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_lider_faccion matches 4.. run tellraw @s {"text": "Nv 4: ???", "color": "dark_gray"}
+execute if score @s sub_lider_faccion matches 5.. run tellraw @s [{"text": "Nv 5: Kit mediano: estandartes, mapas y comida ", "color": "green"}, {"text": "[Usar · 6 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 2805"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_lider_faccion matches 5.. run tellraw @s {"text": "Nv 5: ???", "color": "dark_gray"}
+execute if score @s sub_lider_faccion matches 6.. run tellraw @s {"text": "Nv 6: Experiencia recibida por ti +10%", "color": "green"}
+execute unless score @s sub_lider_faccion matches 6.. run tellraw @s {"text": "Nv 6: ???", "color": "dark_gray"}
+execute if score @s sub_lider_faccion matches 7.. run tellraw @s {"text": "Nv 7: Experiencia recibida por ti +15%", "color": "green"}
+execute unless score @s sub_lider_faccion matches 7.. run tellraw @s {"text": "Nv 7: ???", "color": "dark_gray"}
+execute if score @s sub_lider_faccion matches 8.. run tellraw @s [{"text": "Nv 8: Fuerza y resistencia en área para tu equipo 120 s ", "color": "green"}, {"text": "[Usar · 12 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 2808"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_lider_faccion matches 8.. run tellraw @s {"text": "Nv 8: ???", "color": "dark_gray"}
+execute if score @s sub_lider_faccion matches 9.. run tellraw @s [{"text": "Nv 9: Estandartes, brújula y perlas de viaje (alternativa vanilla a Waystones) ", "color": "green"}, {"text": "[Usar · 12 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 2809"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_lider_faccion matches 9.. run tellraw @s {"text": "Nv 9: ???", "color": "dark_gray"}
+execute if score @s sub_lider_faccion matches 10.. run tellraw @s [{"text": "Nv 10: Experiencia recibida por ti +20%, efecto de área y kit final", "color": "green"}, {"text": "[Usar · 24 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 2810"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_lider_faccion matches 10.. run tellraw @s {"text": "Nv 10: ???", "color": "dark_gray"}

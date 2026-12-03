@@ -1,0 +1,12 @@
+{
+  "unlocked_by_default": false,
+  "exclusive_root": false,
+  "title": "Clase Terreneitor",
+  "icon": {
+    "type": "item",
+    "data": {
+      "item": "nether_star"
+    }
+  },
+  "background": "textures/gui/advancements/backgrounds/end.png"
+}

@@ -1,0 +1,22 @@
+tellraw @s [{"text": "── Roleplayer · nivel ", "color": "gold"}, {"score": {"name": "@s", "objective": "sub_roleplayer"}, "color": "yellow"}, {"text": " ──", "color": "gold"}]
+tellraw @s {"text": "[← Pestañas de perks]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 1"}, "hoverEvent": {"action": "show_text", "contents": "Volver al selector de pestañas"}}
+execute if score @s sub_roleplayer matches 1.. run tellraw @s [{"text": "Nv 1: Invisibilidad 30 s ", "color": "green"}, {"text": "[Usar · 3 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 2301"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_roleplayer matches 1.. run tellraw @s {"text": "Nv 1: ???", "color": "dark_gray"}
+execute if score @s sub_roleplayer matches 2.. run tellraw @s {"text": "Nv 2: Resistencia +5% (reemplaza la reducción de duración negativa)", "color": "green"}
+execute unless score @s sub_roleplayer matches 2.. run tellraw @s {"text": "Nv 2: ???", "color": "dark_gray"}
+execute if score @s sub_roleplayer matches 3.. run tellraw @s [{"text": "Nv 3: Kit pequeño: cuero y tintes para vestuario ", "color": "green"}, {"text": "[Usar · 3 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 2303"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_roleplayer matches 3.. run tellraw @s {"text": "Nv 3: ???", "color": "dark_gray"}
+execute if score @s sub_roleplayer matches 4.. run tellraw @s [{"text": "Nv 4: Kit mediano: armadura de cuero teñida y estandartes ", "color": "green"}, {"text": "[Usar · 6 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 2304"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_roleplayer matches 4.. run tellraw @s {"text": "Nv 4: ???", "color": "dark_gray"}
+execute if score @s sub_roleplayer matches 5.. run tellraw @s [{"text": "Nv 5: Invisibilidad y velocidad 60 s ", "color": "green"}, {"text": "[Usar · 6 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 2305"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_roleplayer matches 5.. run tellraw @s {"text": "Nv 5: ???", "color": "dark_gray"}
+execute if score @s sub_roleplayer matches 6.. run tellraw @s {"text": "Nv 6: Resistencia +10%", "color": "green"}
+execute unless score @s sub_roleplayer matches 6.. run tellraw @s {"text": "Nv 6: ???", "color": "dark_gray"}
+execute if score @s sub_roleplayer matches 7.. run tellraw @s {"text": "Nv 7: Resistencia +15%", "color": "green"}
+execute unless score @s sub_roleplayer matches 7.. run tellraw @s {"text": "Nv 7: ???", "color": "dark_gray"}
+execute if score @s sub_roleplayer matches 8.. run tellraw @s [{"text": "Nv 8: Vestuario de cuero y máscara de calabaza tallada (alternativa a cabeza) ", "color": "green"}, {"text": "[Usar · 12 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 2308"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_roleplayer matches 8.. run tellraw @s {"text": "Nv 8: ???", "color": "dark_gray"}
+execute if score @s sub_roleplayer matches 9.. run tellraw @s [{"text": "Nv 9: Invisibilidad, velocidad y salto mejorado 120 s ", "color": "green"}, {"text": "[Usar · 12 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 2309"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_roleplayer matches 9.. run tellraw @s {"text": "Nv 9: ???", "color": "dark_gray"}
+execute if score @s sub_roleplayer matches 10.. run tellraw @s [{"text": "Nv 10: Resistencia +20%, efecto de 180 s y kit final", "color": "green"}, {"text": "[Usar · 24 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 2310"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_roleplayer matches 10.. run tellraw @s {"text": "Nv 10: ???", "color": "dark_gray"}

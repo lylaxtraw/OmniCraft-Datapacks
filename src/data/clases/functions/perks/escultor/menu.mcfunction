@@ -1,0 +1,22 @@
+tellraw @s [{"text": "── Escultor · nivel ", "color": "gold"}, {"score": {"name": "@s", "objective": "sub_escultor"}, "color": "yellow"}, {"text": " ──", "color": "gold"}]
+tellraw @s {"text": "[← Pestañas de perks]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 1"}, "hoverEvent": {"action": "show_text", "contents": "Volver al selector de pestañas"}}
+execute if score @s sub_escultor matches 1.. run tellraw @s [{"text": "Nv 1: Kit pequeño: arcilla y tintes ", "color": "green"}, {"text": "[Usar · 3 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 1001"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_escultor matches 1.. run tellraw @s {"text": "Nv 1: ???", "color": "dark_gray"}
+execute if score @s sub_escultor matches 2.. run tellraw @s [{"text": "Nv 2: Resplandor a mobs cercanos 30 s (general) ", "color": "green"}, {"text": "[Usar · 3 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 1002"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_escultor matches 2.. run tellraw @s {"text": "Nv 2: ???", "color": "dark_gray"}
+execute if score @s sub_escultor matches 3.. run tellraw @s {"text": "Nv 3: Fortuna +5% (equivalente a recuperar bloques de forma)", "color": "green"}
+execute unless score @s sub_escultor matches 3.. run tellraw @s {"text": "Nv 3: ???", "color": "dark_gray"}
+execute if score @s sub_escultor matches 4.. run tellraw @s [{"text": "Nv 4: Kit mediano: bloques de forma y tintes ", "color": "green"}, {"text": "[Usar · 6 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 1004"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_escultor matches 4.. run tellraw @s {"text": "Nv 4: ???", "color": "dark_gray"}
+execute if score @s sub_escultor matches 5.. run tellraw @s {"text": "Nv 5: Fortuna +10% y coste de reparación -5%", "color": "green"}
+execute unless score @s sub_escultor matches 5.. run tellraw @s {"text": "Nv 5: ???", "color": "dark_gray"}
+execute if score @s sub_escultor matches 6.. run tellraw @s [{"text": "Nv 6: Resplandor a mobs cercanos 60 s (general) ", "color": "green"}, {"text": "[Usar · 6 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 1006"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_escultor matches 6.. run tellraw @s {"text": "Nv 6: ???", "color": "dark_gray"}
+execute if score @s sub_escultor matches 7.. run tellraw @s {"text": "Nv 7: Fortuna +15% y coste de reparación -5%", "color": "green"}
+execute unless score @s sub_escultor matches 7.. run tellraw @s {"text": "Nv 7: ???", "color": "dark_gray"}
+execute if score @s sub_escultor matches 8.. run tellraw @s [{"text": "Nv 8: Resplandor en área 120 s (general) ", "color": "green"}, {"text": "[Usar · 12 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 1008"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_escultor matches 8.. run tellraw @s {"text": "Nv 8: ???", "color": "dark_gray"}
+execute if score @s sub_escultor matches 9.. run tellraw @s [{"text": "Nv 9: Kit grande con un ítem raro: bloques de forma y un tinte raro ", "color": "green"}, {"text": "[Usar · 12 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 1009"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_escultor matches 9.. run tellraw @s {"text": "Nv 9: ???", "color": "dark_gray"}
+execute if score @s sub_escultor matches 10.. run tellraw @s [{"text": "Nv 10: Fortuna +20%, coste de reparación -20% y kit final", "color": "green"}, {"text": "[Usar · 24 h]", "color": "yellow", "clickEvent": {"action": "run_command", "value": "/trigger perks set 1010"}, "hoverEvent": {"action": "show_text", "contents": "Cooldown: cuenta solo tiempo conectado"}}]
+execute unless score @s sub_escultor matches 10.. run tellraw @s {"text": "Nv 10: ???", "color": "dark_gray"}

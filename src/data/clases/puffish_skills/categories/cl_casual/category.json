@@ -1,0 +1,12 @@
+{
+  "unlocked_by_default": false,
+  "exclusive_root": false,
+  "title": "Clase Casual",
+  "icon": {
+    "type": "item",
+    "data": {
+      "item": "wooden_pickaxe"
+    }
+  },
+  "background": "textures/gui/advancements/backgrounds/husbandry.png"
+}

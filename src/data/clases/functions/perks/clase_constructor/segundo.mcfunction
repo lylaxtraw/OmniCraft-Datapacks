@@ -1,0 +1,14 @@
+execute if score @s cl_constructor matches 10..19 unless score @s ap_clase_constructor_0 matches 1 run attribute @s puffish_attributes:mining_speed modifier remove 4783137f-8990-56c3-958d-0226958dc473
+execute if score @s cl_constructor matches 10..19 unless score @s ap_clase_constructor_0 matches 1 run execute store success score @s tmp run attribute @s puffish_attributes:mining_speed modifier add 4783137f-8990-56c3-958d-0226958dc473 "clase_constructor" 0.02 multiply_base
+execute if score @s cl_constructor matches 10..19 unless score @s ap_clase_constructor_0 matches 1 run execute if score @s tmp matches 1 run scoreboard players set @s ap_clase_constructor_0 1
+execute if score @s cl_constructor matches 20..29 unless score @s ap_clase_constructor_0 matches 2 run attribute @s puffish_attributes:mining_speed modifier remove 4783137f-8990-56c3-958d-0226958dc473
+execute if score @s cl_constructor matches 20..29 unless score @s ap_clase_constructor_0 matches 2 run execute store success score @s tmp run attribute @s puffish_attributes:mining_speed modifier add 4783137f-8990-56c3-958d-0226958dc473 "clase_constructor" 0.04 multiply_base
+execute if score @s cl_constructor matches 20..29 unless score @s ap_clase_constructor_0 matches 2 run execute if score @s tmp matches 1 run scoreboard players set @s ap_clase_constructor_0 2
+execute if score @s cl_constructor matches 30..39 unless score @s ap_clase_constructor_0 matches 3 run attribute @s puffish_attributes:mining_speed modifier remove 4783137f-8990-56c3-958d-0226958dc473
+execute if score @s cl_constructor matches 30..39 unless score @s ap_clase_constructor_0 matches 3 run execute store success score @s tmp run attribute @s puffish_attributes:mining_speed modifier add 4783137f-8990-56c3-958d-0226958dc473 "clase_constructor" 0.06 multiply_base
+execute if score @s cl_constructor matches 30..39 unless score @s ap_clase_constructor_0 matches 3 run execute if score @s tmp matches 1 run scoreboard players set @s ap_clase_constructor_0 3
+execute if score @s cl_constructor matches 40..49 unless score @s ap_clase_constructor_0 matches 4 run attribute @s puffish_attributes:mining_speed modifier remove 4783137f-8990-56c3-958d-0226958dc473
+execute if score @s cl_constructor matches 40..49 unless score @s ap_clase_constructor_0 matches 4 run execute store success score @s tmp run attribute @s puffish_attributes:mining_speed modifier add 4783137f-8990-56c3-958d-0226958dc473 "clase_constructor" 0.08 multiply_base
+execute if score @s cl_constructor matches 40..49 unless score @s ap_clase_constructor_0 matches 4 run execute if score @s tmp matches 1 run scoreboard players set @s ap_clase_constructor_0 4
+execute unless score @s cl_constructor matches 10.. run attribute @s puffish_attributes:mining_speed modifier remove 4783137f-8990-56c3-958d-0226958dc473
+execute unless score @s cl_constructor matches 10.. run scoreboard players set @s ap_clase_constructor_0 0
