@@ -226,7 +226,7 @@ scoreboard objectives modify cl_roleador displayname {"text":"Roleador","color":
 scoreboard objectives modify cl_tecnico displayname {"text":"Técnico","color":"aqua"}
 scoreboard objectives modify cl_casual displayname {"text":"Casual","color":"gray"}
 scoreboard objectives modify cl_terreneitor displayname {"text":"Terreneitor","color":"green"}
-scoreboard objectives setdisplay sidebar nivel_general
+scoreboard objectives setdisplay sidebar
 execute unless score #custom_p8_ready nivel_general matches 1 run function clases:admin/instalar_p8
 scoreboard players set #custom_p8_ready nivel_general 1
 execute unless score #custom_conversion_ready nivel_general matches 1 run function clases:admin/instalar_conversion
