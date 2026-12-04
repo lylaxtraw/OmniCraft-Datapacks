@@ -1,2 +1,1 @@
-execute unless dimension minecraft:overworld run tellraw @s {"text":"Debes ejecutar este comando en el Overworld.","color":"red"}
-execute if dimension minecraft:overworld rotated ~ 0 run function clases:admin/spawn/generar_overworld
+tellraw @s [{"text": "El generador BORRA todo en 43x43 bloques (3 hacia abajo, 12 hacia arriba) alrededor de ti. ", "color": "red"}, {"text": "[Confirmar]", "color": "green", "bold": true, "clickEvent": {"action": "run_command", "value": "/function clases:admin/spawn/confirmar"}}]
