@@ -56,3 +56,4 @@ scoreboard players enable @a afk
 execute as @a[scores={afk=1}] run function clases:afk/activar
 execute as @a[scores={afk=2}] run function clases:afk/desactivar
 scoreboard players set @a[scores={afk=1..}] afk 0
+execute at @e[type=minecraft:marker,tag=clases_rtp_button] run function clases:admin/spawn/boton
