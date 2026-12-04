@@ -113,10 +113,6 @@
             "type": "minecraft:player",
             "nbt": "{Tags:[\"sub_alquimista\"]}"
           }
-        },
-        {
-          "condition": "minecraft:random_chance",
-          "chance": 0.5
         }
       ]
     },
@@ -232,10 +228,6 @@
             "type": "minecraft:player",
             "nbt": "{Tags:[\"sub_aplanador\"]}"
           }
-        },
-        {
-          "condition": "minecraft:random_chance",
-          "chance": 0.5
         }
       ]
     },
@@ -351,10 +343,6 @@
             "type": "minecraft:player",
             "nbt": "{Tags:[\"sub_arquero\"]}"
           }
-        },
-        {
-          "condition": "minecraft:random_chance",
-          "chance": 0.5
         }
       ]
     },
@@ -470,10 +458,6 @@
             "type": "minecraft:player",
             "nbt": "{Tags:[\"sub_arquitecto_medieval\"]}"
           }
-        },
-        {
-          "condition": "minecraft:random_chance",
-          "chance": 0.5
         }
       ]
     },
@@ -589,10 +573,6 @@
             "type": "minecraft:player",
             "nbt": "{Tags:[\"sub_asesino\"]}"
           }
-        },
-        {
-          "condition": "minecraft:random_chance",
-          "chance": 0.5
         }
       ]
     },
@@ -708,10 +688,6 @@
             "type": "minecraft:player",
             "nbt": "{Tags:[\"sub_bardo\"]}"
           }
-        },
-        {
-          "condition": "minecraft:random_chance",
-          "chance": 0.5
         }
       ]
     },
@@ -827,10 +803,6 @@
             "type": "minecraft:player",
             "nbt": "{Tags:[\"sub_botanico\"]}"
           }
-        },
-        {
-          "condition": "minecraft:random_chance",
-          "chance": 0.5
         }
       ]
     },
@@ -946,10 +918,6 @@
             "type": "minecraft:player",
             "nbt": "{Tags:[\"sub_builder\"]}"
           }
-        },
-        {
-          "condition": "minecraft:random_chance",
-          "chance": 0.5
         }
       ]
     },
@@ -1065,10 +1033,6 @@
             "type": "minecraft:player",
             "nbt": "{Tags:[\"sub_cartografo\"]}"
           }
-        },
-        {
-          "condition": "minecraft:random_chance",
-          "chance": 0.5
         }
       ]
     },
@@ -1184,10 +1148,6 @@
             "type": "minecraft:player",
             "nbt": "{Tags:[\"sub_cazador_jefes\"]}"
           }
-        },
-        {
-          "condition": "minecraft:random_chance",
-          "chance": 0.5
         }
       ]
     },
@@ -1303,10 +1263,6 @@
             "type": "minecraft:player",
             "nbt": "{Tags:[\"sub_cocinero\"]}"
           }
-        },
-        {
-          "condition": "minecraft:random_chance",
-          "chance": 0.5
         }
       ]
     },
@@ -1422,10 +1378,6 @@
             "type": "minecraft:player",
             "nbt": "{Tags:[\"sub_comandante\"]}"
           }
-        },
-        {
-          "condition": "minecraft:random_chance",
-          "chance": 0.5
         }
       ]
     },
@@ -1541,10 +1493,6 @@
             "type": "minecraft:player",
             "nbt": "{Tags:[\"sub_cronista\"]}"
           }
-        },
-        {
-          "condition": "minecraft:random_chance",
-          "chance": 0.5
         }
       ]
     },
@@ -1660,10 +1608,6 @@
             "type": "minecraft:player",
             "nbt": "{Tags:[\"sub_decorador\"]}"
           }
-        },
-        {
-          "condition": "minecraft:random_chance",
-          "chance": 0.5
         }
       ]
     },
@@ -1779,10 +1723,6 @@
             "type": "minecraft:player",
             "nbt": "{Tags:[\"sub_domador\"]}"
           }
-        },
-        {
-          "condition": "minecraft:random_chance",
-          "chance": 0.5
         }
       ]
     },
@@ -1898,10 +1838,6 @@
             "type": "minecraft:player",
             "nbt": "{Tags:[\"sub_encantador\"]}"
           }
-        },
-        {
-          "condition": "minecraft:random_chance",
-          "chance": 0.5
         }
       ]
     },
@@ -2017,10 +1953,6 @@
             "type": "minecraft:player",
             "nbt": "{Tags:[\"sub_escultor\"]}"
           }
-        },
-        {
-          "condition": "minecraft:random_chance",
-          "chance": 0.5
         }
       ]
     },
@@ -2136,10 +2068,6 @@
             "type": "minecraft:player",
             "nbt": "{Tags:[\"sub_espeleologo\"]}"
           }
-        },
-        {
-          "condition": "minecraft:random_chance",
-          "chance": 0.5
         }
       ]
     },
@@ -2255,10 +2183,6 @@
             "type": "minecraft:player",
             "nbt": "{Tags:[\"sub_farmer\"]}"
           }
-        },
-        {
-          "condition": "minecraft:random_chance",
-          "chance": 0.5
         }
       ]
     },
@@ -2374,10 +2298,6 @@
             "type": "minecraft:player",
             "nbt": "{Tags:[\"sub_game_master\"]}"
           }
-        },
-        {
-          "condition": "minecraft:random_chance",
-          "chance": 0.5
         }
       ]
     },
@@ -2493,10 +2413,6 @@
             "type": "minecraft:player",
             "nbt": "{Tags:[\"sub_healer\"]}"
           }
-        },
-        {
-          "condition": "minecraft:random_chance",
-          "chance": 0.5
         }
       ]
     },
@@ -2612,10 +2528,6 @@
             "type": "minecraft:player",
             "nbt": "{Tags:[\"sub_herrero\"]}"
           }
-        },
-        {
-          "condition": "minecraft:random_chance",
-          "chance": 0.5
         }
       ]
     },
@@ -2731,10 +2643,6 @@
             "type": "minecraft:player",
             "nbt": "{Tags:[\"sub_ingeniero_civil\"]}"
           }
-        },
-        {
-          "condition": "minecraft:random_chance",
-          "chance": 0.5
         }
       ]
     },
@@ -2850,10 +2758,6 @@
             "type": "minecraft:player",
             "nbt": "{Tags:[\"sub_investigador\"]}"
           }
-        },
-        {
-          "condition": "minecraft:random_chance",
-          "chance": 0.5
         }
       ]
     },
@@ -2969,10 +2873,6 @@
             "type": "minecraft:player",
             "nbt": "{Tags:[\"sub_lider_faccion\"]}"
           }
-        },
-        {
-          "condition": "minecraft:random_chance",
-          "chance": 0.5
         }
       ]
     },
@@ -3088,10 +2988,6 @@
             "type": "minecraft:player",
             "nbt": "{Tags:[\"sub_logistico\"]}"
           }
-        },
-        {
-          "condition": "minecraft:random_chance",
-          "chance": 0.5
         }
       ]
     },
@@ -3207,10 +3103,6 @@
             "type": "minecraft:player",
             "nbt": "{Tags:[\"sub_lore_builder\"]}"
           }
-        },
-        {
-          "condition": "minecraft:random_chance",
-          "chance": 0.5
         }
       ]
     },
@@ -3326,10 +3218,6 @@
             "type": "minecraft:player",
             "nbt": "{Tags:[\"sub_machinery\"]}"
           }
-        },
-        {
-          "condition": "minecraft:random_chance",
-          "chance": 0.5
         }
       ]
     },
@@ -3445,10 +3333,6 @@
             "type": "minecraft:player",
             "nbt": "{Tags:[\"sub_mago_batalla\"]}"
           }
-        },
-        {
-          "condition": "minecraft:random_chance",
-          "chance": 0.5
         }
       ]
     },
@@ -3564,10 +3448,6 @@
             "type": "minecraft:player",
             "nbt": "{Tags:[\"sub_mercader\"]}"
           }
-        },
-        {
-          "condition": "minecraft:random_chance",
-          "chance": 0.5
         }
       ]
     },
@@ -3683,10 +3563,6 @@
             "type": "minecraft:player",
             "nbt": "{Tags:[\"sub_minero\"]}"
           }
-        },
-        {
-          "condition": "minecraft:random_chance",
-          "chance": 0.5
         }
       ]
     },
@@ -3802,10 +3678,6 @@
             "type": "minecraft:player",
             "nbt": "{Tags:[\"sub_naviero\"]}"
           }
-        },
-        {
-          "condition": "minecraft:random_chance",
-          "chance": 0.5
         }
       ]
     },
@@ -3921,10 +3793,6 @@
             "type": "minecraft:player",
             "nbt": "{Tags:[\"sub_organizer\"]}"
           }
-        },
-        {
-          "condition": "minecraft:random_chance",
-          "chance": 0.5
         }
       ]
     },
@@ -4040,10 +3908,6 @@
             "type": "minecraft:player",
             "nbt": "{Tags:[\"sub_paisajista\"]}"
           }
-        },
-        {
-          "condition": "minecraft:random_chance",
-          "chance": 0.5
         }
       ]
     },
@@ -4159,10 +4023,6 @@
             "type": "minecraft:player",
             "nbt": "{Tags:[\"sub_pve\"]}"
           }
-        },
-        {
-          "condition": "minecraft:random_chance",
-          "chance": 0.5
         }
       ]
     },
@@ -4278,10 +4138,6 @@
             "type": "minecraft:player",
             "nbt": "{Tags:[\"sub_pvp\"]}"
           }
-        },
-        {
-          "condition": "minecraft:random_chance",
-          "chance": 0.5
         }
       ]
     },
@@ -4397,10 +4253,6 @@
             "type": "minecraft:player",
             "nbt": "{Tags:[\"sub_roleplayer\"]}"
           }
-        },
-        {
-          "condition": "minecraft:random_chance",
-          "chance": 0.5
         }
       ]
     },
@@ -4516,10 +4368,6 @@
             "type": "minecraft:player",
             "nbt": "{Tags:[\"sub_storyteller\"]}"
           }
-        },
-        {
-          "condition": "minecraft:random_chance",
-          "chance": 0.5
         }
       ]
     },
@@ -4635,10 +4483,1352 @@
             "type": "minecraft:player",
             "nbt": "{Tags:[\"sub_tanque\"]}"
           }
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_ingot",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 3,
+                "max": 6
+              }
+            }
+          ]
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:any_of",
+          "terms": [
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_alquimista\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_aplanador\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_arquero\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_arquitecto_medieval\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_asesino\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_bardo\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_botanico\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_builder\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_cartografo\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_cazador_jefes\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_cocinero\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_comandante\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_cronista\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_decorador\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_domador\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_encantador\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_escultor\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_espeleologo\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_farmer\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_game_master\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_healer\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_herrero\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_ingeniero_civil\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_investigador\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_lider_faccion\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_logistico\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_lore_builder\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_machinery\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_mago_batalla\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_mercader\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_minero\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_naviero\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_organizer\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_paisajista\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_pve\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_pvp\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_roleplayer\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_storyteller\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_tanque\"]}"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:golden_carrot",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 4,
+                "max": 6
+              }
+            }
+          ]
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:any_of",
+          "terms": [
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_alquimista\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_aplanador\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_arquero\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_arquitecto_medieval\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_asesino\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_bardo\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_botanico\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_builder\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_cartografo\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_cazador_jefes\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_cocinero\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_comandante\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_cronista\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_decorador\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_domador\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_encantador\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_escultor\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_espeleologo\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_farmer\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_game_master\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_healer\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_herrero\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_ingeniero_civil\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_investigador\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_lider_faccion\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_logistico\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_lore_builder\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_machinery\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_mago_batalla\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_mercader\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_minero\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_naviero\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_organizer\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_paisajista\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_pve\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_pvp\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_roleplayer\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_storyteller\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_tanque\"]}"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:experience_bottle",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 3,
+                "max": 5
+              }
+            }
+          ]
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:any_of",
+          "terms": [
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_alquimista\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_aplanador\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_arquero\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_arquitecto_medieval\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_asesino\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_bardo\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_botanico\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_builder\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_cartografo\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_cazador_jefes\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_cocinero\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_comandante\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_cronista\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_decorador\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_domador\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_encantador\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_escultor\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_espeleologo\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_farmer\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_game_master\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_healer\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_herrero\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_ingeniero_civil\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_investigador\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_lider_faccion\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_logistico\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_lore_builder\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_machinery\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_mago_batalla\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_mercader\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_minero\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_naviero\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_organizer\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_paisajista\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_pve\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_pvp\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_roleplayer\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_storyteller\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_tanque\"]}"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond"
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:any_of",
+          "terms": [
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_alquimista\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_aplanador\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_arquero\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_arquitecto_medieval\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_asesino\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_bardo\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_botanico\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_builder\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_cartografo\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_cazador_jefes\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_cocinero\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_comandante\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_cronista\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_decorador\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_domador\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_encantador\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_escultor\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_espeleologo\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_farmer\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_game_master\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_healer\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_herrero\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_ingeniero_civil\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_investigador\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_lider_faccion\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_logistico\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_lore_builder\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_machinery\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_mago_batalla\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_mercader\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_minero\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_naviero\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_organizer\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_paisajista\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_pve\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_pvp\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_roleplayer\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_storyteller\"]}"
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player",
+                "nbt": "{Tags:[\"sub_tanque\"]}"
+              }
+            }
+          ]
         },
         {
           "condition": "minecraft:random_chance",
-          "chance": 0.5
+          "chance": 0.25
         }
       ]
     }
