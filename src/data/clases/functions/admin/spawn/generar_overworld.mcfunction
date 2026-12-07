@@ -178,7 +178,6 @@ setblock ~-17 ~4 ~-3 minecraft:lantern[hanging=true]
 setblock ~-17 ~4 ~3 minecraft:lantern[hanging=true]
 setblock ~-11 ~4 ~-3 minecraft:lantern[hanging=true]
 setblock ~-11 ~4 ~3 minecraft:lantern[hanging=true]
-summon minecraft:text_display ~ ~6 ~-14 {text:'{"text": "Top del spawn", "color": "gold", "bold": true}',billboard:"center",Tags:["clases_spawn_label"]}
 summon minecraft:marker ~ ~5 ~-14 {Tags:["clases_top_marker"]}
 setblock ~14 ~ ~ minecraft:gold_block
 setblock ~14 ~1 ~ minecraft:polished_blackstone_button[face=floor,facing=west]
