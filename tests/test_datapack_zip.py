@@ -105,6 +105,16 @@ class DatapackArchiveTests(unittest.TestCase):
         self.assertTrue(all(name.startswith("minecraft:") for name in item_names))
         self.assertNotIn("irons_spellbooks:wisewood_planks", item_names)
 
+    def test_internal_flags_do_not_appear_in_leaderboards(self):
+        pattern = re.compile(r"scoreboard players (?:set|add) #\S+ (?:nivel_general|cl_\w+)\b")
+        found = [
+            name
+            for name in sorted(self.files)
+            if name.endswith(".mcfunction")
+            and pattern.search(self.zip_file.read(name).decode("utf-8"))
+        ]
+        self.assertEqual(found, [])
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -209,8 +209,19 @@ scoreboard objectives add perks trigger
 scoreboard objectives add cl_sel dummy
 scoreboard objectives add sub_sel dummy
 scoreboard objectives add clases_t dummy
-execute unless score #custom_p7_ready nivel_general matches 1 run function clases:admin/instalar_punto7
-scoreboard players set #custom_p7_ready nivel_general 1
+# hcfg debe existir antes de revisar las marcas (en un mundo nuevo aún no existe)
+scoreboard objectives add hcfg dummy
+# Mueve las marcas internas de mundos existentes a hcfg (no deben salir en el top)
+execute if score #custom_p7_ready nivel_general matches 1 run scoreboard players set #custom_p7_ready hcfg 1
+scoreboard players reset #custom_p7_ready nivel_general
+execute if score #custom_p8_ready nivel_general matches 1 run scoreboard players set #custom_p8_ready hcfg 1
+scoreboard players reset #custom_p8_ready nivel_general
+execute if score #custom_conversion_ready nivel_general matches 1 run scoreboard players set #custom_conversion_ready hcfg 1
+scoreboard players reset #custom_conversion_ready nivel_general
+execute if score #custom_spawn_afk_ready nivel_general matches 1 run scoreboard players set #custom_spawn_afk_ready hcfg 1
+scoreboard players reset #custom_spawn_afk_ready nivel_general
+execute unless score #custom_p7_ready hcfg matches 1 run function clases:admin/instalar_punto7
+scoreboard players set #custom_p7_ready hcfg 1
 execute unless score #week hweek matches 0.. run scoreboard players set #week hweek 0
 execute unless score #timer hcfg matches 0.. run scoreboard players set #timer hcfg 0
 execute unless score #top_timer hcfg matches 0.. run scoreboard players set #top_timer hcfg 0
@@ -227,10 +238,10 @@ scoreboard objectives modify cl_tecnico displayname {"text":"Técnico","color":"
 scoreboard objectives modify cl_casual displayname {"text":"Casual","color":"gray"}
 scoreboard objectives modify cl_terreneitor displayname {"text":"Terreneitor","color":"green"}
 scoreboard objectives setdisplay sidebar
-execute unless score #custom_p8_ready nivel_general matches 1 run function clases:admin/instalar_p8
-scoreboard players set #custom_p8_ready nivel_general 1
-execute unless score #custom_conversion_ready nivel_general matches 1 run function clases:admin/instalar_conversion
-scoreboard players set #custom_conversion_ready nivel_general 1
+execute unless score #custom_p8_ready hcfg matches 1 run function clases:admin/instalar_p8
+scoreboard players set #custom_p8_ready hcfg 1
+execute unless score #custom_conversion_ready hcfg matches 1 run function clases:admin/instalar_conversion
+scoreboard players set #custom_conversion_ready hcfg 1
 function clases:perks/load
 gamerule sendCommandFeedback false
 gamerule logAdminCommands false
@@ -265,8 +276,8 @@ scoreboard players set #class_perks_ready hcfg 1
 
 scoreboard players set #1200 hcfg 1200
 
-execute unless score #custom_spawn_afk_ready nivel_general matches 1 run function clases:admin/instalar_spawn_afk
-scoreboard players set #custom_spawn_afk_ready nivel_general 1
+execute unless score #custom_spawn_afk_ready hcfg matches 1 run function clases:admin/instalar_spawn_afk
+scoreboard players set #custom_spawn_afk_ready hcfg 1
 
 execute unless score #afk_team_ready hcfg matches 1 run function clases:afk/crear_team
 scoreboard players set #afk_team_ready hcfg 1
