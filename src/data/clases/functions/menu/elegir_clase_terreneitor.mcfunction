@@ -15,3 +15,4 @@ title @s title {"text": "Clase elegida", "color": "green", "bold": true}
 title @s actionbar {"text":"Tienes 1 punto inicial para elegir una subclase","color":"yellow"}
 team join cls_terreneitor @s
 function clases:admin/faccion/actualizar
+function clases:pranks/insignia

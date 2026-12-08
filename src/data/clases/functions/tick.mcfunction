@@ -38,12 +38,14 @@ execute if score #t clases_t matches 20.. run execute as @a run function clases:
 execute if score #t clases_t matches 20.. run function clases:general/recalcular
 
 scoreboard players enable @a pranks
+scoreboard players enable @a prank_rep
 scoreboard players remove @a[scores={conv_cd=1..}] conv_cd 1
-execute as @a[scores={pranks=1}] run openguiscreen clases_pranks
-execute as @a[scores={pranks=2}] run function clases:pranks/activar
-execute as @a[scores={pranks=3}] run function clases:pranks/desactivar
-execute as @a[scores={pranks=4}] run function clases:pranks/celebrar
+execute as @a[scores={pranks=1..}] run function clases:pranks/dispatch
 scoreboard players set @a[scores={pranks=1..}] pranks 0
+execute as @a[scores={prank_rep=1..}] run function clases:pranks/reportar_elegir
+scoreboard players set @a[scores={prank_rep=1..}] prank_rep 0
+scoreboard players add #prank_timer hcfg 1
+execute if score #prank_timer hcfg >= #600 hcfg run function clases:pranks/mantenimiento
 scoreboard players add @a[scores={onboarding=1..2}] onboarding_ticks 1
 execute as @a[scores={onboarding=1,onboarding_ticks=200..}] unless score @s sub_sel matches 1.. run function clases:onboarding/reabrir
 execute as @a[scores={onboarding=2,onboarding_ticks=200..}] run function clases:onboarding/horas_reabrir
