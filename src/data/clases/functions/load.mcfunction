@@ -281,3 +281,7 @@ scoreboard players set #custom_spawn_afk_ready hcfg 1
 
 execute unless score #afk_team_ready hcfg matches 1 run function clases:afk/crear_team
 scoreboard players set #afk_team_ready hcfg 1
+execute unless score #custom_pranks_ready hcfg matches 1 run function clases:admin/instalar_pranks
+scoreboard players set #custom_pranks_ready hcfg 1
+execute unless score #prank_teams_ready hcfg matches 1 run function clases:pranks/crear_teams
+scoreboard players set #prank_teams_ready hcfg 1

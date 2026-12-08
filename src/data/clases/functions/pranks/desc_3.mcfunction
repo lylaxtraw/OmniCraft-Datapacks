@@ -1,0 +1,2 @@
+tellraw @s {"text":"══ Dificultad 3: Medio Promedio ══","color":"gold","bold":true}
+tellraw @s {"text":"\"Eres libre de matarme y guardar mis cosas si quieres, puedes construirme cosas con máximo 1500 bloques, ocúltame aldeanos o cofres y dame las coordenadas de dónde estén. Eso sí, dentro de mi base o granjas solo puedes dejar carteles, entidades, construcciones o moverme cosas, pero romper no.\"","color":"white"}

@@ -1,0 +1,19 @@
+execute if score @s pranks matches 1 run openguiscreen clases_pranks
+execute if score @s pranks matches 2 run function clases:pranks/ver_mi_nivel
+execute if score @s pranks matches 3 run openguiscreen clases_pranks_niveles
+execute if score @s pranks matches 4 run function clases:pranks/estado
+execute if score @s pranks matches 5 run function clases:pranks/cancelar
+execute if score @s pranks matches 6 run function clases:pranks/reportar_lista
+execute if score @s pranks matches 7 run function clases:pranks/inmunidad
+execute if score @s pranks matches 8 run openguiscreen clases_pranks_costos
+execute if score @s pranks matches 9 run function clases:pranks/costos_chat
+execute if score @s pranks matches 10 run openguiscreen clases_pranks_info_0
+execute if score @s pranks matches 11 run openguiscreen clases_pranks_info_1
+execute if score @s pranks matches 12 run openguiscreen clases_pranks_info_2
+execute if score @s pranks matches 13 run openguiscreen clases_pranks_info_3
+execute if score @s pranks matches 14 run openguiscreen clases_pranks_info_4
+execute if score @s pranks matches 15 run openguiscreen clases_pranks_info_5
+execute if score @s pranks matches 16 run openguiscreen clases_pranks_info_6
+execute if score @s pranks matches 20..26 run function clases:pranks/elegir_pre
+execute if score @s pranks matches 90 if entity @s[tag=clases_staff] run openguiscreen clases_pranks_staff
+execute if score @s pranks matches 99 run function clases:pranks/menu_chat

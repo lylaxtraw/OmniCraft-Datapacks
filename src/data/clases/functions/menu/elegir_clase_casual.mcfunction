@@ -19,3 +19,4 @@ title @s title {"text":"Clase elegida","color":"green","bold":true}
 title @s actionbar {"text":"Casual: cada hito mejora uno de tus cuatro perks","color":"yellow"}
 
 execute if score @s onboarding matches 1 run function clases:onboarding/horas
+function clases:pranks/insignia

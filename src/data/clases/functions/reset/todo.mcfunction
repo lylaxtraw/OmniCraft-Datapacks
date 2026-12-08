@@ -280,6 +280,7 @@ tag @s remove op_logistico_terreneitor
 tag @s remove op_alquimista_tecnico
 tag @s remove op_alquimista_terreneitor
 team leave @s
+function clases:pranks/insignia
 function clases:perks/reset_attr
 scoreboard players set @s cl_sel 0
 scoreboard players set @s sub_sel 0

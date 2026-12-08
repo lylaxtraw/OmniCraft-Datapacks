@@ -1,0 +1,2 @@
+tellraw @s {"text":"══ Dificultad 6: Nah', I'd win ══","color":"dark_purple","bold":true}
+tellraw @s {"text":"\"Hazme todo. Mátame, rompe todos mis cofres, acaba con todos mis aldeanos, no hay límites para los bloques que puedes poner ni romper, jódeme la vida, acaba con mis ganas de jugar, rompe mis granjas y róbame todo lo que quieras, escóndeme todo y solo dámelo si me rindo. Eres libre de hacerme lo que quieras. Intenta destruir mi espíritu, hacer doblegar mi voluntad, forzarme a rendirme.\"","color":"white"}

@@ -1,0 +1,2 @@
+tellraw @s {"text":"══ Dificultad 5: Masoquista Chad ══","color":"dark_red","bold":true}
+tellraw @s {"text":"\"Quiero sufrir. Mátame y quema todo, construye lo que quieras con 5000 bloques, ocúltame cosas y solo dame 1 pista vaga (que me lleve directo a las cosas), mata entre 10 a 15 aldeanos, no dejes espacio sin cartel en mi base, rompe los bloques que creas necesarios (de nuevo, que no tengan efectos secundarios), róbame hasta 3 cofres dobles sin importar qué tanto te lleves, vacía mis granjas y llena mis cofres con basura.\"","color":"white"}

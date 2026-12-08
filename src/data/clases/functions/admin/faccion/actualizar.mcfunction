@@ -203,3 +203,4 @@ execute if entity @s[tag=cl_terreneitor] if score @s fac_id matches 15 run team 
 execute if entity @s[tag=cl_terreneitor] if score @s fac_id matches 15 run scoreboard players set @s action_ok 1
 execute if entity @s[tag=cl_terreneitor] if score @s fac_id matches 16 run team join fac_x_16 @s
 execute if entity @s[tag=cl_terreneitor] if score @s fac_id matches 16 run scoreboard players set @s action_ok 1
+function clases:pranks/insignia

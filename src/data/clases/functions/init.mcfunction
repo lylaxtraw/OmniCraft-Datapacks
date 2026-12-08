@@ -140,5 +140,8 @@ execute unless score @s hweekid = #week hweek run function clases:horas/sincroni
 execute unless score @s hrequest matches 0.. run scoreboard players set @s hrequest 0
 execute unless score @s conv_cd matches 0.. run scoreboard players set @s conv_cd 0
 execute unless score @s onboarding matches 0.. run scoreboard players set @s onboarding 0
-execute unless score @s prank_consent matches 0.. run scoreboard players set @s prank_consent 0
+execute unless score @s prank_lvl matches 0.. run scoreboard players set @s prank_lvl 0
+execute unless score @s prank_set matches 0.. run scoreboard players set @s prank_set 0
+execute unless score @s prank_vale matches 0.. run scoreboard players set @s prank_vale 0
+execute unless score @s prank_inm matches 0.. run scoreboard players set @s prank_inm 0
 execute unless score @s afk_state matches 0.. run scoreboard players set @s afk_state 0

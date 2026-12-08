@@ -1,0 +1,2 @@
+tellraw @s {"text":"══ Dificultad 4: Pain Enjoyer ══","color":"red","bold":true}
+tellraw @s {"text":"\"Mátame y esconde mis cosas, construye con máximo de 3000 bloques, ocúltame cosas y dame pistas de cómo hallarlos, mátame 2 o 3 aldeanos; llename todo de entidades, rompe bloques en mis bases (siempre y cuando no tengan efectos secundarios) y puedes robarme de mi granja y base, pero no más de 20 distintas cosas (y no pueden pasar de los 10 items).\"","color":"white"}

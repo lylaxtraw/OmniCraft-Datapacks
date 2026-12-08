@@ -115,6 +115,81 @@ class DatapackArchiveTests(unittest.TestCase):
         ]
         self.assertEqual(found, [])
 
+    def _all_functions(self):
+        return {
+            name: self.zip_file.read(name).decode("utf-8")
+            for name in self.files
+            if name.startswith("data/clases/functions/") and name.endswith(".mcfunction")
+        }
+
+    def test_old_safe_prank_system_is_gone(self):
+        functions = self._all_functions()
+        for old in ("activar", "desactivar", "celebrar"):
+            self.assertNotIn(f"data/clases/functions/pranks/{old}.mcfunction", functions)
+        offenders = [
+            name for name, text in functions.items()
+            if "prank_consent" in text and not name.endswith("admin/instalar_pranks.mcfunction")
+        ]
+        self.assertEqual(offenders, [])
+
+    def test_prank_function_references_resolve_and_objectives_exist(self):
+        functions = self._all_functions()
+        for name, text in functions.items():
+            for target in re.findall(r"function clases:([\w/]+)", text):
+                with self.subTest(source=name, target=target):
+                    self.assertIn(f"data/clases/functions/{target}.mcfunction", functions)
+        defined = set()
+        for text in functions.values():
+            defined.update(re.findall(r"scoreboard objectives add (\w+)", text))
+        used = set()
+        for name, text in functions.items():
+            if "/pranks/" in name or name.endswith("tick.mcfunction"):
+                used.update(re.findall(r"\bscore @s (prank_\w+)", text))
+                used.update(re.findall(r"\"objective\":\"(prank_\w+)\"", text))
+                used.update(re.findall(r"scores=\{(prank_\w+)=", text))
+        self.assertTrue(used)
+        self.assertEqual(sorted(used - defined), [])
+
+    def test_prank_badge_teams_are_complete_and_reversible(self):
+        functions = self._all_functions()
+        base = "data/clases/functions/pranks/"
+        created = re.findall(r"^team add (\S+)$", functions[base + "crear_teams.mcfunction"], re.M)
+        self.assertEqual(len(created), 7 * 104)
+        self.assertEqual(len(created), len(set(created)))
+        self.assertTrue(all(len(name) <= 16 for name in created))
+        for line in functions[base + "crear_teams.mcfunction"].splitlines():
+            if " prefix " in line:
+                prefix = json.loads(line.split(" prefix ", 1)[1])
+                self.assertTrue(prefix[0]["text"].startswith("[P"))
+        strip = dict(re.findall(r"team=(\S+)\] run team join (\S+) @s", functions[base + "quitar_insignia.mcfunction"]))
+        self.assertEqual(len(strip), 7 * 103)
+        for level in range(7):
+            put = dict(re.findall(r"team=(\S*)\] run team join (\S+) @s", functions[base + f"poner_{level}.mcfunction"]))
+            self.assertEqual(len(put), 104)
+            for original, variant in put.items():
+                self.assertIn(variant, created)
+                if original:
+                    self.assertEqual(strip[variant], original)
+
+    def test_team_changes_refresh_the_prank_badge(self):
+        functions = self._all_functions()
+        for rel in ("afk/activar_nuevo", "afk/desactivar_activo", "admin/faccion/actualizar",
+                    "reset/todo", "menu/elegir_clase_casual", "menu/elegir_clase_constructor"):
+            with self.subTest(function=rel):
+                self.assertIn("function clases:pranks/insignia",
+                              functions[f"data/clases/functions/{rel}.mcfunction"])
+
+    def test_prank_costs_and_friday_rule(self):
+        functions = self._all_functions()
+        up = functions["data/clases/functions/pranks/costo_aumento.mcfunction"]
+        for base in (3, 10, 20, 20, 10, 32):
+            self.assertIn(f"scoreboard players set #c hcfg {base}", up)
+        down = functions["data/clases/functions/pranks/costo_degrado.mcfunction"]
+        for base in (64, 128, 16):
+            self.assertIn(f"scoreboard players set #c hcfg {base}", down)
+        request = functions["data/clases/functions/pranks/solicitar.mcfunction"]
+        self.assertIn("unless score #viernes hcfg matches 1", request)
+
 
 if __name__ == "__main__":
     unittest.main()

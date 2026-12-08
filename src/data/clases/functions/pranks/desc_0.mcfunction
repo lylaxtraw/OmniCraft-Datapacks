@@ -1,0 +1,2 @@
+tellraw @s {"text":"══ Dificultad 0: Neutro ══","color":"aqua","bold":true}
+tellraw @s {"text":"\"No me interesa ser partícipe en ningún tipo de violencia, y te pido que respetes esto. Me encuentro abierto al PvP amistoso e igualado, y cosas inofensivas como construcciones de no más de 250 bloques y que sean molestas, mas no intrusivas o fuera de tono, como pilares de tierra alrededor de mi base; y puedes esperar a que yo te haga lo mismo.\"","color":"white"}
