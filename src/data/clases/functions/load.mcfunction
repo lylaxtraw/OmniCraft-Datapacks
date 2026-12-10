@@ -285,3 +285,5 @@ execute unless score #custom_pranks_ready hcfg matches 1 run function clases:adm
 scoreboard players set #custom_pranks_ready hcfg 1
 execute unless score #prank_teams_ready hcfg matches 1 run function clases:pranks/crear_teams
 scoreboard players set #prank_teams_ready hcfg 1
+execute unless score #names_ver hcfg matches 1330703420 run function clases:admin/faccion/aplicar_nombres
+scoreboard objectives add st_cur dummy

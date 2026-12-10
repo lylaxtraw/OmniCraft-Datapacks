@@ -82,6 +82,7 @@ execute if score @s cl_sel matches 6 if entity @s[tag=sub_botanico] if score @s 
 execute if score @s cl_sel matches 6 if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
 execute if score @s cl_sel matches 6 if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
 execute if score @s cl_sel matches 6 if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
+execute if score @s perks_next matches 0.. run scoreboard players operation @s st_cur = @s perks_next
 execute if score @s perks_next matches 0 run openguiscreen clases_perks_sub_minero
 execute if score @s perks_next matches 1 run openguiscreen clases_perks_sub_decorador
 execute if score @s perks_next matches 2 run openguiscreen clases_perks_sub_builder
