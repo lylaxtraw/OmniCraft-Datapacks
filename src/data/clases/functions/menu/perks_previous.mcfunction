@@ -1,2011 +1,2012 @@
 scoreboard players set @s perks_next -1
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_minero] if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_minero] if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_minero] if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_minero] if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_minero] if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_minero] if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_minero] if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_minero] if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_minero] if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_minero] if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_decorador] if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_decorador] if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_decorador] if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_decorador] if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_decorador] if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_decorador] if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_decorador] if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_decorador] if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_decorador] if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_decorador] if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_builder] if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_builder] if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_builder] if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_builder] if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_builder] if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_builder] if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_builder] if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_builder] if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_builder] if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_builder] if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_paisajista] if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_paisajista] if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_paisajista] if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_paisajista] if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_paisajista] if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_paisajista] if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_paisajista] if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_paisajista] if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_paisajista] if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_paisajista] if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_arquitecto_medieval] if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_arquitecto_medieval] if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_arquitecto_medieval] if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_arquitecto_medieval] if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_arquitecto_medieval] if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_arquitecto_medieval] if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_arquitecto_medieval] if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_arquitecto_medieval] if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_arquitecto_medieval] if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_arquitecto_medieval] if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_ingeniero_civil] if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_ingeniero_civil] if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_ingeniero_civil] if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_ingeniero_civil] if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_ingeniero_civil] if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_ingeniero_civil] if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_ingeniero_civil] if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_ingeniero_civil] if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_ingeniero_civil] if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_ingeniero_civil] if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_aplanador] if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_aplanador] if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_aplanador] if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_aplanador] if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_aplanador] if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_aplanador] if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_aplanador] if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_aplanador] if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_aplanador] if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_aplanador] if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_espeleologo] if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_espeleologo] if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_espeleologo] if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_espeleologo] if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_espeleologo] if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_espeleologo] if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_espeleologo] if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_espeleologo] if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_espeleologo] if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_espeleologo] if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_naviero] if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_naviero] if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_naviero] if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_naviero] if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_naviero] if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_naviero] if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_naviero] if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_naviero] if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_naviero] if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_naviero] if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_escultor] if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_escultor] if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_escultor] if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_escultor] if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_escultor] if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_escultor] if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_escultor] if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_escultor] if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_escultor] if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
-execute if score @s cl_sel matches 1 if entity @s[tag=sub_escultor] if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_pvp] if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_pvp] if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_pvp] if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_pvp] if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_pvp] if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_pvp] if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_pvp] if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_pvp] if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_pvp] if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_pvp] if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_pvp] if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_pve] if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_pve] if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_pve] if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_pve] if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_pve] if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_pve] if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_pve] if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_pve] if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_pve] if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_pve] if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_pve] if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_tanque] if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_tanque] if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_tanque] if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_tanque] if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_tanque] if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_tanque] if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_tanque] if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_tanque] if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_tanque] if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_tanque] if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_tanque] if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_healer] if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_healer] if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_healer] if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_healer] if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_healer] if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_healer] if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_healer] if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_healer] if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_healer] if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_healer] if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_healer] if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_arquero] if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_arquero] if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_arquero] if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_arquero] if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_arquero] if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_arquero] if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_arquero] if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_arquero] if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_arquero] if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_arquero] if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_arquero] if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_mago_batalla] if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_mago_batalla] if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_mago_batalla] if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_mago_batalla] if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_mago_batalla] if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_mago_batalla] if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_mago_batalla] if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_mago_batalla] if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_mago_batalla] if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_mago_batalla] if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_mago_batalla] if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_asesino] if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_asesino] if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_asesino] if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_asesino] if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_asesino] if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_asesino] if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_asesino] if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_asesino] if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_asesino] if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_asesino] if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_asesino] if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_domador] if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_domador] if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_domador] if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_domador] if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_domador] if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_domador] if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_domador] if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_domador] if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_domador] if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_domador] if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_domador] if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_cazador_jefes] if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_cazador_jefes] if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_cazador_jefes] if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_cazador_jefes] if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_cazador_jefes] if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_cazador_jefes] if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_cazador_jefes] if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_cazador_jefes] if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_cazador_jefes] if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_cazador_jefes] if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_cazador_jefes] if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_comandante] if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_comandante] if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_comandante] if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_comandante] if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_comandante] if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_comandante] if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_comandante] if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_comandante] if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_comandante] if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_comandante] if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_comandante] if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_herrero] if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_herrero] if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_herrero] if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_herrero] if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_herrero] if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_herrero] if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_herrero] if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_herrero] if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_herrero] if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_herrero] if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
-execute if score @s cl_sel matches 2 if entity @s[tag=sub_herrero] if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_decorador] if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_decorador] if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_decorador] if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_decorador] if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_decorador] if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_decorador] if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_decorador] if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_decorador] if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_decorador] if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_decorador] if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_decorador] if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_decorador] if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_comandante] if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_comandante] if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_comandante] if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_comandante] if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_comandante] if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_comandante] if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_comandante] if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_comandante] if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_comandante] if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_comandante] if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_comandante] if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_comandante] if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_lore_builder] if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_lore_builder] if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_lore_builder] if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_lore_builder] if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_lore_builder] if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_lore_builder] if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_lore_builder] if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_lore_builder] if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_lore_builder] if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_lore_builder] if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_lore_builder] if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_lore_builder] if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_roleplayer] if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_roleplayer] if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_roleplayer] if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_roleplayer] if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_roleplayer] if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_roleplayer] if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_roleplayer] if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_roleplayer] if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_roleplayer] if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_roleplayer] if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_roleplayer] if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_roleplayer] if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_storyteller] if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_storyteller] if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_storyteller] if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_storyteller] if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_storyteller] if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_storyteller] if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_storyteller] if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_storyteller] if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_storyteller] if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_storyteller] if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_storyteller] if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_storyteller] if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_bardo] if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_bardo] if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_bardo] if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_bardo] if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_bardo] if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_bardo] if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_bardo] if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_bardo] if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_bardo] if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_bardo] if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_bardo] if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_bardo] if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_cronista] if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_cronista] if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_cronista] if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_cronista] if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_cronista] if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_cronista] if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_cronista] if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_cronista] if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_cronista] if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_cronista] if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_cronista] if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_cronista] if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_mercader] if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_mercader] if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_mercader] if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_mercader] if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_mercader] if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_mercader] if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_mercader] if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_mercader] if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_mercader] if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_mercader] if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_mercader] if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_mercader] if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_lider_faccion] if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_lider_faccion] if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_lider_faccion] if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_lider_faccion] if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_lider_faccion] if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_lider_faccion] if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_lider_faccion] if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_lider_faccion] if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_lider_faccion] if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_lider_faccion] if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_lider_faccion] if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_lider_faccion] if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_investigador] if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_investigador] if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_investigador] if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_investigador] if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_investigador] if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_investigador] if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_investigador] if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_investigador] if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_investigador] if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_investigador] if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_investigador] if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_investigador] if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_game_master] if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_game_master] if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_game_master] if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_game_master] if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_game_master] if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_game_master] if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_game_master] if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_game_master] if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_game_master] if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_game_master] if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_game_master] if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_game_master] if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_cartografo] if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_cartografo] if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_cartografo] if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_cartografo] if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_cartografo] if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_cartografo] if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_cartografo] if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_cartografo] if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_cartografo] if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_cartografo] if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_cartografo] if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
-execute if score @s cl_sel matches 3 if entity @s[tag=sub_cartografo] if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_aplanador] if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_aplanador] if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_aplanador] if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_aplanador] if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_aplanador] if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_aplanador] if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_aplanador] if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_aplanador] if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_aplanador] if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_aplanador] if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_aplanador] if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_herrero] if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_herrero] if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_herrero] if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_herrero] if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_herrero] if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_herrero] if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_herrero] if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_herrero] if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_herrero] if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_herrero] if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_herrero] if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_mercader] if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_mercader] if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_mercader] if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_mercader] if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_mercader] if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_mercader] if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_mercader] if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_mercader] if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_mercader] if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_mercader] if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_mercader] if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_farmer] if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_farmer] if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_farmer] if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_farmer] if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_farmer] if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_farmer] if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_farmer] if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_farmer] if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_farmer] if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_farmer] if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_farmer] if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_machinery] if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_machinery] if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_machinery] if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_machinery] if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_machinery] if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_machinery] if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_machinery] if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_machinery] if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_machinery] if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_machinery] if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_machinery] if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_organizer] if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_organizer] if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_organizer] if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_organizer] if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_organizer] if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_organizer] if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_organizer] if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_organizer] if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_organizer] if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_organizer] if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_organizer] if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_cocinero] if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_cocinero] if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_cocinero] if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_cocinero] if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_cocinero] if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_cocinero] if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_cocinero] if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_cocinero] if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_cocinero] if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_cocinero] if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_cocinero] if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_botanico] if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_botanico] if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_botanico] if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_botanico] if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_botanico] if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_botanico] if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_botanico] if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_botanico] if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_botanico] if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_botanico] if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_botanico] if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_encantador] if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_encantador] if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_encantador] if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_encantador] if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_encantador] if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_encantador] if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_encantador] if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_encantador] if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_encantador] if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_encantador] if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_encantador] if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_logistico] if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_logistico] if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_logistico] if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_logistico] if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_logistico] if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_logistico] if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_logistico] if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_logistico] if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_logistico] if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_logistico] if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_logistico] if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_alquimista] if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_alquimista] if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_alquimista] if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_alquimista] if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_alquimista] if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_alquimista] if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_alquimista] if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_alquimista] if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_alquimista] if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_alquimista] if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
-execute if score @s cl_sel matches 4 if entity @s[tag=sub_alquimista] if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_minero] if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_minero] if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_minero] if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_minero] if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_minero] if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_minero] if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_minero] if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_minero] if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_minero] if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_minero] if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_minero] if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_minero] if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_minero] if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_minero] if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_minero] if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_minero] if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_minero] if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_minero] if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_minero] if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_minero] if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_minero] if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_minero] if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_minero] if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_minero] if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_minero] if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_minero] if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_minero] if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_minero] if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_minero] if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_minero] if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_minero] if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_minero] if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_minero] if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_minero] if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_minero] if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_minero] if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_minero] if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_minero] if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_minero] if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_decorador] if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_decorador] if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_decorador] if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_decorador] if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_decorador] if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_decorador] if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_decorador] if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_decorador] if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_decorador] if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_decorador] if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_decorador] if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_decorador] if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_decorador] if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_decorador] if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_decorador] if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_decorador] if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_decorador] if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_decorador] if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_decorador] if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_decorador] if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_decorador] if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_decorador] if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_decorador] if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_decorador] if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_decorador] if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_decorador] if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_decorador] if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_decorador] if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_decorador] if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_decorador] if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_decorador] if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_decorador] if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_decorador] if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_decorador] if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_decorador] if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_decorador] if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_decorador] if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_decorador] if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_decorador] if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_builder] if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_builder] if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_builder] if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_builder] if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_builder] if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_builder] if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_builder] if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_builder] if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_builder] if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_builder] if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_builder] if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_builder] if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_builder] if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_builder] if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_builder] if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_builder] if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_builder] if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_builder] if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_builder] if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_builder] if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_builder] if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_builder] if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_builder] if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_builder] if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_builder] if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_builder] if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_builder] if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_builder] if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_builder] if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_builder] if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_builder] if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_builder] if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_builder] if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_builder] if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_builder] if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_builder] if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_builder] if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_builder] if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_builder] if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_paisajista] if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_paisajista] if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_paisajista] if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_paisajista] if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_paisajista] if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_paisajista] if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_paisajista] if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_paisajista] if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_paisajista] if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_paisajista] if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_paisajista] if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_paisajista] if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_paisajista] if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_paisajista] if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_paisajista] if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_paisajista] if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_paisajista] if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_paisajista] if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_paisajista] if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_paisajista] if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_paisajista] if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_paisajista] if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_paisajista] if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_paisajista] if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_paisajista] if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_paisajista] if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_paisajista] if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_paisajista] if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_paisajista] if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_paisajista] if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_paisajista] if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_paisajista] if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_paisajista] if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_paisajista] if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_paisajista] if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_paisajista] if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_paisajista] if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_paisajista] if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_paisajista] if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_arquitecto_medieval] if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_arquitecto_medieval] if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_arquitecto_medieval] if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_arquitecto_medieval] if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_arquitecto_medieval] if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_arquitecto_medieval] if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_arquitecto_medieval] if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_arquitecto_medieval] if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_arquitecto_medieval] if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_arquitecto_medieval] if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_arquitecto_medieval] if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_arquitecto_medieval] if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_arquitecto_medieval] if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_arquitecto_medieval] if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_arquitecto_medieval] if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_arquitecto_medieval] if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_arquitecto_medieval] if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_arquitecto_medieval] if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_arquitecto_medieval] if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_arquitecto_medieval] if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_arquitecto_medieval] if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_arquitecto_medieval] if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_arquitecto_medieval] if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_arquitecto_medieval] if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_arquitecto_medieval] if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_arquitecto_medieval] if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_arquitecto_medieval] if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_arquitecto_medieval] if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_arquitecto_medieval] if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_arquitecto_medieval] if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_arquitecto_medieval] if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_arquitecto_medieval] if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_arquitecto_medieval] if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_arquitecto_medieval] if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_arquitecto_medieval] if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_arquitecto_medieval] if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_arquitecto_medieval] if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_arquitecto_medieval] if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_arquitecto_medieval] if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_ingeniero_civil] if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_ingeniero_civil] if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_ingeniero_civil] if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_ingeniero_civil] if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_ingeniero_civil] if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_ingeniero_civil] if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_ingeniero_civil] if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_ingeniero_civil] if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_ingeniero_civil] if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_ingeniero_civil] if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_ingeniero_civil] if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_ingeniero_civil] if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_ingeniero_civil] if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_ingeniero_civil] if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_ingeniero_civil] if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_ingeniero_civil] if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_ingeniero_civil] if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_ingeniero_civil] if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_ingeniero_civil] if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_ingeniero_civil] if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_ingeniero_civil] if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_ingeniero_civil] if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_ingeniero_civil] if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_ingeniero_civil] if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_ingeniero_civil] if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_ingeniero_civil] if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_ingeniero_civil] if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_ingeniero_civil] if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_ingeniero_civil] if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_ingeniero_civil] if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_ingeniero_civil] if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_ingeniero_civil] if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_ingeniero_civil] if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_ingeniero_civil] if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_ingeniero_civil] if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_ingeniero_civil] if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_ingeniero_civil] if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_ingeniero_civil] if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_ingeniero_civil] if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_aplanador] if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_aplanador] if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_aplanador] if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_aplanador] if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_aplanador] if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_aplanador] if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_aplanador] if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_aplanador] if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_aplanador] if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_aplanador] if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_aplanador] if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_aplanador] if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_aplanador] if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_aplanador] if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_aplanador] if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_aplanador] if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_aplanador] if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_aplanador] if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_aplanador] if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_aplanador] if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_aplanador] if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_aplanador] if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_aplanador] if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_aplanador] if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_aplanador] if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_aplanador] if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_aplanador] if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_aplanador] if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_aplanador] if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_aplanador] if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_aplanador] if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_aplanador] if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_aplanador] if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_aplanador] if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_aplanador] if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_aplanador] if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_aplanador] if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_aplanador] if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_aplanador] if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_espeleologo] if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_espeleologo] if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_espeleologo] if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_espeleologo] if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_espeleologo] if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_espeleologo] if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_espeleologo] if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_espeleologo] if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_espeleologo] if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_espeleologo] if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_espeleologo] if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_espeleologo] if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_espeleologo] if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_espeleologo] if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_espeleologo] if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_espeleologo] if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_espeleologo] if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_espeleologo] if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_espeleologo] if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_espeleologo] if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_espeleologo] if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_espeleologo] if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_espeleologo] if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_espeleologo] if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_espeleologo] if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_espeleologo] if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_espeleologo] if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_espeleologo] if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_espeleologo] if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_espeleologo] if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_espeleologo] if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_espeleologo] if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_espeleologo] if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_espeleologo] if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_espeleologo] if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_espeleologo] if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_espeleologo] if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_espeleologo] if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_espeleologo] if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_naviero] if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_naviero] if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_naviero] if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_naviero] if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_naviero] if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_naviero] if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_naviero] if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_naviero] if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_naviero] if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_naviero] if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_naviero] if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_naviero] if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_naviero] if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_naviero] if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_naviero] if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_naviero] if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_naviero] if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_naviero] if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_naviero] if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_naviero] if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_naviero] if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_naviero] if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_naviero] if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_naviero] if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_naviero] if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_naviero] if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_naviero] if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_naviero] if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_naviero] if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_naviero] if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_naviero] if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_naviero] if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_naviero] if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_naviero] if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_naviero] if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_naviero] if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_naviero] if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_naviero] if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_naviero] if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_escultor] if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_escultor] if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_escultor] if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_escultor] if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_escultor] if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_escultor] if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_escultor] if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_escultor] if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_escultor] if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_escultor] if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_escultor] if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_escultor] if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_escultor] if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_escultor] if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_escultor] if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_escultor] if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_escultor] if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_escultor] if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_escultor] if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_escultor] if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_escultor] if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_escultor] if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_escultor] if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_escultor] if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_escultor] if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_escultor] if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_escultor] if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_escultor] if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_escultor] if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_escultor] if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_escultor] if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_escultor] if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_escultor] if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_escultor] if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_escultor] if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_escultor] if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_escultor] if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_escultor] if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_escultor] if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_pvp] if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_pvp] if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_pvp] if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_pvp] if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_pvp] if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_pvp] if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_pvp] if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_pvp] if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_pvp] if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_pvp] if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_pvp] if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_pvp] if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_pvp] if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_pvp] if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_pvp] if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_pvp] if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_pvp] if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_pvp] if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_pvp] if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_pvp] if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_pvp] if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_pvp] if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_pvp] if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_pvp] if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_pvp] if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_pvp] if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_pvp] if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_pvp] if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_pvp] if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_pvp] if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_pvp] if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_pvp] if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_pvp] if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_pvp] if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_pvp] if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_pvp] if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_pvp] if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_pvp] if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_pvp] if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_pve] if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_pve] if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_pve] if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_pve] if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_pve] if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_pve] if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_pve] if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_pve] if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_pve] if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_pve] if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_pve] if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_pve] if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_pve] if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_pve] if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_pve] if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_pve] if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_pve] if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_pve] if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_pve] if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_pve] if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_pve] if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_pve] if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_pve] if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_pve] if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_pve] if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_pve] if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_pve] if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_pve] if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_pve] if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_pve] if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_pve] if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_pve] if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_pve] if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_pve] if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_pve] if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_pve] if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_pve] if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_pve] if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_pve] if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_tanque] if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_tanque] if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_tanque] if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_tanque] if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_tanque] if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_tanque] if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_tanque] if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_tanque] if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_tanque] if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_tanque] if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_tanque] if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_tanque] if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_tanque] if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_tanque] if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_tanque] if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_tanque] if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_tanque] if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_tanque] if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_tanque] if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_tanque] if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_tanque] if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_tanque] if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_tanque] if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_tanque] if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_tanque] if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_tanque] if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_tanque] if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_tanque] if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_tanque] if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_tanque] if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_tanque] if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_tanque] if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_tanque] if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_tanque] if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_tanque] if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_tanque] if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_tanque] if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_tanque] if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_tanque] if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_healer] if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_healer] if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_healer] if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_healer] if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_healer] if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_healer] if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_healer] if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_healer] if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_healer] if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_healer] if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_healer] if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_healer] if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_healer] if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_healer] if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_healer] if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_healer] if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_healer] if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_healer] if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_healer] if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_healer] if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_healer] if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_healer] if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_healer] if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_healer] if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_healer] if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_healer] if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_healer] if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_healer] if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_healer] if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_healer] if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_healer] if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_healer] if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_healer] if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_healer] if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_healer] if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_healer] if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_healer] if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_healer] if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_healer] if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_arquero] if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_arquero] if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_arquero] if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_arquero] if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_arquero] if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_arquero] if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_arquero] if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_arquero] if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_arquero] if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_arquero] if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_arquero] if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_arquero] if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_arquero] if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_arquero] if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_arquero] if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_arquero] if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_arquero] if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_arquero] if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_arquero] if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_arquero] if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_arquero] if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_arquero] if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_arquero] if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_arquero] if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_arquero] if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_arquero] if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_arquero] if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_arquero] if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_arquero] if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_arquero] if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_arquero] if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_arquero] if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_arquero] if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_arquero] if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_arquero] if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_arquero] if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_arquero] if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_arquero] if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_arquero] if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_mago_batalla] if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_mago_batalla] if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_mago_batalla] if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_mago_batalla] if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_mago_batalla] if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_mago_batalla] if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_mago_batalla] if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_mago_batalla] if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_mago_batalla] if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_mago_batalla] if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_mago_batalla] if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_mago_batalla] if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_mago_batalla] if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_mago_batalla] if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_mago_batalla] if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_mago_batalla] if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_mago_batalla] if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_mago_batalla] if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_mago_batalla] if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_mago_batalla] if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_mago_batalla] if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_mago_batalla] if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_mago_batalla] if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_mago_batalla] if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_mago_batalla] if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_mago_batalla] if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_mago_batalla] if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_mago_batalla] if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_mago_batalla] if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_mago_batalla] if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_mago_batalla] if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_mago_batalla] if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_mago_batalla] if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_mago_batalla] if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_mago_batalla] if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_mago_batalla] if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_mago_batalla] if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_mago_batalla] if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_mago_batalla] if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_asesino] if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_asesino] if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_asesino] if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_asesino] if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_asesino] if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_asesino] if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_asesino] if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_asesino] if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_asesino] if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_asesino] if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_asesino] if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_asesino] if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_asesino] if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_asesino] if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_asesino] if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_asesino] if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_asesino] if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_asesino] if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_asesino] if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_asesino] if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_asesino] if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_asesino] if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_asesino] if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_asesino] if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_asesino] if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_asesino] if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_asesino] if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_asesino] if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_asesino] if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_asesino] if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_asesino] if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_asesino] if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_asesino] if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_asesino] if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_asesino] if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_asesino] if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_asesino] if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_asesino] if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_asesino] if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_domador] if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_domador] if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_domador] if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_domador] if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_domador] if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_domador] if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_domador] if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_domador] if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_domador] if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_domador] if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_domador] if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_domador] if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_domador] if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_domador] if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_domador] if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_domador] if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_domador] if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_domador] if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_domador] if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_domador] if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_domador] if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_domador] if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_domador] if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_domador] if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_domador] if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_domador] if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_domador] if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_domador] if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_domador] if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_domador] if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_domador] if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_domador] if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_domador] if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_domador] if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_domador] if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_domador] if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_domador] if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_domador] if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_domador] if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cazador_jefes] if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cazador_jefes] if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cazador_jefes] if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cazador_jefes] if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cazador_jefes] if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cazador_jefes] if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cazador_jefes] if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cazador_jefes] if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cazador_jefes] if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cazador_jefes] if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cazador_jefes] if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cazador_jefes] if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cazador_jefes] if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cazador_jefes] if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cazador_jefes] if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cazador_jefes] if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cazador_jefes] if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cazador_jefes] if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cazador_jefes] if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cazador_jefes] if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cazador_jefes] if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cazador_jefes] if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cazador_jefes] if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cazador_jefes] if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cazador_jefes] if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cazador_jefes] if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cazador_jefes] if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cazador_jefes] if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cazador_jefes] if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cazador_jefes] if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cazador_jefes] if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cazador_jefes] if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cazador_jefes] if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cazador_jefes] if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cazador_jefes] if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cazador_jefes] if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cazador_jefes] if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cazador_jefes] if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cazador_jefes] if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_comandante] if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_comandante] if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_comandante] if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_comandante] if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_comandante] if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_comandante] if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_comandante] if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_comandante] if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_comandante] if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_comandante] if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_comandante] if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_comandante] if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_comandante] if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_comandante] if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_comandante] if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_comandante] if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_comandante] if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_comandante] if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_comandante] if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_comandante] if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_comandante] if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_comandante] if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_comandante] if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_comandante] if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_comandante] if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_comandante] if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_comandante] if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_comandante] if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_comandante] if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_comandante] if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_comandante] if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_comandante] if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_comandante] if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_comandante] if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_comandante] if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_comandante] if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_comandante] if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_comandante] if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_comandante] if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_herrero] if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_herrero] if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_herrero] if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_herrero] if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_herrero] if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_herrero] if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_herrero] if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_herrero] if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_herrero] if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_herrero] if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_herrero] if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_herrero] if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_herrero] if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_herrero] if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_herrero] if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_herrero] if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_herrero] if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_herrero] if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_herrero] if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_herrero] if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_herrero] if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_herrero] if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_herrero] if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_herrero] if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_herrero] if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_herrero] if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_herrero] if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_herrero] if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_herrero] if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_herrero] if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_herrero] if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_herrero] if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_herrero] if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_herrero] if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_herrero] if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_herrero] if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_herrero] if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_herrero] if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_herrero] if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_lore_builder] if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_lore_builder] if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_lore_builder] if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_lore_builder] if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_lore_builder] if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_lore_builder] if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_lore_builder] if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_lore_builder] if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_lore_builder] if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_lore_builder] if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_lore_builder] if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_lore_builder] if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_lore_builder] if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_lore_builder] if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_lore_builder] if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_lore_builder] if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_lore_builder] if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_lore_builder] if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_lore_builder] if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_lore_builder] if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_lore_builder] if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_lore_builder] if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_lore_builder] if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_lore_builder] if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_lore_builder] if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_lore_builder] if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_lore_builder] if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_lore_builder] if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_lore_builder] if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_lore_builder] if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_lore_builder] if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_lore_builder] if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_lore_builder] if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_lore_builder] if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_lore_builder] if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_lore_builder] if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_lore_builder] if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_lore_builder] if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_lore_builder] if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_roleplayer] if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_roleplayer] if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_roleplayer] if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_roleplayer] if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_roleplayer] if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_roleplayer] if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_roleplayer] if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_roleplayer] if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_roleplayer] if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_roleplayer] if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_roleplayer] if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_roleplayer] if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_roleplayer] if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_roleplayer] if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_roleplayer] if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_roleplayer] if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_roleplayer] if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_roleplayer] if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_roleplayer] if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_roleplayer] if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_roleplayer] if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_roleplayer] if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_roleplayer] if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_roleplayer] if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_roleplayer] if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_roleplayer] if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_roleplayer] if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_roleplayer] if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_roleplayer] if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_roleplayer] if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_roleplayer] if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_roleplayer] if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_roleplayer] if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_roleplayer] if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_roleplayer] if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_roleplayer] if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_roleplayer] if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_roleplayer] if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_roleplayer] if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_storyteller] if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_storyteller] if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_storyteller] if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_storyteller] if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_storyteller] if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_storyteller] if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_storyteller] if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_storyteller] if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_storyteller] if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_storyteller] if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_storyteller] if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_storyteller] if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_storyteller] if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_storyteller] if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_storyteller] if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_storyteller] if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_storyteller] if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_storyteller] if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_storyteller] if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_storyteller] if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_storyteller] if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_storyteller] if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_storyteller] if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_storyteller] if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_storyteller] if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_storyteller] if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_storyteller] if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_storyteller] if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_storyteller] if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_storyteller] if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_storyteller] if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_storyteller] if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_storyteller] if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_storyteller] if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_storyteller] if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_storyteller] if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_storyteller] if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_storyteller] if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_storyteller] if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_bardo] if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_bardo] if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_bardo] if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_bardo] if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_bardo] if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_bardo] if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_bardo] if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_bardo] if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_bardo] if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_bardo] if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_bardo] if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_bardo] if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_bardo] if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_bardo] if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_bardo] if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_bardo] if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_bardo] if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_bardo] if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_bardo] if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_bardo] if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_bardo] if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_bardo] if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_bardo] if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_bardo] if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_bardo] if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_bardo] if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_bardo] if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_bardo] if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_bardo] if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_bardo] if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_bardo] if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_bardo] if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_bardo] if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_bardo] if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_bardo] if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_bardo] if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_bardo] if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_bardo] if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_bardo] if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cronista] if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cronista] if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cronista] if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cronista] if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cronista] if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cronista] if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cronista] if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cronista] if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cronista] if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cronista] if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cronista] if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cronista] if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cronista] if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cronista] if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cronista] if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cronista] if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cronista] if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cronista] if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cronista] if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cronista] if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cronista] if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cronista] if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cronista] if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cronista] if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cronista] if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cronista] if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cronista] if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cronista] if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cronista] if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cronista] if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cronista] if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cronista] if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cronista] if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cronista] if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cronista] if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cronista] if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cronista] if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cronista] if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cronista] if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_mercader] if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_mercader] if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_mercader] if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_mercader] if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_mercader] if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_mercader] if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_mercader] if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_mercader] if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_mercader] if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_mercader] if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_mercader] if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_mercader] if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_mercader] if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_mercader] if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_mercader] if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_mercader] if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_mercader] if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_mercader] if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_mercader] if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_mercader] if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_mercader] if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_mercader] if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_mercader] if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_mercader] if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_mercader] if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_mercader] if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_mercader] if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_mercader] if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_mercader] if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_mercader] if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_mercader] if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_mercader] if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_mercader] if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_mercader] if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_mercader] if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_mercader] if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_mercader] if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_mercader] if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_mercader] if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_lider_faccion] if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_lider_faccion] if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_lider_faccion] if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_lider_faccion] if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_lider_faccion] if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_lider_faccion] if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_lider_faccion] if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_lider_faccion] if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_lider_faccion] if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_lider_faccion] if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_lider_faccion] if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_lider_faccion] if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_lider_faccion] if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_lider_faccion] if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_lider_faccion] if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_lider_faccion] if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_lider_faccion] if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_lider_faccion] if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_lider_faccion] if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_lider_faccion] if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_lider_faccion] if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_lider_faccion] if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_lider_faccion] if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_lider_faccion] if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_lider_faccion] if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_lider_faccion] if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_lider_faccion] if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_lider_faccion] if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_lider_faccion] if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_lider_faccion] if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_lider_faccion] if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_lider_faccion] if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_lider_faccion] if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_lider_faccion] if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_lider_faccion] if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_lider_faccion] if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_lider_faccion] if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_lider_faccion] if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_lider_faccion] if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_investigador] if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_investigador] if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_investigador] if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_investigador] if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_investigador] if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_investigador] if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_investigador] if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_investigador] if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_investigador] if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_investigador] if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_investigador] if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_investigador] if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_investigador] if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_investigador] if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_investigador] if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_investigador] if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_investigador] if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_investigador] if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_investigador] if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_investigador] if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_investigador] if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_investigador] if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_investigador] if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_investigador] if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_investigador] if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_investigador] if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_investigador] if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_investigador] if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_investigador] if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_investigador] if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_investigador] if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_investigador] if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_investigador] if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_investigador] if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_investigador] if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_investigador] if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_investigador] if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_investigador] if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_investigador] if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_game_master] if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_game_master] if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_game_master] if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_game_master] if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_game_master] if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_game_master] if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_game_master] if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_game_master] if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_game_master] if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_game_master] if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_game_master] if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_game_master] if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_game_master] if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_game_master] if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_game_master] if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_game_master] if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_game_master] if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_game_master] if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_game_master] if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_game_master] if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_game_master] if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_game_master] if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_game_master] if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_game_master] if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_game_master] if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_game_master] if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_game_master] if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_game_master] if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_game_master] if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_game_master] if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_game_master] if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_game_master] if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_game_master] if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_game_master] if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_game_master] if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_game_master] if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_game_master] if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_game_master] if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_game_master] if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cartografo] if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cartografo] if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cartografo] if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cartografo] if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cartografo] if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cartografo] if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cartografo] if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cartografo] if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cartografo] if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cartografo] if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cartografo] if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cartografo] if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cartografo] if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cartografo] if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cartografo] if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cartografo] if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cartografo] if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cartografo] if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cartografo] if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cartografo] if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cartografo] if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cartografo] if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cartografo] if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cartografo] if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cartografo] if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cartografo] if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cartografo] if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cartografo] if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cartografo] if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cartografo] if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cartografo] if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cartografo] if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cartografo] if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cartografo] if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cartografo] if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cartografo] if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cartografo] if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cartografo] if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cartografo] if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_farmer] if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_farmer] if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_farmer] if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_farmer] if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_farmer] if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_farmer] if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_farmer] if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_farmer] if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_farmer] if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_farmer] if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_farmer] if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_farmer] if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_farmer] if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_farmer] if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_farmer] if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_farmer] if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_farmer] if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_farmer] if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_farmer] if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_farmer] if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_farmer] if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_farmer] if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_farmer] if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_farmer] if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_farmer] if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_farmer] if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_farmer] if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_farmer] if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_farmer] if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_farmer] if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_farmer] if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_farmer] if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_farmer] if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_farmer] if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_farmer] if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_farmer] if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_farmer] if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_farmer] if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_farmer] if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_machinery] if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_machinery] if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_machinery] if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_machinery] if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_machinery] if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_machinery] if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_machinery] if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_machinery] if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_machinery] if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_machinery] if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_machinery] if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_machinery] if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_machinery] if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_machinery] if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_machinery] if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_machinery] if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_machinery] if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_machinery] if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_machinery] if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_machinery] if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_machinery] if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_machinery] if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_machinery] if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_machinery] if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_machinery] if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_machinery] if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_machinery] if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_machinery] if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_machinery] if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_machinery] if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_machinery] if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_machinery] if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_machinery] if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_machinery] if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_machinery] if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_machinery] if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_machinery] if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_machinery] if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_machinery] if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_organizer] if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_organizer] if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_organizer] if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_organizer] if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_organizer] if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_organizer] if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_organizer] if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_organizer] if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_organizer] if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_organizer] if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_organizer] if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_organizer] if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_organizer] if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_organizer] if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_organizer] if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_organizer] if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_organizer] if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_organizer] if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_organizer] if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_organizer] if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_organizer] if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_organizer] if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_organizer] if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_organizer] if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_organizer] if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_organizer] if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_organizer] if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_organizer] if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_organizer] if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_organizer] if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_organizer] if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_organizer] if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_organizer] if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_organizer] if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_organizer] if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_organizer] if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_organizer] if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_organizer] if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_organizer] if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cocinero] if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cocinero] if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cocinero] if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cocinero] if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cocinero] if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cocinero] if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cocinero] if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cocinero] if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cocinero] if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cocinero] if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cocinero] if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cocinero] if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cocinero] if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cocinero] if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cocinero] if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cocinero] if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cocinero] if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cocinero] if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cocinero] if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cocinero] if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cocinero] if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cocinero] if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cocinero] if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cocinero] if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cocinero] if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cocinero] if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cocinero] if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cocinero] if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cocinero] if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cocinero] if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cocinero] if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cocinero] if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cocinero] if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cocinero] if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cocinero] if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cocinero] if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cocinero] if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cocinero] if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_cocinero] if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_botanico] if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_botanico] if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_botanico] if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_botanico] if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_botanico] if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_botanico] if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_botanico] if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_botanico] if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_botanico] if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_botanico] if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_botanico] if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_botanico] if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_botanico] if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_botanico] if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_botanico] if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_botanico] if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_botanico] if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_botanico] if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_botanico] if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_botanico] if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_botanico] if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_botanico] if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_botanico] if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_botanico] if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_botanico] if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_botanico] if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_botanico] if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_botanico] if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_botanico] if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_botanico] if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_botanico] if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_botanico] if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_botanico] if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_botanico] if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_botanico] if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_botanico] if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_botanico] if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_botanico] if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_botanico] if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_encantador] if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_encantador] if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_encantador] if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_encantador] if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_encantador] if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_encantador] if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_encantador] if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_encantador] if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_encantador] if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_encantador] if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_encantador] if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_encantador] if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_encantador] if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_encantador] if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_encantador] if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_encantador] if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_encantador] if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_encantador] if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_encantador] if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_encantador] if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_encantador] if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_encantador] if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_encantador] if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_encantador] if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_encantador] if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_encantador] if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_encantador] if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_encantador] if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_encantador] if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_encantador] if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_encantador] if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_encantador] if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_encantador] if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_encantador] if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_encantador] if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_encantador] if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_encantador] if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_encantador] if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_encantador] if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_logistico] if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_logistico] if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_logistico] if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_logistico] if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_logistico] if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_logistico] if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_logistico] if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_logistico] if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_logistico] if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_logistico] if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_logistico] if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_logistico] if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_logistico] if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_logistico] if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_logistico] if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_logistico] if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_logistico] if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_logistico] if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_logistico] if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_logistico] if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_logistico] if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_logistico] if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_logistico] if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_logistico] if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_logistico] if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_logistico] if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_logistico] if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_logistico] if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_logistico] if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_logistico] if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_logistico] if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_logistico] if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_logistico] if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_logistico] if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_logistico] if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_logistico] if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_logistico] if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_logistico] if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_logistico] if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_alquimista] if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_alquimista] if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_alquimista] if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_alquimista] if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_alquimista] if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_alquimista] if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_alquimista] if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_alquimista] if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_alquimista] if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_alquimista] if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_alquimista] if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_alquimista] if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_alquimista] if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_alquimista] if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_alquimista] if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_alquimista] if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_alquimista] if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_alquimista] if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_alquimista] if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_alquimista] if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_alquimista] if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_alquimista] if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_alquimista] if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_alquimista] if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_alquimista] if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_alquimista] if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_alquimista] if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_alquimista] if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_alquimista] if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_alquimista] if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_alquimista] if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_alquimista] if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_alquimista] if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_alquimista] if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_alquimista] if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_alquimista] if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_alquimista] if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_alquimista] if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
-execute if score @s cl_sel matches 6 if entity @s[tag=sub_alquimista] if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
+execute if score @s cl_sel matches 1 if score @s st_cur matches 0 if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
+execute if score @s cl_sel matches 1 if score @s st_cur matches 0 if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
+execute if score @s cl_sel matches 1 if score @s st_cur matches 0 if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
+execute if score @s cl_sel matches 1 if score @s st_cur matches 0 if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
+execute if score @s cl_sel matches 1 if score @s st_cur matches 0 if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
+execute if score @s cl_sel matches 1 if score @s st_cur matches 0 if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
+execute if score @s cl_sel matches 1 if score @s st_cur matches 0 if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
+execute if score @s cl_sel matches 1 if score @s st_cur matches 0 if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
+execute if score @s cl_sel matches 1 if score @s st_cur matches 0 if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
+execute if score @s cl_sel matches 1 if score @s st_cur matches 0 if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
+execute if score @s cl_sel matches 1 if score @s st_cur matches 1 if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
+execute if score @s cl_sel matches 1 if score @s st_cur matches 1 if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
+execute if score @s cl_sel matches 1 if score @s st_cur matches 1 if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
+execute if score @s cl_sel matches 1 if score @s st_cur matches 1 if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
+execute if score @s cl_sel matches 1 if score @s st_cur matches 1 if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
+execute if score @s cl_sel matches 1 if score @s st_cur matches 1 if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
+execute if score @s cl_sel matches 1 if score @s st_cur matches 1 if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
+execute if score @s cl_sel matches 1 if score @s st_cur matches 1 if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
+execute if score @s cl_sel matches 1 if score @s st_cur matches 1 if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
+execute if score @s cl_sel matches 1 if score @s st_cur matches 1 if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
+execute if score @s cl_sel matches 1 if score @s st_cur matches 2 if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
+execute if score @s cl_sel matches 1 if score @s st_cur matches 2 if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
+execute if score @s cl_sel matches 1 if score @s st_cur matches 2 if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
+execute if score @s cl_sel matches 1 if score @s st_cur matches 2 if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
+execute if score @s cl_sel matches 1 if score @s st_cur matches 2 if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
+execute if score @s cl_sel matches 1 if score @s st_cur matches 2 if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
+execute if score @s cl_sel matches 1 if score @s st_cur matches 2 if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
+execute if score @s cl_sel matches 1 if score @s st_cur matches 2 if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
+execute if score @s cl_sel matches 1 if score @s st_cur matches 2 if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
+execute if score @s cl_sel matches 1 if score @s st_cur matches 2 if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
+execute if score @s cl_sel matches 1 if score @s st_cur matches 3 if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
+execute if score @s cl_sel matches 1 if score @s st_cur matches 3 if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
+execute if score @s cl_sel matches 1 if score @s st_cur matches 3 if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
+execute if score @s cl_sel matches 1 if score @s st_cur matches 3 if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
+execute if score @s cl_sel matches 1 if score @s st_cur matches 3 if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
+execute if score @s cl_sel matches 1 if score @s st_cur matches 3 if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
+execute if score @s cl_sel matches 1 if score @s st_cur matches 3 if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
+execute if score @s cl_sel matches 1 if score @s st_cur matches 3 if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
+execute if score @s cl_sel matches 1 if score @s st_cur matches 3 if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
+execute if score @s cl_sel matches 1 if score @s st_cur matches 3 if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
+execute if score @s cl_sel matches 1 if score @s st_cur matches 4 if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
+execute if score @s cl_sel matches 1 if score @s st_cur matches 4 if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
+execute if score @s cl_sel matches 1 if score @s st_cur matches 4 if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
+execute if score @s cl_sel matches 1 if score @s st_cur matches 4 if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
+execute if score @s cl_sel matches 1 if score @s st_cur matches 4 if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
+execute if score @s cl_sel matches 1 if score @s st_cur matches 4 if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
+execute if score @s cl_sel matches 1 if score @s st_cur matches 4 if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
+execute if score @s cl_sel matches 1 if score @s st_cur matches 4 if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
+execute if score @s cl_sel matches 1 if score @s st_cur matches 4 if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
+execute if score @s cl_sel matches 1 if score @s st_cur matches 4 if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
+execute if score @s cl_sel matches 1 if score @s st_cur matches 5 if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
+execute if score @s cl_sel matches 1 if score @s st_cur matches 5 if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
+execute if score @s cl_sel matches 1 if score @s st_cur matches 5 if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
+execute if score @s cl_sel matches 1 if score @s st_cur matches 5 if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
+execute if score @s cl_sel matches 1 if score @s st_cur matches 5 if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
+execute if score @s cl_sel matches 1 if score @s st_cur matches 5 if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
+execute if score @s cl_sel matches 1 if score @s st_cur matches 5 if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
+execute if score @s cl_sel matches 1 if score @s st_cur matches 5 if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
+execute if score @s cl_sel matches 1 if score @s st_cur matches 5 if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
+execute if score @s cl_sel matches 1 if score @s st_cur matches 5 if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
+execute if score @s cl_sel matches 1 if score @s st_cur matches 6 if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
+execute if score @s cl_sel matches 1 if score @s st_cur matches 6 if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
+execute if score @s cl_sel matches 1 if score @s st_cur matches 6 if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
+execute if score @s cl_sel matches 1 if score @s st_cur matches 6 if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
+execute if score @s cl_sel matches 1 if score @s st_cur matches 6 if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
+execute if score @s cl_sel matches 1 if score @s st_cur matches 6 if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
+execute if score @s cl_sel matches 1 if score @s st_cur matches 6 if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
+execute if score @s cl_sel matches 1 if score @s st_cur matches 6 if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
+execute if score @s cl_sel matches 1 if score @s st_cur matches 6 if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
+execute if score @s cl_sel matches 1 if score @s st_cur matches 6 if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
+execute if score @s cl_sel matches 1 if score @s st_cur matches 7 if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
+execute if score @s cl_sel matches 1 if score @s st_cur matches 7 if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
+execute if score @s cl_sel matches 1 if score @s st_cur matches 7 if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
+execute if score @s cl_sel matches 1 if score @s st_cur matches 7 if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
+execute if score @s cl_sel matches 1 if score @s st_cur matches 7 if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
+execute if score @s cl_sel matches 1 if score @s st_cur matches 7 if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
+execute if score @s cl_sel matches 1 if score @s st_cur matches 7 if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
+execute if score @s cl_sel matches 1 if score @s st_cur matches 7 if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
+execute if score @s cl_sel matches 1 if score @s st_cur matches 7 if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
+execute if score @s cl_sel matches 1 if score @s st_cur matches 7 if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
+execute if score @s cl_sel matches 1 if score @s st_cur matches 8 if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
+execute if score @s cl_sel matches 1 if score @s st_cur matches 8 if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
+execute if score @s cl_sel matches 1 if score @s st_cur matches 8 if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
+execute if score @s cl_sel matches 1 if score @s st_cur matches 8 if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
+execute if score @s cl_sel matches 1 if score @s st_cur matches 8 if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
+execute if score @s cl_sel matches 1 if score @s st_cur matches 8 if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
+execute if score @s cl_sel matches 1 if score @s st_cur matches 8 if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
+execute if score @s cl_sel matches 1 if score @s st_cur matches 8 if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
+execute if score @s cl_sel matches 1 if score @s st_cur matches 8 if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
+execute if score @s cl_sel matches 1 if score @s st_cur matches 8 if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
+execute if score @s cl_sel matches 1 if score @s st_cur matches 9 if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
+execute if score @s cl_sel matches 1 if score @s st_cur matches 9 if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
+execute if score @s cl_sel matches 1 if score @s st_cur matches 9 if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
+execute if score @s cl_sel matches 1 if score @s st_cur matches 9 if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
+execute if score @s cl_sel matches 1 if score @s st_cur matches 9 if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
+execute if score @s cl_sel matches 1 if score @s st_cur matches 9 if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
+execute if score @s cl_sel matches 1 if score @s st_cur matches 9 if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
+execute if score @s cl_sel matches 1 if score @s st_cur matches 9 if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
+execute if score @s cl_sel matches 1 if score @s st_cur matches 9 if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
+execute if score @s cl_sel matches 1 if score @s st_cur matches 9 if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
+execute if score @s cl_sel matches 2 if score @s st_cur matches 10 if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
+execute if score @s cl_sel matches 2 if score @s st_cur matches 10 if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
+execute if score @s cl_sel matches 2 if score @s st_cur matches 10 if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
+execute if score @s cl_sel matches 2 if score @s st_cur matches 10 if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
+execute if score @s cl_sel matches 2 if score @s st_cur matches 10 if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
+execute if score @s cl_sel matches 2 if score @s st_cur matches 10 if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
+execute if score @s cl_sel matches 2 if score @s st_cur matches 10 if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
+execute if score @s cl_sel matches 2 if score @s st_cur matches 10 if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
+execute if score @s cl_sel matches 2 if score @s st_cur matches 10 if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
+execute if score @s cl_sel matches 2 if score @s st_cur matches 10 if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
+execute if score @s cl_sel matches 2 if score @s st_cur matches 10 if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
+execute if score @s cl_sel matches 2 if score @s st_cur matches 11 if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
+execute if score @s cl_sel matches 2 if score @s st_cur matches 11 if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
+execute if score @s cl_sel matches 2 if score @s st_cur matches 11 if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
+execute if score @s cl_sel matches 2 if score @s st_cur matches 11 if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
+execute if score @s cl_sel matches 2 if score @s st_cur matches 11 if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
+execute if score @s cl_sel matches 2 if score @s st_cur matches 11 if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
+execute if score @s cl_sel matches 2 if score @s st_cur matches 11 if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
+execute if score @s cl_sel matches 2 if score @s st_cur matches 11 if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
+execute if score @s cl_sel matches 2 if score @s st_cur matches 11 if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
+execute if score @s cl_sel matches 2 if score @s st_cur matches 11 if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
+execute if score @s cl_sel matches 2 if score @s st_cur matches 11 if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
+execute if score @s cl_sel matches 2 if score @s st_cur matches 12 if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
+execute if score @s cl_sel matches 2 if score @s st_cur matches 12 if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
+execute if score @s cl_sel matches 2 if score @s st_cur matches 12 if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
+execute if score @s cl_sel matches 2 if score @s st_cur matches 12 if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
+execute if score @s cl_sel matches 2 if score @s st_cur matches 12 if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
+execute if score @s cl_sel matches 2 if score @s st_cur matches 12 if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
+execute if score @s cl_sel matches 2 if score @s st_cur matches 12 if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
+execute if score @s cl_sel matches 2 if score @s st_cur matches 12 if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
+execute if score @s cl_sel matches 2 if score @s st_cur matches 12 if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
+execute if score @s cl_sel matches 2 if score @s st_cur matches 12 if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
+execute if score @s cl_sel matches 2 if score @s st_cur matches 12 if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
+execute if score @s cl_sel matches 2 if score @s st_cur matches 13 if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
+execute if score @s cl_sel matches 2 if score @s st_cur matches 13 if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
+execute if score @s cl_sel matches 2 if score @s st_cur matches 13 if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
+execute if score @s cl_sel matches 2 if score @s st_cur matches 13 if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
+execute if score @s cl_sel matches 2 if score @s st_cur matches 13 if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
+execute if score @s cl_sel matches 2 if score @s st_cur matches 13 if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
+execute if score @s cl_sel matches 2 if score @s st_cur matches 13 if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
+execute if score @s cl_sel matches 2 if score @s st_cur matches 13 if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
+execute if score @s cl_sel matches 2 if score @s st_cur matches 13 if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
+execute if score @s cl_sel matches 2 if score @s st_cur matches 13 if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
+execute if score @s cl_sel matches 2 if score @s st_cur matches 13 if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
+execute if score @s cl_sel matches 2 if score @s st_cur matches 14 if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
+execute if score @s cl_sel matches 2 if score @s st_cur matches 14 if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
+execute if score @s cl_sel matches 2 if score @s st_cur matches 14 if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
+execute if score @s cl_sel matches 2 if score @s st_cur matches 14 if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
+execute if score @s cl_sel matches 2 if score @s st_cur matches 14 if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
+execute if score @s cl_sel matches 2 if score @s st_cur matches 14 if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
+execute if score @s cl_sel matches 2 if score @s st_cur matches 14 if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
+execute if score @s cl_sel matches 2 if score @s st_cur matches 14 if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
+execute if score @s cl_sel matches 2 if score @s st_cur matches 14 if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
+execute if score @s cl_sel matches 2 if score @s st_cur matches 14 if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
+execute if score @s cl_sel matches 2 if score @s st_cur matches 14 if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
+execute if score @s cl_sel matches 2 if score @s st_cur matches 15 if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
+execute if score @s cl_sel matches 2 if score @s st_cur matches 15 if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
+execute if score @s cl_sel matches 2 if score @s st_cur matches 15 if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
+execute if score @s cl_sel matches 2 if score @s st_cur matches 15 if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
+execute if score @s cl_sel matches 2 if score @s st_cur matches 15 if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
+execute if score @s cl_sel matches 2 if score @s st_cur matches 15 if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
+execute if score @s cl_sel matches 2 if score @s st_cur matches 15 if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
+execute if score @s cl_sel matches 2 if score @s st_cur matches 15 if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
+execute if score @s cl_sel matches 2 if score @s st_cur matches 15 if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
+execute if score @s cl_sel matches 2 if score @s st_cur matches 15 if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
+execute if score @s cl_sel matches 2 if score @s st_cur matches 15 if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
+execute if score @s cl_sel matches 2 if score @s st_cur matches 16 if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
+execute if score @s cl_sel matches 2 if score @s st_cur matches 16 if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
+execute if score @s cl_sel matches 2 if score @s st_cur matches 16 if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
+execute if score @s cl_sel matches 2 if score @s st_cur matches 16 if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
+execute if score @s cl_sel matches 2 if score @s st_cur matches 16 if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
+execute if score @s cl_sel matches 2 if score @s st_cur matches 16 if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
+execute if score @s cl_sel matches 2 if score @s st_cur matches 16 if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
+execute if score @s cl_sel matches 2 if score @s st_cur matches 16 if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
+execute if score @s cl_sel matches 2 if score @s st_cur matches 16 if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
+execute if score @s cl_sel matches 2 if score @s st_cur matches 16 if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
+execute if score @s cl_sel matches 2 if score @s st_cur matches 16 if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
+execute if score @s cl_sel matches 2 if score @s st_cur matches 17 if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
+execute if score @s cl_sel matches 2 if score @s st_cur matches 17 if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
+execute if score @s cl_sel matches 2 if score @s st_cur matches 17 if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
+execute if score @s cl_sel matches 2 if score @s st_cur matches 17 if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
+execute if score @s cl_sel matches 2 if score @s st_cur matches 17 if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
+execute if score @s cl_sel matches 2 if score @s st_cur matches 17 if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
+execute if score @s cl_sel matches 2 if score @s st_cur matches 17 if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
+execute if score @s cl_sel matches 2 if score @s st_cur matches 17 if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
+execute if score @s cl_sel matches 2 if score @s st_cur matches 17 if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
+execute if score @s cl_sel matches 2 if score @s st_cur matches 17 if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
+execute if score @s cl_sel matches 2 if score @s st_cur matches 17 if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
+execute if score @s cl_sel matches 2 if score @s st_cur matches 18 if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
+execute if score @s cl_sel matches 2 if score @s st_cur matches 18 if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
+execute if score @s cl_sel matches 2 if score @s st_cur matches 18 if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
+execute if score @s cl_sel matches 2 if score @s st_cur matches 18 if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
+execute if score @s cl_sel matches 2 if score @s st_cur matches 18 if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
+execute if score @s cl_sel matches 2 if score @s st_cur matches 18 if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
+execute if score @s cl_sel matches 2 if score @s st_cur matches 18 if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
+execute if score @s cl_sel matches 2 if score @s st_cur matches 18 if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
+execute if score @s cl_sel matches 2 if score @s st_cur matches 18 if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
+execute if score @s cl_sel matches 2 if score @s st_cur matches 18 if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
+execute if score @s cl_sel matches 2 if score @s st_cur matches 18 if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
+execute if score @s cl_sel matches 2 if score @s st_cur matches 19 if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
+execute if score @s cl_sel matches 2 if score @s st_cur matches 19 if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
+execute if score @s cl_sel matches 2 if score @s st_cur matches 19 if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
+execute if score @s cl_sel matches 2 if score @s st_cur matches 19 if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
+execute if score @s cl_sel matches 2 if score @s st_cur matches 19 if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
+execute if score @s cl_sel matches 2 if score @s st_cur matches 19 if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
+execute if score @s cl_sel matches 2 if score @s st_cur matches 19 if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
+execute if score @s cl_sel matches 2 if score @s st_cur matches 19 if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
+execute if score @s cl_sel matches 2 if score @s st_cur matches 19 if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
+execute if score @s cl_sel matches 2 if score @s st_cur matches 19 if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
+execute if score @s cl_sel matches 2 if score @s st_cur matches 19 if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
+execute if score @s cl_sel matches 2 if score @s st_cur matches 20 if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
+execute if score @s cl_sel matches 2 if score @s st_cur matches 20 if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
+execute if score @s cl_sel matches 2 if score @s st_cur matches 20 if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
+execute if score @s cl_sel matches 2 if score @s st_cur matches 20 if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
+execute if score @s cl_sel matches 2 if score @s st_cur matches 20 if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
+execute if score @s cl_sel matches 2 if score @s st_cur matches 20 if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
+execute if score @s cl_sel matches 2 if score @s st_cur matches 20 if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
+execute if score @s cl_sel matches 2 if score @s st_cur matches 20 if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
+execute if score @s cl_sel matches 2 if score @s st_cur matches 20 if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
+execute if score @s cl_sel matches 2 if score @s st_cur matches 20 if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
+execute if score @s cl_sel matches 2 if score @s st_cur matches 20 if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
+execute if score @s cl_sel matches 3 if score @s st_cur matches 1 if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
+execute if score @s cl_sel matches 3 if score @s st_cur matches 1 if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
+execute if score @s cl_sel matches 3 if score @s st_cur matches 1 if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
+execute if score @s cl_sel matches 3 if score @s st_cur matches 1 if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
+execute if score @s cl_sel matches 3 if score @s st_cur matches 1 if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
+execute if score @s cl_sel matches 3 if score @s st_cur matches 1 if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
+execute if score @s cl_sel matches 3 if score @s st_cur matches 1 if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
+execute if score @s cl_sel matches 3 if score @s st_cur matches 1 if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
+execute if score @s cl_sel matches 3 if score @s st_cur matches 1 if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
+execute if score @s cl_sel matches 3 if score @s st_cur matches 1 if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
+execute if score @s cl_sel matches 3 if score @s st_cur matches 1 if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
+execute if score @s cl_sel matches 3 if score @s st_cur matches 1 if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
+execute if score @s cl_sel matches 3 if score @s st_cur matches 19 if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
+execute if score @s cl_sel matches 3 if score @s st_cur matches 19 if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
+execute if score @s cl_sel matches 3 if score @s st_cur matches 19 if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
+execute if score @s cl_sel matches 3 if score @s st_cur matches 19 if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
+execute if score @s cl_sel matches 3 if score @s st_cur matches 19 if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
+execute if score @s cl_sel matches 3 if score @s st_cur matches 19 if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
+execute if score @s cl_sel matches 3 if score @s st_cur matches 19 if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
+execute if score @s cl_sel matches 3 if score @s st_cur matches 19 if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
+execute if score @s cl_sel matches 3 if score @s st_cur matches 19 if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
+execute if score @s cl_sel matches 3 if score @s st_cur matches 19 if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
+execute if score @s cl_sel matches 3 if score @s st_cur matches 19 if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
+execute if score @s cl_sel matches 3 if score @s st_cur matches 19 if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
+execute if score @s cl_sel matches 3 if score @s st_cur matches 21 if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
+execute if score @s cl_sel matches 3 if score @s st_cur matches 21 if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
+execute if score @s cl_sel matches 3 if score @s st_cur matches 21 if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
+execute if score @s cl_sel matches 3 if score @s st_cur matches 21 if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
+execute if score @s cl_sel matches 3 if score @s st_cur matches 21 if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
+execute if score @s cl_sel matches 3 if score @s st_cur matches 21 if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
+execute if score @s cl_sel matches 3 if score @s st_cur matches 21 if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
+execute if score @s cl_sel matches 3 if score @s st_cur matches 21 if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
+execute if score @s cl_sel matches 3 if score @s st_cur matches 21 if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
+execute if score @s cl_sel matches 3 if score @s st_cur matches 21 if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
+execute if score @s cl_sel matches 3 if score @s st_cur matches 21 if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
+execute if score @s cl_sel matches 3 if score @s st_cur matches 21 if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
+execute if score @s cl_sel matches 3 if score @s st_cur matches 22 if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
+execute if score @s cl_sel matches 3 if score @s st_cur matches 22 if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
+execute if score @s cl_sel matches 3 if score @s st_cur matches 22 if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
+execute if score @s cl_sel matches 3 if score @s st_cur matches 22 if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
+execute if score @s cl_sel matches 3 if score @s st_cur matches 22 if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
+execute if score @s cl_sel matches 3 if score @s st_cur matches 22 if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
+execute if score @s cl_sel matches 3 if score @s st_cur matches 22 if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
+execute if score @s cl_sel matches 3 if score @s st_cur matches 22 if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
+execute if score @s cl_sel matches 3 if score @s st_cur matches 22 if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
+execute if score @s cl_sel matches 3 if score @s st_cur matches 22 if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
+execute if score @s cl_sel matches 3 if score @s st_cur matches 22 if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
+execute if score @s cl_sel matches 3 if score @s st_cur matches 22 if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
+execute if score @s cl_sel matches 3 if score @s st_cur matches 23 if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
+execute if score @s cl_sel matches 3 if score @s st_cur matches 23 if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
+execute if score @s cl_sel matches 3 if score @s st_cur matches 23 if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
+execute if score @s cl_sel matches 3 if score @s st_cur matches 23 if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
+execute if score @s cl_sel matches 3 if score @s st_cur matches 23 if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
+execute if score @s cl_sel matches 3 if score @s st_cur matches 23 if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
+execute if score @s cl_sel matches 3 if score @s st_cur matches 23 if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
+execute if score @s cl_sel matches 3 if score @s st_cur matches 23 if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
+execute if score @s cl_sel matches 3 if score @s st_cur matches 23 if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
+execute if score @s cl_sel matches 3 if score @s st_cur matches 23 if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
+execute if score @s cl_sel matches 3 if score @s st_cur matches 23 if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
+execute if score @s cl_sel matches 3 if score @s st_cur matches 23 if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
+execute if score @s cl_sel matches 3 if score @s st_cur matches 24 if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
+execute if score @s cl_sel matches 3 if score @s st_cur matches 24 if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
+execute if score @s cl_sel matches 3 if score @s st_cur matches 24 if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
+execute if score @s cl_sel matches 3 if score @s st_cur matches 24 if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
+execute if score @s cl_sel matches 3 if score @s st_cur matches 24 if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
+execute if score @s cl_sel matches 3 if score @s st_cur matches 24 if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
+execute if score @s cl_sel matches 3 if score @s st_cur matches 24 if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
+execute if score @s cl_sel matches 3 if score @s st_cur matches 24 if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
+execute if score @s cl_sel matches 3 if score @s st_cur matches 24 if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
+execute if score @s cl_sel matches 3 if score @s st_cur matches 24 if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
+execute if score @s cl_sel matches 3 if score @s st_cur matches 24 if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
+execute if score @s cl_sel matches 3 if score @s st_cur matches 24 if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
+execute if score @s cl_sel matches 3 if score @s st_cur matches 25 if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
+execute if score @s cl_sel matches 3 if score @s st_cur matches 25 if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
+execute if score @s cl_sel matches 3 if score @s st_cur matches 25 if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
+execute if score @s cl_sel matches 3 if score @s st_cur matches 25 if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
+execute if score @s cl_sel matches 3 if score @s st_cur matches 25 if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
+execute if score @s cl_sel matches 3 if score @s st_cur matches 25 if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
+execute if score @s cl_sel matches 3 if score @s st_cur matches 25 if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
+execute if score @s cl_sel matches 3 if score @s st_cur matches 25 if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
+execute if score @s cl_sel matches 3 if score @s st_cur matches 25 if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
+execute if score @s cl_sel matches 3 if score @s st_cur matches 25 if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
+execute if score @s cl_sel matches 3 if score @s st_cur matches 25 if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
+execute if score @s cl_sel matches 3 if score @s st_cur matches 25 if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
+execute if score @s cl_sel matches 3 if score @s st_cur matches 26 if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
+execute if score @s cl_sel matches 3 if score @s st_cur matches 26 if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
+execute if score @s cl_sel matches 3 if score @s st_cur matches 26 if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
+execute if score @s cl_sel matches 3 if score @s st_cur matches 26 if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
+execute if score @s cl_sel matches 3 if score @s st_cur matches 26 if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
+execute if score @s cl_sel matches 3 if score @s st_cur matches 26 if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
+execute if score @s cl_sel matches 3 if score @s st_cur matches 26 if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
+execute if score @s cl_sel matches 3 if score @s st_cur matches 26 if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
+execute if score @s cl_sel matches 3 if score @s st_cur matches 26 if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
+execute if score @s cl_sel matches 3 if score @s st_cur matches 26 if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
+execute if score @s cl_sel matches 3 if score @s st_cur matches 26 if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
+execute if score @s cl_sel matches 3 if score @s st_cur matches 26 if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
+execute if score @s cl_sel matches 3 if score @s st_cur matches 27 if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
+execute if score @s cl_sel matches 3 if score @s st_cur matches 27 if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
+execute if score @s cl_sel matches 3 if score @s st_cur matches 27 if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
+execute if score @s cl_sel matches 3 if score @s st_cur matches 27 if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
+execute if score @s cl_sel matches 3 if score @s st_cur matches 27 if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
+execute if score @s cl_sel matches 3 if score @s st_cur matches 27 if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
+execute if score @s cl_sel matches 3 if score @s st_cur matches 27 if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
+execute if score @s cl_sel matches 3 if score @s st_cur matches 27 if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
+execute if score @s cl_sel matches 3 if score @s st_cur matches 27 if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
+execute if score @s cl_sel matches 3 if score @s st_cur matches 27 if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
+execute if score @s cl_sel matches 3 if score @s st_cur matches 27 if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
+execute if score @s cl_sel matches 3 if score @s st_cur matches 27 if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
+execute if score @s cl_sel matches 3 if score @s st_cur matches 28 if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
+execute if score @s cl_sel matches 3 if score @s st_cur matches 28 if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
+execute if score @s cl_sel matches 3 if score @s st_cur matches 28 if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
+execute if score @s cl_sel matches 3 if score @s st_cur matches 28 if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
+execute if score @s cl_sel matches 3 if score @s st_cur matches 28 if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
+execute if score @s cl_sel matches 3 if score @s st_cur matches 28 if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
+execute if score @s cl_sel matches 3 if score @s st_cur matches 28 if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
+execute if score @s cl_sel matches 3 if score @s st_cur matches 28 if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
+execute if score @s cl_sel matches 3 if score @s st_cur matches 28 if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
+execute if score @s cl_sel matches 3 if score @s st_cur matches 28 if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
+execute if score @s cl_sel matches 3 if score @s st_cur matches 28 if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
+execute if score @s cl_sel matches 3 if score @s st_cur matches 28 if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
+execute if score @s cl_sel matches 3 if score @s st_cur matches 29 if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
+execute if score @s cl_sel matches 3 if score @s st_cur matches 29 if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
+execute if score @s cl_sel matches 3 if score @s st_cur matches 29 if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
+execute if score @s cl_sel matches 3 if score @s st_cur matches 29 if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
+execute if score @s cl_sel matches 3 if score @s st_cur matches 29 if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
+execute if score @s cl_sel matches 3 if score @s st_cur matches 29 if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
+execute if score @s cl_sel matches 3 if score @s st_cur matches 29 if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
+execute if score @s cl_sel matches 3 if score @s st_cur matches 29 if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
+execute if score @s cl_sel matches 3 if score @s st_cur matches 29 if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
+execute if score @s cl_sel matches 3 if score @s st_cur matches 29 if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
+execute if score @s cl_sel matches 3 if score @s st_cur matches 29 if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
+execute if score @s cl_sel matches 3 if score @s st_cur matches 29 if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
+execute if score @s cl_sel matches 3 if score @s st_cur matches 30 if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
+execute if score @s cl_sel matches 3 if score @s st_cur matches 30 if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
+execute if score @s cl_sel matches 3 if score @s st_cur matches 30 if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
+execute if score @s cl_sel matches 3 if score @s st_cur matches 30 if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
+execute if score @s cl_sel matches 3 if score @s st_cur matches 30 if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
+execute if score @s cl_sel matches 3 if score @s st_cur matches 30 if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
+execute if score @s cl_sel matches 3 if score @s st_cur matches 30 if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
+execute if score @s cl_sel matches 3 if score @s st_cur matches 30 if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
+execute if score @s cl_sel matches 3 if score @s st_cur matches 30 if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
+execute if score @s cl_sel matches 3 if score @s st_cur matches 30 if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
+execute if score @s cl_sel matches 3 if score @s st_cur matches 30 if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
+execute if score @s cl_sel matches 3 if score @s st_cur matches 30 if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
+execute if score @s cl_sel matches 4 if score @s st_cur matches 6 if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
+execute if score @s cl_sel matches 4 if score @s st_cur matches 6 if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
+execute if score @s cl_sel matches 4 if score @s st_cur matches 6 if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
+execute if score @s cl_sel matches 4 if score @s st_cur matches 6 if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
+execute if score @s cl_sel matches 4 if score @s st_cur matches 6 if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
+execute if score @s cl_sel matches 4 if score @s st_cur matches 6 if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
+execute if score @s cl_sel matches 4 if score @s st_cur matches 6 if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
+execute if score @s cl_sel matches 4 if score @s st_cur matches 6 if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
+execute if score @s cl_sel matches 4 if score @s st_cur matches 6 if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
+execute if score @s cl_sel matches 4 if score @s st_cur matches 6 if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
+execute if score @s cl_sel matches 4 if score @s st_cur matches 6 if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
+execute if score @s cl_sel matches 4 if score @s st_cur matches 20 if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
+execute if score @s cl_sel matches 4 if score @s st_cur matches 20 if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
+execute if score @s cl_sel matches 4 if score @s st_cur matches 20 if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
+execute if score @s cl_sel matches 4 if score @s st_cur matches 20 if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
+execute if score @s cl_sel matches 4 if score @s st_cur matches 20 if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
+execute if score @s cl_sel matches 4 if score @s st_cur matches 20 if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
+execute if score @s cl_sel matches 4 if score @s st_cur matches 20 if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
+execute if score @s cl_sel matches 4 if score @s st_cur matches 20 if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
+execute if score @s cl_sel matches 4 if score @s st_cur matches 20 if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
+execute if score @s cl_sel matches 4 if score @s st_cur matches 20 if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
+execute if score @s cl_sel matches 4 if score @s st_cur matches 20 if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
+execute if score @s cl_sel matches 4 if score @s st_cur matches 26 if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
+execute if score @s cl_sel matches 4 if score @s st_cur matches 26 if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
+execute if score @s cl_sel matches 4 if score @s st_cur matches 26 if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
+execute if score @s cl_sel matches 4 if score @s st_cur matches 26 if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
+execute if score @s cl_sel matches 4 if score @s st_cur matches 26 if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
+execute if score @s cl_sel matches 4 if score @s st_cur matches 26 if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
+execute if score @s cl_sel matches 4 if score @s st_cur matches 26 if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
+execute if score @s cl_sel matches 4 if score @s st_cur matches 26 if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
+execute if score @s cl_sel matches 4 if score @s st_cur matches 26 if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
+execute if score @s cl_sel matches 4 if score @s st_cur matches 26 if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
+execute if score @s cl_sel matches 4 if score @s st_cur matches 26 if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
+execute if score @s cl_sel matches 4 if score @s st_cur matches 31 if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
+execute if score @s cl_sel matches 4 if score @s st_cur matches 31 if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
+execute if score @s cl_sel matches 4 if score @s st_cur matches 31 if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
+execute if score @s cl_sel matches 4 if score @s st_cur matches 31 if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
+execute if score @s cl_sel matches 4 if score @s st_cur matches 31 if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
+execute if score @s cl_sel matches 4 if score @s st_cur matches 31 if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
+execute if score @s cl_sel matches 4 if score @s st_cur matches 31 if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
+execute if score @s cl_sel matches 4 if score @s st_cur matches 31 if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
+execute if score @s cl_sel matches 4 if score @s st_cur matches 31 if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
+execute if score @s cl_sel matches 4 if score @s st_cur matches 31 if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
+execute if score @s cl_sel matches 4 if score @s st_cur matches 31 if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
+execute if score @s cl_sel matches 4 if score @s st_cur matches 32 if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
+execute if score @s cl_sel matches 4 if score @s st_cur matches 32 if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
+execute if score @s cl_sel matches 4 if score @s st_cur matches 32 if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
+execute if score @s cl_sel matches 4 if score @s st_cur matches 32 if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
+execute if score @s cl_sel matches 4 if score @s st_cur matches 32 if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
+execute if score @s cl_sel matches 4 if score @s st_cur matches 32 if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
+execute if score @s cl_sel matches 4 if score @s st_cur matches 32 if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
+execute if score @s cl_sel matches 4 if score @s st_cur matches 32 if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
+execute if score @s cl_sel matches 4 if score @s st_cur matches 32 if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
+execute if score @s cl_sel matches 4 if score @s st_cur matches 32 if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
+execute if score @s cl_sel matches 4 if score @s st_cur matches 32 if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
+execute if score @s cl_sel matches 4 if score @s st_cur matches 33 if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
+execute if score @s cl_sel matches 4 if score @s st_cur matches 33 if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
+execute if score @s cl_sel matches 4 if score @s st_cur matches 33 if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
+execute if score @s cl_sel matches 4 if score @s st_cur matches 33 if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
+execute if score @s cl_sel matches 4 if score @s st_cur matches 33 if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
+execute if score @s cl_sel matches 4 if score @s st_cur matches 33 if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
+execute if score @s cl_sel matches 4 if score @s st_cur matches 33 if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
+execute if score @s cl_sel matches 4 if score @s st_cur matches 33 if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
+execute if score @s cl_sel matches 4 if score @s st_cur matches 33 if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
+execute if score @s cl_sel matches 4 if score @s st_cur matches 33 if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
+execute if score @s cl_sel matches 4 if score @s st_cur matches 33 if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
+execute if score @s cl_sel matches 4 if score @s st_cur matches 34 if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
+execute if score @s cl_sel matches 4 if score @s st_cur matches 34 if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
+execute if score @s cl_sel matches 4 if score @s st_cur matches 34 if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
+execute if score @s cl_sel matches 4 if score @s st_cur matches 34 if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
+execute if score @s cl_sel matches 4 if score @s st_cur matches 34 if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
+execute if score @s cl_sel matches 4 if score @s st_cur matches 34 if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
+execute if score @s cl_sel matches 4 if score @s st_cur matches 34 if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
+execute if score @s cl_sel matches 4 if score @s st_cur matches 34 if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
+execute if score @s cl_sel matches 4 if score @s st_cur matches 34 if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
+execute if score @s cl_sel matches 4 if score @s st_cur matches 34 if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
+execute if score @s cl_sel matches 4 if score @s st_cur matches 34 if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
+execute if score @s cl_sel matches 4 if score @s st_cur matches 35 if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
+execute if score @s cl_sel matches 4 if score @s st_cur matches 35 if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
+execute if score @s cl_sel matches 4 if score @s st_cur matches 35 if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
+execute if score @s cl_sel matches 4 if score @s st_cur matches 35 if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
+execute if score @s cl_sel matches 4 if score @s st_cur matches 35 if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
+execute if score @s cl_sel matches 4 if score @s st_cur matches 35 if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
+execute if score @s cl_sel matches 4 if score @s st_cur matches 35 if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
+execute if score @s cl_sel matches 4 if score @s st_cur matches 35 if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
+execute if score @s cl_sel matches 4 if score @s st_cur matches 35 if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
+execute if score @s cl_sel matches 4 if score @s st_cur matches 35 if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
+execute if score @s cl_sel matches 4 if score @s st_cur matches 35 if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
+execute if score @s cl_sel matches 4 if score @s st_cur matches 36 if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
+execute if score @s cl_sel matches 4 if score @s st_cur matches 36 if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
+execute if score @s cl_sel matches 4 if score @s st_cur matches 36 if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
+execute if score @s cl_sel matches 4 if score @s st_cur matches 36 if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
+execute if score @s cl_sel matches 4 if score @s st_cur matches 36 if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
+execute if score @s cl_sel matches 4 if score @s st_cur matches 36 if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
+execute if score @s cl_sel matches 4 if score @s st_cur matches 36 if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
+execute if score @s cl_sel matches 4 if score @s st_cur matches 36 if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
+execute if score @s cl_sel matches 4 if score @s st_cur matches 36 if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
+execute if score @s cl_sel matches 4 if score @s st_cur matches 36 if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
+execute if score @s cl_sel matches 4 if score @s st_cur matches 36 if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
+execute if score @s cl_sel matches 4 if score @s st_cur matches 37 if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
+execute if score @s cl_sel matches 4 if score @s st_cur matches 37 if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
+execute if score @s cl_sel matches 4 if score @s st_cur matches 37 if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
+execute if score @s cl_sel matches 4 if score @s st_cur matches 37 if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
+execute if score @s cl_sel matches 4 if score @s st_cur matches 37 if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
+execute if score @s cl_sel matches 4 if score @s st_cur matches 37 if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
+execute if score @s cl_sel matches 4 if score @s st_cur matches 37 if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
+execute if score @s cl_sel matches 4 if score @s st_cur matches 37 if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
+execute if score @s cl_sel matches 4 if score @s st_cur matches 37 if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
+execute if score @s cl_sel matches 4 if score @s st_cur matches 37 if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
+execute if score @s cl_sel matches 4 if score @s st_cur matches 37 if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
+execute if score @s cl_sel matches 4 if score @s st_cur matches 38 if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
+execute if score @s cl_sel matches 4 if score @s st_cur matches 38 if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
+execute if score @s cl_sel matches 4 if score @s st_cur matches 38 if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
+execute if score @s cl_sel matches 4 if score @s st_cur matches 38 if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
+execute if score @s cl_sel matches 4 if score @s st_cur matches 38 if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
+execute if score @s cl_sel matches 4 if score @s st_cur matches 38 if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
+execute if score @s cl_sel matches 4 if score @s st_cur matches 38 if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
+execute if score @s cl_sel matches 4 if score @s st_cur matches 38 if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
+execute if score @s cl_sel matches 4 if score @s st_cur matches 38 if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
+execute if score @s cl_sel matches 4 if score @s st_cur matches 38 if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
+execute if score @s cl_sel matches 4 if score @s st_cur matches 38 if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
+execute if score @s cl_sel matches 6 if score @s st_cur matches 0 if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
+execute if score @s cl_sel matches 6 if score @s st_cur matches 0 if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
+execute if score @s cl_sel matches 6 if score @s st_cur matches 0 if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
+execute if score @s cl_sel matches 6 if score @s st_cur matches 0 if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
+execute if score @s cl_sel matches 6 if score @s st_cur matches 0 if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
+execute if score @s cl_sel matches 6 if score @s st_cur matches 0 if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
+execute if score @s cl_sel matches 6 if score @s st_cur matches 0 if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
+execute if score @s cl_sel matches 6 if score @s st_cur matches 0 if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
+execute if score @s cl_sel matches 6 if score @s st_cur matches 0 if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
+execute if score @s cl_sel matches 6 if score @s st_cur matches 0 if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
+execute if score @s cl_sel matches 6 if score @s st_cur matches 0 if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
+execute if score @s cl_sel matches 6 if score @s st_cur matches 0 if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
+execute if score @s cl_sel matches 6 if score @s st_cur matches 0 if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
+execute if score @s cl_sel matches 6 if score @s st_cur matches 0 if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
+execute if score @s cl_sel matches 6 if score @s st_cur matches 0 if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
+execute if score @s cl_sel matches 6 if score @s st_cur matches 0 if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
+execute if score @s cl_sel matches 6 if score @s st_cur matches 0 if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
+execute if score @s cl_sel matches 6 if score @s st_cur matches 0 if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
+execute if score @s cl_sel matches 6 if score @s st_cur matches 0 if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
+execute if score @s cl_sel matches 6 if score @s st_cur matches 0 if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
+execute if score @s cl_sel matches 6 if score @s st_cur matches 0 if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
+execute if score @s cl_sel matches 6 if score @s st_cur matches 0 if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
+execute if score @s cl_sel matches 6 if score @s st_cur matches 0 if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
+execute if score @s cl_sel matches 6 if score @s st_cur matches 0 if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
+execute if score @s cl_sel matches 6 if score @s st_cur matches 0 if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
+execute if score @s cl_sel matches 6 if score @s st_cur matches 0 if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
+execute if score @s cl_sel matches 6 if score @s st_cur matches 0 if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
+execute if score @s cl_sel matches 6 if score @s st_cur matches 0 if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
+execute if score @s cl_sel matches 6 if score @s st_cur matches 0 if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
+execute if score @s cl_sel matches 6 if score @s st_cur matches 0 if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
+execute if score @s cl_sel matches 6 if score @s st_cur matches 0 if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
+execute if score @s cl_sel matches 6 if score @s st_cur matches 0 if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
+execute if score @s cl_sel matches 6 if score @s st_cur matches 0 if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
+execute if score @s cl_sel matches 6 if score @s st_cur matches 0 if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
+execute if score @s cl_sel matches 6 if score @s st_cur matches 0 if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
+execute if score @s cl_sel matches 6 if score @s st_cur matches 0 if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
+execute if score @s cl_sel matches 6 if score @s st_cur matches 0 if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
+execute if score @s cl_sel matches 6 if score @s st_cur matches 0 if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
+execute if score @s cl_sel matches 6 if score @s st_cur matches 0 if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
+execute if score @s cl_sel matches 6 if score @s st_cur matches 1 if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
+execute if score @s cl_sel matches 6 if score @s st_cur matches 1 if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
+execute if score @s cl_sel matches 6 if score @s st_cur matches 1 if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
+execute if score @s cl_sel matches 6 if score @s st_cur matches 1 if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
+execute if score @s cl_sel matches 6 if score @s st_cur matches 1 if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
+execute if score @s cl_sel matches 6 if score @s st_cur matches 1 if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
+execute if score @s cl_sel matches 6 if score @s st_cur matches 1 if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
+execute if score @s cl_sel matches 6 if score @s st_cur matches 1 if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
+execute if score @s cl_sel matches 6 if score @s st_cur matches 1 if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
+execute if score @s cl_sel matches 6 if score @s st_cur matches 1 if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
+execute if score @s cl_sel matches 6 if score @s st_cur matches 1 if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
+execute if score @s cl_sel matches 6 if score @s st_cur matches 1 if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
+execute if score @s cl_sel matches 6 if score @s st_cur matches 1 if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
+execute if score @s cl_sel matches 6 if score @s st_cur matches 1 if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
+execute if score @s cl_sel matches 6 if score @s st_cur matches 1 if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
+execute if score @s cl_sel matches 6 if score @s st_cur matches 1 if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
+execute if score @s cl_sel matches 6 if score @s st_cur matches 1 if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
+execute if score @s cl_sel matches 6 if score @s st_cur matches 1 if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
+execute if score @s cl_sel matches 6 if score @s st_cur matches 1 if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
+execute if score @s cl_sel matches 6 if score @s st_cur matches 1 if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
+execute if score @s cl_sel matches 6 if score @s st_cur matches 1 if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
+execute if score @s cl_sel matches 6 if score @s st_cur matches 1 if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
+execute if score @s cl_sel matches 6 if score @s st_cur matches 1 if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
+execute if score @s cl_sel matches 6 if score @s st_cur matches 1 if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
+execute if score @s cl_sel matches 6 if score @s st_cur matches 1 if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
+execute if score @s cl_sel matches 6 if score @s st_cur matches 1 if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
+execute if score @s cl_sel matches 6 if score @s st_cur matches 1 if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
+execute if score @s cl_sel matches 6 if score @s st_cur matches 1 if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
+execute if score @s cl_sel matches 6 if score @s st_cur matches 1 if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
+execute if score @s cl_sel matches 6 if score @s st_cur matches 1 if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
+execute if score @s cl_sel matches 6 if score @s st_cur matches 1 if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
+execute if score @s cl_sel matches 6 if score @s st_cur matches 1 if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
+execute if score @s cl_sel matches 6 if score @s st_cur matches 1 if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
+execute if score @s cl_sel matches 6 if score @s st_cur matches 1 if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
+execute if score @s cl_sel matches 6 if score @s st_cur matches 1 if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
+execute if score @s cl_sel matches 6 if score @s st_cur matches 1 if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
+execute if score @s cl_sel matches 6 if score @s st_cur matches 1 if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
+execute if score @s cl_sel matches 6 if score @s st_cur matches 1 if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
+execute if score @s cl_sel matches 6 if score @s st_cur matches 1 if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
+execute if score @s cl_sel matches 6 if score @s st_cur matches 2 if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
+execute if score @s cl_sel matches 6 if score @s st_cur matches 2 if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
+execute if score @s cl_sel matches 6 if score @s st_cur matches 2 if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
+execute if score @s cl_sel matches 6 if score @s st_cur matches 2 if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
+execute if score @s cl_sel matches 6 if score @s st_cur matches 2 if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
+execute if score @s cl_sel matches 6 if score @s st_cur matches 2 if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
+execute if score @s cl_sel matches 6 if score @s st_cur matches 2 if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
+execute if score @s cl_sel matches 6 if score @s st_cur matches 2 if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
+execute if score @s cl_sel matches 6 if score @s st_cur matches 2 if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
+execute if score @s cl_sel matches 6 if score @s st_cur matches 2 if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
+execute if score @s cl_sel matches 6 if score @s st_cur matches 2 if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
+execute if score @s cl_sel matches 6 if score @s st_cur matches 2 if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
+execute if score @s cl_sel matches 6 if score @s st_cur matches 2 if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
+execute if score @s cl_sel matches 6 if score @s st_cur matches 2 if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
+execute if score @s cl_sel matches 6 if score @s st_cur matches 2 if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
+execute if score @s cl_sel matches 6 if score @s st_cur matches 2 if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
+execute if score @s cl_sel matches 6 if score @s st_cur matches 2 if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
+execute if score @s cl_sel matches 6 if score @s st_cur matches 2 if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
+execute if score @s cl_sel matches 6 if score @s st_cur matches 2 if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
+execute if score @s cl_sel matches 6 if score @s st_cur matches 2 if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
+execute if score @s cl_sel matches 6 if score @s st_cur matches 2 if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
+execute if score @s cl_sel matches 6 if score @s st_cur matches 2 if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
+execute if score @s cl_sel matches 6 if score @s st_cur matches 2 if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
+execute if score @s cl_sel matches 6 if score @s st_cur matches 2 if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
+execute if score @s cl_sel matches 6 if score @s st_cur matches 2 if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
+execute if score @s cl_sel matches 6 if score @s st_cur matches 2 if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
+execute if score @s cl_sel matches 6 if score @s st_cur matches 2 if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
+execute if score @s cl_sel matches 6 if score @s st_cur matches 2 if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
+execute if score @s cl_sel matches 6 if score @s st_cur matches 2 if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
+execute if score @s cl_sel matches 6 if score @s st_cur matches 2 if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
+execute if score @s cl_sel matches 6 if score @s st_cur matches 2 if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
+execute if score @s cl_sel matches 6 if score @s st_cur matches 2 if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
+execute if score @s cl_sel matches 6 if score @s st_cur matches 2 if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
+execute if score @s cl_sel matches 6 if score @s st_cur matches 2 if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
+execute if score @s cl_sel matches 6 if score @s st_cur matches 2 if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
+execute if score @s cl_sel matches 6 if score @s st_cur matches 2 if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
+execute if score @s cl_sel matches 6 if score @s st_cur matches 2 if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
+execute if score @s cl_sel matches 6 if score @s st_cur matches 2 if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
+execute if score @s cl_sel matches 6 if score @s st_cur matches 2 if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
+execute if score @s cl_sel matches 6 if score @s st_cur matches 3 if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
+execute if score @s cl_sel matches 6 if score @s st_cur matches 3 if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
+execute if score @s cl_sel matches 6 if score @s st_cur matches 3 if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
+execute if score @s cl_sel matches 6 if score @s st_cur matches 3 if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
+execute if score @s cl_sel matches 6 if score @s st_cur matches 3 if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
+execute if score @s cl_sel matches 6 if score @s st_cur matches 3 if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
+execute if score @s cl_sel matches 6 if score @s st_cur matches 3 if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
+execute if score @s cl_sel matches 6 if score @s st_cur matches 3 if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
+execute if score @s cl_sel matches 6 if score @s st_cur matches 3 if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
+execute if score @s cl_sel matches 6 if score @s st_cur matches 3 if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
+execute if score @s cl_sel matches 6 if score @s st_cur matches 3 if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
+execute if score @s cl_sel matches 6 if score @s st_cur matches 3 if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
+execute if score @s cl_sel matches 6 if score @s st_cur matches 3 if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
+execute if score @s cl_sel matches 6 if score @s st_cur matches 3 if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
+execute if score @s cl_sel matches 6 if score @s st_cur matches 3 if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
+execute if score @s cl_sel matches 6 if score @s st_cur matches 3 if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
+execute if score @s cl_sel matches 6 if score @s st_cur matches 3 if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
+execute if score @s cl_sel matches 6 if score @s st_cur matches 3 if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
+execute if score @s cl_sel matches 6 if score @s st_cur matches 3 if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
+execute if score @s cl_sel matches 6 if score @s st_cur matches 3 if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
+execute if score @s cl_sel matches 6 if score @s st_cur matches 3 if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
+execute if score @s cl_sel matches 6 if score @s st_cur matches 3 if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
+execute if score @s cl_sel matches 6 if score @s st_cur matches 3 if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
+execute if score @s cl_sel matches 6 if score @s st_cur matches 3 if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
+execute if score @s cl_sel matches 6 if score @s st_cur matches 3 if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
+execute if score @s cl_sel matches 6 if score @s st_cur matches 3 if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
+execute if score @s cl_sel matches 6 if score @s st_cur matches 3 if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
+execute if score @s cl_sel matches 6 if score @s st_cur matches 3 if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
+execute if score @s cl_sel matches 6 if score @s st_cur matches 3 if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
+execute if score @s cl_sel matches 6 if score @s st_cur matches 3 if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
+execute if score @s cl_sel matches 6 if score @s st_cur matches 3 if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
+execute if score @s cl_sel matches 6 if score @s st_cur matches 3 if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
+execute if score @s cl_sel matches 6 if score @s st_cur matches 3 if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
+execute if score @s cl_sel matches 6 if score @s st_cur matches 3 if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
+execute if score @s cl_sel matches 6 if score @s st_cur matches 3 if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
+execute if score @s cl_sel matches 6 if score @s st_cur matches 3 if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
+execute if score @s cl_sel matches 6 if score @s st_cur matches 3 if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
+execute if score @s cl_sel matches 6 if score @s st_cur matches 3 if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
+execute if score @s cl_sel matches 6 if score @s st_cur matches 3 if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
+execute if score @s cl_sel matches 6 if score @s st_cur matches 4 if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
+execute if score @s cl_sel matches 6 if score @s st_cur matches 4 if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
+execute if score @s cl_sel matches 6 if score @s st_cur matches 4 if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
+execute if score @s cl_sel matches 6 if score @s st_cur matches 4 if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
+execute if score @s cl_sel matches 6 if score @s st_cur matches 4 if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
+execute if score @s cl_sel matches 6 if score @s st_cur matches 4 if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
+execute if score @s cl_sel matches 6 if score @s st_cur matches 4 if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
+execute if score @s cl_sel matches 6 if score @s st_cur matches 4 if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
+execute if score @s cl_sel matches 6 if score @s st_cur matches 4 if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
+execute if score @s cl_sel matches 6 if score @s st_cur matches 4 if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
+execute if score @s cl_sel matches 6 if score @s st_cur matches 4 if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
+execute if score @s cl_sel matches 6 if score @s st_cur matches 4 if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
+execute if score @s cl_sel matches 6 if score @s st_cur matches 4 if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
+execute if score @s cl_sel matches 6 if score @s st_cur matches 4 if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
+execute if score @s cl_sel matches 6 if score @s st_cur matches 4 if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
+execute if score @s cl_sel matches 6 if score @s st_cur matches 4 if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
+execute if score @s cl_sel matches 6 if score @s st_cur matches 4 if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
+execute if score @s cl_sel matches 6 if score @s st_cur matches 4 if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
+execute if score @s cl_sel matches 6 if score @s st_cur matches 4 if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
+execute if score @s cl_sel matches 6 if score @s st_cur matches 4 if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
+execute if score @s cl_sel matches 6 if score @s st_cur matches 4 if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
+execute if score @s cl_sel matches 6 if score @s st_cur matches 4 if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
+execute if score @s cl_sel matches 6 if score @s st_cur matches 4 if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
+execute if score @s cl_sel matches 6 if score @s st_cur matches 4 if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
+execute if score @s cl_sel matches 6 if score @s st_cur matches 4 if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
+execute if score @s cl_sel matches 6 if score @s st_cur matches 4 if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
+execute if score @s cl_sel matches 6 if score @s st_cur matches 4 if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
+execute if score @s cl_sel matches 6 if score @s st_cur matches 4 if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
+execute if score @s cl_sel matches 6 if score @s st_cur matches 4 if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
+execute if score @s cl_sel matches 6 if score @s st_cur matches 4 if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
+execute if score @s cl_sel matches 6 if score @s st_cur matches 4 if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
+execute if score @s cl_sel matches 6 if score @s st_cur matches 4 if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
+execute if score @s cl_sel matches 6 if score @s st_cur matches 4 if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
+execute if score @s cl_sel matches 6 if score @s st_cur matches 4 if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
+execute if score @s cl_sel matches 6 if score @s st_cur matches 4 if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
+execute if score @s cl_sel matches 6 if score @s st_cur matches 4 if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
+execute if score @s cl_sel matches 6 if score @s st_cur matches 4 if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
+execute if score @s cl_sel matches 6 if score @s st_cur matches 4 if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
+execute if score @s cl_sel matches 6 if score @s st_cur matches 4 if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
+execute if score @s cl_sel matches 6 if score @s st_cur matches 5 if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
+execute if score @s cl_sel matches 6 if score @s st_cur matches 5 if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
+execute if score @s cl_sel matches 6 if score @s st_cur matches 5 if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
+execute if score @s cl_sel matches 6 if score @s st_cur matches 5 if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
+execute if score @s cl_sel matches 6 if score @s st_cur matches 5 if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
+execute if score @s cl_sel matches 6 if score @s st_cur matches 5 if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
+execute if score @s cl_sel matches 6 if score @s st_cur matches 5 if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
+execute if score @s cl_sel matches 6 if score @s st_cur matches 5 if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
+execute if score @s cl_sel matches 6 if score @s st_cur matches 5 if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
+execute if score @s cl_sel matches 6 if score @s st_cur matches 5 if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
+execute if score @s cl_sel matches 6 if score @s st_cur matches 5 if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
+execute if score @s cl_sel matches 6 if score @s st_cur matches 5 if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
+execute if score @s cl_sel matches 6 if score @s st_cur matches 5 if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
+execute if score @s cl_sel matches 6 if score @s st_cur matches 5 if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
+execute if score @s cl_sel matches 6 if score @s st_cur matches 5 if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
+execute if score @s cl_sel matches 6 if score @s st_cur matches 5 if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
+execute if score @s cl_sel matches 6 if score @s st_cur matches 5 if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
+execute if score @s cl_sel matches 6 if score @s st_cur matches 5 if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
+execute if score @s cl_sel matches 6 if score @s st_cur matches 5 if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
+execute if score @s cl_sel matches 6 if score @s st_cur matches 5 if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
+execute if score @s cl_sel matches 6 if score @s st_cur matches 5 if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
+execute if score @s cl_sel matches 6 if score @s st_cur matches 5 if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
+execute if score @s cl_sel matches 6 if score @s st_cur matches 5 if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
+execute if score @s cl_sel matches 6 if score @s st_cur matches 5 if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
+execute if score @s cl_sel matches 6 if score @s st_cur matches 5 if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
+execute if score @s cl_sel matches 6 if score @s st_cur matches 5 if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
+execute if score @s cl_sel matches 6 if score @s st_cur matches 5 if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
+execute if score @s cl_sel matches 6 if score @s st_cur matches 5 if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
+execute if score @s cl_sel matches 6 if score @s st_cur matches 5 if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
+execute if score @s cl_sel matches 6 if score @s st_cur matches 5 if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
+execute if score @s cl_sel matches 6 if score @s st_cur matches 5 if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
+execute if score @s cl_sel matches 6 if score @s st_cur matches 5 if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
+execute if score @s cl_sel matches 6 if score @s st_cur matches 5 if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
+execute if score @s cl_sel matches 6 if score @s st_cur matches 5 if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
+execute if score @s cl_sel matches 6 if score @s st_cur matches 5 if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
+execute if score @s cl_sel matches 6 if score @s st_cur matches 5 if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
+execute if score @s cl_sel matches 6 if score @s st_cur matches 5 if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
+execute if score @s cl_sel matches 6 if score @s st_cur matches 5 if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
+execute if score @s cl_sel matches 6 if score @s st_cur matches 5 if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
+execute if score @s cl_sel matches 6 if score @s st_cur matches 6 if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
+execute if score @s cl_sel matches 6 if score @s st_cur matches 6 if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
+execute if score @s cl_sel matches 6 if score @s st_cur matches 6 if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
+execute if score @s cl_sel matches 6 if score @s st_cur matches 6 if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
+execute if score @s cl_sel matches 6 if score @s st_cur matches 6 if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
+execute if score @s cl_sel matches 6 if score @s st_cur matches 6 if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
+execute if score @s cl_sel matches 6 if score @s st_cur matches 6 if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
+execute if score @s cl_sel matches 6 if score @s st_cur matches 6 if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
+execute if score @s cl_sel matches 6 if score @s st_cur matches 6 if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
+execute if score @s cl_sel matches 6 if score @s st_cur matches 6 if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
+execute if score @s cl_sel matches 6 if score @s st_cur matches 6 if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
+execute if score @s cl_sel matches 6 if score @s st_cur matches 6 if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
+execute if score @s cl_sel matches 6 if score @s st_cur matches 6 if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
+execute if score @s cl_sel matches 6 if score @s st_cur matches 6 if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
+execute if score @s cl_sel matches 6 if score @s st_cur matches 6 if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
+execute if score @s cl_sel matches 6 if score @s st_cur matches 6 if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
+execute if score @s cl_sel matches 6 if score @s st_cur matches 6 if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
+execute if score @s cl_sel matches 6 if score @s st_cur matches 6 if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
+execute if score @s cl_sel matches 6 if score @s st_cur matches 6 if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
+execute if score @s cl_sel matches 6 if score @s st_cur matches 6 if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
+execute if score @s cl_sel matches 6 if score @s st_cur matches 6 if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
+execute if score @s cl_sel matches 6 if score @s st_cur matches 6 if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
+execute if score @s cl_sel matches 6 if score @s st_cur matches 6 if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
+execute if score @s cl_sel matches 6 if score @s st_cur matches 6 if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
+execute if score @s cl_sel matches 6 if score @s st_cur matches 6 if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
+execute if score @s cl_sel matches 6 if score @s st_cur matches 6 if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
+execute if score @s cl_sel matches 6 if score @s st_cur matches 6 if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
+execute if score @s cl_sel matches 6 if score @s st_cur matches 6 if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
+execute if score @s cl_sel matches 6 if score @s st_cur matches 6 if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
+execute if score @s cl_sel matches 6 if score @s st_cur matches 6 if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
+execute if score @s cl_sel matches 6 if score @s st_cur matches 6 if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
+execute if score @s cl_sel matches 6 if score @s st_cur matches 6 if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
+execute if score @s cl_sel matches 6 if score @s st_cur matches 6 if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
+execute if score @s cl_sel matches 6 if score @s st_cur matches 6 if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
+execute if score @s cl_sel matches 6 if score @s st_cur matches 6 if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
+execute if score @s cl_sel matches 6 if score @s st_cur matches 6 if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
+execute if score @s cl_sel matches 6 if score @s st_cur matches 6 if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
+execute if score @s cl_sel matches 6 if score @s st_cur matches 6 if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
+execute if score @s cl_sel matches 6 if score @s st_cur matches 6 if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
+execute if score @s cl_sel matches 6 if score @s st_cur matches 7 if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
+execute if score @s cl_sel matches 6 if score @s st_cur matches 7 if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
+execute if score @s cl_sel matches 6 if score @s st_cur matches 7 if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
+execute if score @s cl_sel matches 6 if score @s st_cur matches 7 if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
+execute if score @s cl_sel matches 6 if score @s st_cur matches 7 if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
+execute if score @s cl_sel matches 6 if score @s st_cur matches 7 if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
+execute if score @s cl_sel matches 6 if score @s st_cur matches 7 if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
+execute if score @s cl_sel matches 6 if score @s st_cur matches 7 if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
+execute if score @s cl_sel matches 6 if score @s st_cur matches 7 if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
+execute if score @s cl_sel matches 6 if score @s st_cur matches 7 if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
+execute if score @s cl_sel matches 6 if score @s st_cur matches 7 if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
+execute if score @s cl_sel matches 6 if score @s st_cur matches 7 if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
+execute if score @s cl_sel matches 6 if score @s st_cur matches 7 if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
+execute if score @s cl_sel matches 6 if score @s st_cur matches 7 if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
+execute if score @s cl_sel matches 6 if score @s st_cur matches 7 if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
+execute if score @s cl_sel matches 6 if score @s st_cur matches 7 if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
+execute if score @s cl_sel matches 6 if score @s st_cur matches 7 if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
+execute if score @s cl_sel matches 6 if score @s st_cur matches 7 if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
+execute if score @s cl_sel matches 6 if score @s st_cur matches 7 if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
+execute if score @s cl_sel matches 6 if score @s st_cur matches 7 if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
+execute if score @s cl_sel matches 6 if score @s st_cur matches 7 if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
+execute if score @s cl_sel matches 6 if score @s st_cur matches 7 if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
+execute if score @s cl_sel matches 6 if score @s st_cur matches 7 if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
+execute if score @s cl_sel matches 6 if score @s st_cur matches 7 if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
+execute if score @s cl_sel matches 6 if score @s st_cur matches 7 if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
+execute if score @s cl_sel matches 6 if score @s st_cur matches 7 if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
+execute if score @s cl_sel matches 6 if score @s st_cur matches 7 if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
+execute if score @s cl_sel matches 6 if score @s st_cur matches 7 if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
+execute if score @s cl_sel matches 6 if score @s st_cur matches 7 if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
+execute if score @s cl_sel matches 6 if score @s st_cur matches 7 if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
+execute if score @s cl_sel matches 6 if score @s st_cur matches 7 if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
+execute if score @s cl_sel matches 6 if score @s st_cur matches 7 if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
+execute if score @s cl_sel matches 6 if score @s st_cur matches 7 if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
+execute if score @s cl_sel matches 6 if score @s st_cur matches 7 if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
+execute if score @s cl_sel matches 6 if score @s st_cur matches 7 if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
+execute if score @s cl_sel matches 6 if score @s st_cur matches 7 if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
+execute if score @s cl_sel matches 6 if score @s st_cur matches 7 if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
+execute if score @s cl_sel matches 6 if score @s st_cur matches 7 if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
+execute if score @s cl_sel matches 6 if score @s st_cur matches 7 if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
+execute if score @s cl_sel matches 6 if score @s st_cur matches 8 if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
+execute if score @s cl_sel matches 6 if score @s st_cur matches 8 if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
+execute if score @s cl_sel matches 6 if score @s st_cur matches 8 if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
+execute if score @s cl_sel matches 6 if score @s st_cur matches 8 if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
+execute if score @s cl_sel matches 6 if score @s st_cur matches 8 if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
+execute if score @s cl_sel matches 6 if score @s st_cur matches 8 if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
+execute if score @s cl_sel matches 6 if score @s st_cur matches 8 if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
+execute if score @s cl_sel matches 6 if score @s st_cur matches 8 if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
+execute if score @s cl_sel matches 6 if score @s st_cur matches 8 if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
+execute if score @s cl_sel matches 6 if score @s st_cur matches 8 if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
+execute if score @s cl_sel matches 6 if score @s st_cur matches 8 if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
+execute if score @s cl_sel matches 6 if score @s st_cur matches 8 if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
+execute if score @s cl_sel matches 6 if score @s st_cur matches 8 if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
+execute if score @s cl_sel matches 6 if score @s st_cur matches 8 if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
+execute if score @s cl_sel matches 6 if score @s st_cur matches 8 if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
+execute if score @s cl_sel matches 6 if score @s st_cur matches 8 if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
+execute if score @s cl_sel matches 6 if score @s st_cur matches 8 if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
+execute if score @s cl_sel matches 6 if score @s st_cur matches 8 if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
+execute if score @s cl_sel matches 6 if score @s st_cur matches 8 if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
+execute if score @s cl_sel matches 6 if score @s st_cur matches 8 if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
+execute if score @s cl_sel matches 6 if score @s st_cur matches 8 if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
+execute if score @s cl_sel matches 6 if score @s st_cur matches 8 if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
+execute if score @s cl_sel matches 6 if score @s st_cur matches 8 if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
+execute if score @s cl_sel matches 6 if score @s st_cur matches 8 if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
+execute if score @s cl_sel matches 6 if score @s st_cur matches 8 if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
+execute if score @s cl_sel matches 6 if score @s st_cur matches 8 if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
+execute if score @s cl_sel matches 6 if score @s st_cur matches 8 if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
+execute if score @s cl_sel matches 6 if score @s st_cur matches 8 if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
+execute if score @s cl_sel matches 6 if score @s st_cur matches 8 if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
+execute if score @s cl_sel matches 6 if score @s st_cur matches 8 if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
+execute if score @s cl_sel matches 6 if score @s st_cur matches 8 if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
+execute if score @s cl_sel matches 6 if score @s st_cur matches 8 if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
+execute if score @s cl_sel matches 6 if score @s st_cur matches 8 if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
+execute if score @s cl_sel matches 6 if score @s st_cur matches 8 if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
+execute if score @s cl_sel matches 6 if score @s st_cur matches 8 if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
+execute if score @s cl_sel matches 6 if score @s st_cur matches 8 if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
+execute if score @s cl_sel matches 6 if score @s st_cur matches 8 if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
+execute if score @s cl_sel matches 6 if score @s st_cur matches 8 if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
+execute if score @s cl_sel matches 6 if score @s st_cur matches 8 if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
+execute if score @s cl_sel matches 6 if score @s st_cur matches 9 if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
+execute if score @s cl_sel matches 6 if score @s st_cur matches 9 if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
+execute if score @s cl_sel matches 6 if score @s st_cur matches 9 if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
+execute if score @s cl_sel matches 6 if score @s st_cur matches 9 if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
+execute if score @s cl_sel matches 6 if score @s st_cur matches 9 if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
+execute if score @s cl_sel matches 6 if score @s st_cur matches 9 if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
+execute if score @s cl_sel matches 6 if score @s st_cur matches 9 if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
+execute if score @s cl_sel matches 6 if score @s st_cur matches 9 if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
+execute if score @s cl_sel matches 6 if score @s st_cur matches 9 if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
+execute if score @s cl_sel matches 6 if score @s st_cur matches 9 if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
+execute if score @s cl_sel matches 6 if score @s st_cur matches 9 if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
+execute if score @s cl_sel matches 6 if score @s st_cur matches 9 if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
+execute if score @s cl_sel matches 6 if score @s st_cur matches 9 if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
+execute if score @s cl_sel matches 6 if score @s st_cur matches 9 if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
+execute if score @s cl_sel matches 6 if score @s st_cur matches 9 if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
+execute if score @s cl_sel matches 6 if score @s st_cur matches 9 if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
+execute if score @s cl_sel matches 6 if score @s st_cur matches 9 if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
+execute if score @s cl_sel matches 6 if score @s st_cur matches 9 if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
+execute if score @s cl_sel matches 6 if score @s st_cur matches 9 if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
+execute if score @s cl_sel matches 6 if score @s st_cur matches 9 if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
+execute if score @s cl_sel matches 6 if score @s st_cur matches 9 if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
+execute if score @s cl_sel matches 6 if score @s st_cur matches 9 if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
+execute if score @s cl_sel matches 6 if score @s st_cur matches 9 if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
+execute if score @s cl_sel matches 6 if score @s st_cur matches 9 if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
+execute if score @s cl_sel matches 6 if score @s st_cur matches 9 if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
+execute if score @s cl_sel matches 6 if score @s st_cur matches 9 if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
+execute if score @s cl_sel matches 6 if score @s st_cur matches 9 if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
+execute if score @s cl_sel matches 6 if score @s st_cur matches 9 if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
+execute if score @s cl_sel matches 6 if score @s st_cur matches 9 if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
+execute if score @s cl_sel matches 6 if score @s st_cur matches 9 if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
+execute if score @s cl_sel matches 6 if score @s st_cur matches 9 if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
+execute if score @s cl_sel matches 6 if score @s st_cur matches 9 if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
+execute if score @s cl_sel matches 6 if score @s st_cur matches 9 if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
+execute if score @s cl_sel matches 6 if score @s st_cur matches 9 if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
+execute if score @s cl_sel matches 6 if score @s st_cur matches 9 if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
+execute if score @s cl_sel matches 6 if score @s st_cur matches 9 if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
+execute if score @s cl_sel matches 6 if score @s st_cur matches 9 if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
+execute if score @s cl_sel matches 6 if score @s st_cur matches 9 if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
+execute if score @s cl_sel matches 6 if score @s st_cur matches 9 if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
+execute if score @s cl_sel matches 6 if score @s st_cur matches 10 if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
+execute if score @s cl_sel matches 6 if score @s st_cur matches 10 if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
+execute if score @s cl_sel matches 6 if score @s st_cur matches 10 if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
+execute if score @s cl_sel matches 6 if score @s st_cur matches 10 if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
+execute if score @s cl_sel matches 6 if score @s st_cur matches 10 if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
+execute if score @s cl_sel matches 6 if score @s st_cur matches 10 if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
+execute if score @s cl_sel matches 6 if score @s st_cur matches 10 if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
+execute if score @s cl_sel matches 6 if score @s st_cur matches 10 if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
+execute if score @s cl_sel matches 6 if score @s st_cur matches 10 if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
+execute if score @s cl_sel matches 6 if score @s st_cur matches 10 if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
+execute if score @s cl_sel matches 6 if score @s st_cur matches 10 if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
+execute if score @s cl_sel matches 6 if score @s st_cur matches 10 if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
+execute if score @s cl_sel matches 6 if score @s st_cur matches 10 if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
+execute if score @s cl_sel matches 6 if score @s st_cur matches 10 if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
+execute if score @s cl_sel matches 6 if score @s st_cur matches 10 if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
+execute if score @s cl_sel matches 6 if score @s st_cur matches 10 if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
+execute if score @s cl_sel matches 6 if score @s st_cur matches 10 if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
+execute if score @s cl_sel matches 6 if score @s st_cur matches 10 if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
+execute if score @s cl_sel matches 6 if score @s st_cur matches 10 if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
+execute if score @s cl_sel matches 6 if score @s st_cur matches 10 if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
+execute if score @s cl_sel matches 6 if score @s st_cur matches 10 if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
+execute if score @s cl_sel matches 6 if score @s st_cur matches 10 if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
+execute if score @s cl_sel matches 6 if score @s st_cur matches 10 if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
+execute if score @s cl_sel matches 6 if score @s st_cur matches 10 if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
+execute if score @s cl_sel matches 6 if score @s st_cur matches 10 if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
+execute if score @s cl_sel matches 6 if score @s st_cur matches 10 if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
+execute if score @s cl_sel matches 6 if score @s st_cur matches 10 if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
+execute if score @s cl_sel matches 6 if score @s st_cur matches 10 if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
+execute if score @s cl_sel matches 6 if score @s st_cur matches 10 if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
+execute if score @s cl_sel matches 6 if score @s st_cur matches 10 if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
+execute if score @s cl_sel matches 6 if score @s st_cur matches 10 if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
+execute if score @s cl_sel matches 6 if score @s st_cur matches 10 if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
+execute if score @s cl_sel matches 6 if score @s st_cur matches 10 if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
+execute if score @s cl_sel matches 6 if score @s st_cur matches 10 if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
+execute if score @s cl_sel matches 6 if score @s st_cur matches 10 if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
+execute if score @s cl_sel matches 6 if score @s st_cur matches 10 if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
+execute if score @s cl_sel matches 6 if score @s st_cur matches 10 if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
+execute if score @s cl_sel matches 6 if score @s st_cur matches 10 if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
+execute if score @s cl_sel matches 6 if score @s st_cur matches 10 if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
+execute if score @s cl_sel matches 6 if score @s st_cur matches 11 if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
+execute if score @s cl_sel matches 6 if score @s st_cur matches 11 if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
+execute if score @s cl_sel matches 6 if score @s st_cur matches 11 if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
+execute if score @s cl_sel matches 6 if score @s st_cur matches 11 if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
+execute if score @s cl_sel matches 6 if score @s st_cur matches 11 if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
+execute if score @s cl_sel matches 6 if score @s st_cur matches 11 if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
+execute if score @s cl_sel matches 6 if score @s st_cur matches 11 if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
+execute if score @s cl_sel matches 6 if score @s st_cur matches 11 if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
+execute if score @s cl_sel matches 6 if score @s st_cur matches 11 if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
+execute if score @s cl_sel matches 6 if score @s st_cur matches 11 if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
+execute if score @s cl_sel matches 6 if score @s st_cur matches 11 if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
+execute if score @s cl_sel matches 6 if score @s st_cur matches 11 if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
+execute if score @s cl_sel matches 6 if score @s st_cur matches 11 if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
+execute if score @s cl_sel matches 6 if score @s st_cur matches 11 if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
+execute if score @s cl_sel matches 6 if score @s st_cur matches 11 if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
+execute if score @s cl_sel matches 6 if score @s st_cur matches 11 if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
+execute if score @s cl_sel matches 6 if score @s st_cur matches 11 if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
+execute if score @s cl_sel matches 6 if score @s st_cur matches 11 if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
+execute if score @s cl_sel matches 6 if score @s st_cur matches 11 if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
+execute if score @s cl_sel matches 6 if score @s st_cur matches 11 if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
+execute if score @s cl_sel matches 6 if score @s st_cur matches 11 if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
+execute if score @s cl_sel matches 6 if score @s st_cur matches 11 if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
+execute if score @s cl_sel matches 6 if score @s st_cur matches 11 if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
+execute if score @s cl_sel matches 6 if score @s st_cur matches 11 if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
+execute if score @s cl_sel matches 6 if score @s st_cur matches 11 if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
+execute if score @s cl_sel matches 6 if score @s st_cur matches 11 if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
+execute if score @s cl_sel matches 6 if score @s st_cur matches 11 if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
+execute if score @s cl_sel matches 6 if score @s st_cur matches 11 if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
+execute if score @s cl_sel matches 6 if score @s st_cur matches 11 if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
+execute if score @s cl_sel matches 6 if score @s st_cur matches 11 if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
+execute if score @s cl_sel matches 6 if score @s st_cur matches 11 if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
+execute if score @s cl_sel matches 6 if score @s st_cur matches 11 if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
+execute if score @s cl_sel matches 6 if score @s st_cur matches 11 if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
+execute if score @s cl_sel matches 6 if score @s st_cur matches 11 if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
+execute if score @s cl_sel matches 6 if score @s st_cur matches 11 if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
+execute if score @s cl_sel matches 6 if score @s st_cur matches 11 if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
+execute if score @s cl_sel matches 6 if score @s st_cur matches 11 if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
+execute if score @s cl_sel matches 6 if score @s st_cur matches 11 if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
+execute if score @s cl_sel matches 6 if score @s st_cur matches 11 if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
+execute if score @s cl_sel matches 6 if score @s st_cur matches 12 if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
+execute if score @s cl_sel matches 6 if score @s st_cur matches 12 if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
+execute if score @s cl_sel matches 6 if score @s st_cur matches 12 if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
+execute if score @s cl_sel matches 6 if score @s st_cur matches 12 if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
+execute if score @s cl_sel matches 6 if score @s st_cur matches 12 if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
+execute if score @s cl_sel matches 6 if score @s st_cur matches 12 if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
+execute if score @s cl_sel matches 6 if score @s st_cur matches 12 if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
+execute if score @s cl_sel matches 6 if score @s st_cur matches 12 if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
+execute if score @s cl_sel matches 6 if score @s st_cur matches 12 if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
+execute if score @s cl_sel matches 6 if score @s st_cur matches 12 if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
+execute if score @s cl_sel matches 6 if score @s st_cur matches 12 if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
+execute if score @s cl_sel matches 6 if score @s st_cur matches 12 if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
+execute if score @s cl_sel matches 6 if score @s st_cur matches 12 if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
+execute if score @s cl_sel matches 6 if score @s st_cur matches 12 if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
+execute if score @s cl_sel matches 6 if score @s st_cur matches 12 if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
+execute if score @s cl_sel matches 6 if score @s st_cur matches 12 if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
+execute if score @s cl_sel matches 6 if score @s st_cur matches 12 if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
+execute if score @s cl_sel matches 6 if score @s st_cur matches 12 if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
+execute if score @s cl_sel matches 6 if score @s st_cur matches 12 if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
+execute if score @s cl_sel matches 6 if score @s st_cur matches 12 if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
+execute if score @s cl_sel matches 6 if score @s st_cur matches 12 if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
+execute if score @s cl_sel matches 6 if score @s st_cur matches 12 if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
+execute if score @s cl_sel matches 6 if score @s st_cur matches 12 if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
+execute if score @s cl_sel matches 6 if score @s st_cur matches 12 if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
+execute if score @s cl_sel matches 6 if score @s st_cur matches 12 if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
+execute if score @s cl_sel matches 6 if score @s st_cur matches 12 if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
+execute if score @s cl_sel matches 6 if score @s st_cur matches 12 if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
+execute if score @s cl_sel matches 6 if score @s st_cur matches 12 if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
+execute if score @s cl_sel matches 6 if score @s st_cur matches 12 if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
+execute if score @s cl_sel matches 6 if score @s st_cur matches 12 if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
+execute if score @s cl_sel matches 6 if score @s st_cur matches 12 if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
+execute if score @s cl_sel matches 6 if score @s st_cur matches 12 if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
+execute if score @s cl_sel matches 6 if score @s st_cur matches 12 if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
+execute if score @s cl_sel matches 6 if score @s st_cur matches 12 if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
+execute if score @s cl_sel matches 6 if score @s st_cur matches 12 if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
+execute if score @s cl_sel matches 6 if score @s st_cur matches 12 if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
+execute if score @s cl_sel matches 6 if score @s st_cur matches 12 if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
+execute if score @s cl_sel matches 6 if score @s st_cur matches 12 if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
+execute if score @s cl_sel matches 6 if score @s st_cur matches 12 if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
+execute if score @s cl_sel matches 6 if score @s st_cur matches 13 if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
+execute if score @s cl_sel matches 6 if score @s st_cur matches 13 if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
+execute if score @s cl_sel matches 6 if score @s st_cur matches 13 if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
+execute if score @s cl_sel matches 6 if score @s st_cur matches 13 if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
+execute if score @s cl_sel matches 6 if score @s st_cur matches 13 if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
+execute if score @s cl_sel matches 6 if score @s st_cur matches 13 if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
+execute if score @s cl_sel matches 6 if score @s st_cur matches 13 if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
+execute if score @s cl_sel matches 6 if score @s st_cur matches 13 if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
+execute if score @s cl_sel matches 6 if score @s st_cur matches 13 if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
+execute if score @s cl_sel matches 6 if score @s st_cur matches 13 if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
+execute if score @s cl_sel matches 6 if score @s st_cur matches 13 if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
+execute if score @s cl_sel matches 6 if score @s st_cur matches 13 if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
+execute if score @s cl_sel matches 6 if score @s st_cur matches 13 if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
+execute if score @s cl_sel matches 6 if score @s st_cur matches 13 if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
+execute if score @s cl_sel matches 6 if score @s st_cur matches 13 if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
+execute if score @s cl_sel matches 6 if score @s st_cur matches 13 if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
+execute if score @s cl_sel matches 6 if score @s st_cur matches 13 if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
+execute if score @s cl_sel matches 6 if score @s st_cur matches 13 if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
+execute if score @s cl_sel matches 6 if score @s st_cur matches 13 if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
+execute if score @s cl_sel matches 6 if score @s st_cur matches 13 if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
+execute if score @s cl_sel matches 6 if score @s st_cur matches 13 if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
+execute if score @s cl_sel matches 6 if score @s st_cur matches 13 if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
+execute if score @s cl_sel matches 6 if score @s st_cur matches 13 if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
+execute if score @s cl_sel matches 6 if score @s st_cur matches 13 if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
+execute if score @s cl_sel matches 6 if score @s st_cur matches 13 if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
+execute if score @s cl_sel matches 6 if score @s st_cur matches 13 if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
+execute if score @s cl_sel matches 6 if score @s st_cur matches 13 if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
+execute if score @s cl_sel matches 6 if score @s st_cur matches 13 if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
+execute if score @s cl_sel matches 6 if score @s st_cur matches 13 if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
+execute if score @s cl_sel matches 6 if score @s st_cur matches 13 if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
+execute if score @s cl_sel matches 6 if score @s st_cur matches 13 if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
+execute if score @s cl_sel matches 6 if score @s st_cur matches 13 if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
+execute if score @s cl_sel matches 6 if score @s st_cur matches 13 if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
+execute if score @s cl_sel matches 6 if score @s st_cur matches 13 if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
+execute if score @s cl_sel matches 6 if score @s st_cur matches 13 if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
+execute if score @s cl_sel matches 6 if score @s st_cur matches 13 if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
+execute if score @s cl_sel matches 6 if score @s st_cur matches 13 if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
+execute if score @s cl_sel matches 6 if score @s st_cur matches 13 if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
+execute if score @s cl_sel matches 6 if score @s st_cur matches 13 if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
+execute if score @s cl_sel matches 6 if score @s st_cur matches 14 if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
+execute if score @s cl_sel matches 6 if score @s st_cur matches 14 if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
+execute if score @s cl_sel matches 6 if score @s st_cur matches 14 if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
+execute if score @s cl_sel matches 6 if score @s st_cur matches 14 if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
+execute if score @s cl_sel matches 6 if score @s st_cur matches 14 if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
+execute if score @s cl_sel matches 6 if score @s st_cur matches 14 if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
+execute if score @s cl_sel matches 6 if score @s st_cur matches 14 if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
+execute if score @s cl_sel matches 6 if score @s st_cur matches 14 if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
+execute if score @s cl_sel matches 6 if score @s st_cur matches 14 if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
+execute if score @s cl_sel matches 6 if score @s st_cur matches 14 if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
+execute if score @s cl_sel matches 6 if score @s st_cur matches 14 if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
+execute if score @s cl_sel matches 6 if score @s st_cur matches 14 if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
+execute if score @s cl_sel matches 6 if score @s st_cur matches 14 if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
+execute if score @s cl_sel matches 6 if score @s st_cur matches 14 if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
+execute if score @s cl_sel matches 6 if score @s st_cur matches 14 if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
+execute if score @s cl_sel matches 6 if score @s st_cur matches 14 if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
+execute if score @s cl_sel matches 6 if score @s st_cur matches 14 if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
+execute if score @s cl_sel matches 6 if score @s st_cur matches 14 if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
+execute if score @s cl_sel matches 6 if score @s st_cur matches 14 if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
+execute if score @s cl_sel matches 6 if score @s st_cur matches 14 if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
+execute if score @s cl_sel matches 6 if score @s st_cur matches 14 if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
+execute if score @s cl_sel matches 6 if score @s st_cur matches 14 if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
+execute if score @s cl_sel matches 6 if score @s st_cur matches 14 if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
+execute if score @s cl_sel matches 6 if score @s st_cur matches 14 if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
+execute if score @s cl_sel matches 6 if score @s st_cur matches 14 if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
+execute if score @s cl_sel matches 6 if score @s st_cur matches 14 if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
+execute if score @s cl_sel matches 6 if score @s st_cur matches 14 if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
+execute if score @s cl_sel matches 6 if score @s st_cur matches 14 if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
+execute if score @s cl_sel matches 6 if score @s st_cur matches 14 if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
+execute if score @s cl_sel matches 6 if score @s st_cur matches 14 if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
+execute if score @s cl_sel matches 6 if score @s st_cur matches 14 if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
+execute if score @s cl_sel matches 6 if score @s st_cur matches 14 if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
+execute if score @s cl_sel matches 6 if score @s st_cur matches 14 if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
+execute if score @s cl_sel matches 6 if score @s st_cur matches 14 if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
+execute if score @s cl_sel matches 6 if score @s st_cur matches 14 if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
+execute if score @s cl_sel matches 6 if score @s st_cur matches 14 if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
+execute if score @s cl_sel matches 6 if score @s st_cur matches 14 if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
+execute if score @s cl_sel matches 6 if score @s st_cur matches 14 if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
+execute if score @s cl_sel matches 6 if score @s st_cur matches 14 if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
+execute if score @s cl_sel matches 6 if score @s st_cur matches 15 if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
+execute if score @s cl_sel matches 6 if score @s st_cur matches 15 if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
+execute if score @s cl_sel matches 6 if score @s st_cur matches 15 if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
+execute if score @s cl_sel matches 6 if score @s st_cur matches 15 if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
+execute if score @s cl_sel matches 6 if score @s st_cur matches 15 if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
+execute if score @s cl_sel matches 6 if score @s st_cur matches 15 if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
+execute if score @s cl_sel matches 6 if score @s st_cur matches 15 if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
+execute if score @s cl_sel matches 6 if score @s st_cur matches 15 if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
+execute if score @s cl_sel matches 6 if score @s st_cur matches 15 if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
+execute if score @s cl_sel matches 6 if score @s st_cur matches 15 if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
+execute if score @s cl_sel matches 6 if score @s st_cur matches 15 if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
+execute if score @s cl_sel matches 6 if score @s st_cur matches 15 if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
+execute if score @s cl_sel matches 6 if score @s st_cur matches 15 if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
+execute if score @s cl_sel matches 6 if score @s st_cur matches 15 if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
+execute if score @s cl_sel matches 6 if score @s st_cur matches 15 if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
+execute if score @s cl_sel matches 6 if score @s st_cur matches 15 if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
+execute if score @s cl_sel matches 6 if score @s st_cur matches 15 if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
+execute if score @s cl_sel matches 6 if score @s st_cur matches 15 if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
+execute if score @s cl_sel matches 6 if score @s st_cur matches 15 if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
+execute if score @s cl_sel matches 6 if score @s st_cur matches 15 if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
+execute if score @s cl_sel matches 6 if score @s st_cur matches 15 if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
+execute if score @s cl_sel matches 6 if score @s st_cur matches 15 if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
+execute if score @s cl_sel matches 6 if score @s st_cur matches 15 if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
+execute if score @s cl_sel matches 6 if score @s st_cur matches 15 if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
+execute if score @s cl_sel matches 6 if score @s st_cur matches 15 if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
+execute if score @s cl_sel matches 6 if score @s st_cur matches 15 if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
+execute if score @s cl_sel matches 6 if score @s st_cur matches 15 if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
+execute if score @s cl_sel matches 6 if score @s st_cur matches 15 if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
+execute if score @s cl_sel matches 6 if score @s st_cur matches 15 if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
+execute if score @s cl_sel matches 6 if score @s st_cur matches 15 if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
+execute if score @s cl_sel matches 6 if score @s st_cur matches 15 if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
+execute if score @s cl_sel matches 6 if score @s st_cur matches 15 if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
+execute if score @s cl_sel matches 6 if score @s st_cur matches 15 if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
+execute if score @s cl_sel matches 6 if score @s st_cur matches 15 if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
+execute if score @s cl_sel matches 6 if score @s st_cur matches 15 if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
+execute if score @s cl_sel matches 6 if score @s st_cur matches 15 if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
+execute if score @s cl_sel matches 6 if score @s st_cur matches 15 if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
+execute if score @s cl_sel matches 6 if score @s st_cur matches 15 if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
+execute if score @s cl_sel matches 6 if score @s st_cur matches 15 if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
+execute if score @s cl_sel matches 6 if score @s st_cur matches 16 if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
+execute if score @s cl_sel matches 6 if score @s st_cur matches 16 if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
+execute if score @s cl_sel matches 6 if score @s st_cur matches 16 if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
+execute if score @s cl_sel matches 6 if score @s st_cur matches 16 if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
+execute if score @s cl_sel matches 6 if score @s st_cur matches 16 if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
+execute if score @s cl_sel matches 6 if score @s st_cur matches 16 if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
+execute if score @s cl_sel matches 6 if score @s st_cur matches 16 if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
+execute if score @s cl_sel matches 6 if score @s st_cur matches 16 if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
+execute if score @s cl_sel matches 6 if score @s st_cur matches 16 if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
+execute if score @s cl_sel matches 6 if score @s st_cur matches 16 if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
+execute if score @s cl_sel matches 6 if score @s st_cur matches 16 if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
+execute if score @s cl_sel matches 6 if score @s st_cur matches 16 if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
+execute if score @s cl_sel matches 6 if score @s st_cur matches 16 if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
+execute if score @s cl_sel matches 6 if score @s st_cur matches 16 if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
+execute if score @s cl_sel matches 6 if score @s st_cur matches 16 if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
+execute if score @s cl_sel matches 6 if score @s st_cur matches 16 if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
+execute if score @s cl_sel matches 6 if score @s st_cur matches 16 if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
+execute if score @s cl_sel matches 6 if score @s st_cur matches 16 if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
+execute if score @s cl_sel matches 6 if score @s st_cur matches 16 if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
+execute if score @s cl_sel matches 6 if score @s st_cur matches 16 if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
+execute if score @s cl_sel matches 6 if score @s st_cur matches 16 if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
+execute if score @s cl_sel matches 6 if score @s st_cur matches 16 if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
+execute if score @s cl_sel matches 6 if score @s st_cur matches 16 if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
+execute if score @s cl_sel matches 6 if score @s st_cur matches 16 if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
+execute if score @s cl_sel matches 6 if score @s st_cur matches 16 if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
+execute if score @s cl_sel matches 6 if score @s st_cur matches 16 if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
+execute if score @s cl_sel matches 6 if score @s st_cur matches 16 if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
+execute if score @s cl_sel matches 6 if score @s st_cur matches 16 if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
+execute if score @s cl_sel matches 6 if score @s st_cur matches 16 if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
+execute if score @s cl_sel matches 6 if score @s st_cur matches 16 if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
+execute if score @s cl_sel matches 6 if score @s st_cur matches 16 if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
+execute if score @s cl_sel matches 6 if score @s st_cur matches 16 if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
+execute if score @s cl_sel matches 6 if score @s st_cur matches 16 if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
+execute if score @s cl_sel matches 6 if score @s st_cur matches 16 if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
+execute if score @s cl_sel matches 6 if score @s st_cur matches 16 if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
+execute if score @s cl_sel matches 6 if score @s st_cur matches 16 if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
+execute if score @s cl_sel matches 6 if score @s st_cur matches 16 if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
+execute if score @s cl_sel matches 6 if score @s st_cur matches 16 if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
+execute if score @s cl_sel matches 6 if score @s st_cur matches 16 if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
+execute if score @s cl_sel matches 6 if score @s st_cur matches 17 if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
+execute if score @s cl_sel matches 6 if score @s st_cur matches 17 if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
+execute if score @s cl_sel matches 6 if score @s st_cur matches 17 if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
+execute if score @s cl_sel matches 6 if score @s st_cur matches 17 if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
+execute if score @s cl_sel matches 6 if score @s st_cur matches 17 if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
+execute if score @s cl_sel matches 6 if score @s st_cur matches 17 if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
+execute if score @s cl_sel matches 6 if score @s st_cur matches 17 if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
+execute if score @s cl_sel matches 6 if score @s st_cur matches 17 if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
+execute if score @s cl_sel matches 6 if score @s st_cur matches 17 if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
+execute if score @s cl_sel matches 6 if score @s st_cur matches 17 if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
+execute if score @s cl_sel matches 6 if score @s st_cur matches 17 if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
+execute if score @s cl_sel matches 6 if score @s st_cur matches 17 if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
+execute if score @s cl_sel matches 6 if score @s st_cur matches 17 if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
+execute if score @s cl_sel matches 6 if score @s st_cur matches 17 if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
+execute if score @s cl_sel matches 6 if score @s st_cur matches 17 if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
+execute if score @s cl_sel matches 6 if score @s st_cur matches 17 if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
+execute if score @s cl_sel matches 6 if score @s st_cur matches 17 if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
+execute if score @s cl_sel matches 6 if score @s st_cur matches 17 if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
+execute if score @s cl_sel matches 6 if score @s st_cur matches 17 if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
+execute if score @s cl_sel matches 6 if score @s st_cur matches 17 if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
+execute if score @s cl_sel matches 6 if score @s st_cur matches 17 if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
+execute if score @s cl_sel matches 6 if score @s st_cur matches 17 if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
+execute if score @s cl_sel matches 6 if score @s st_cur matches 17 if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
+execute if score @s cl_sel matches 6 if score @s st_cur matches 17 if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
+execute if score @s cl_sel matches 6 if score @s st_cur matches 17 if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
+execute if score @s cl_sel matches 6 if score @s st_cur matches 17 if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
+execute if score @s cl_sel matches 6 if score @s st_cur matches 17 if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
+execute if score @s cl_sel matches 6 if score @s st_cur matches 17 if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
+execute if score @s cl_sel matches 6 if score @s st_cur matches 17 if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
+execute if score @s cl_sel matches 6 if score @s st_cur matches 17 if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
+execute if score @s cl_sel matches 6 if score @s st_cur matches 17 if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
+execute if score @s cl_sel matches 6 if score @s st_cur matches 17 if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
+execute if score @s cl_sel matches 6 if score @s st_cur matches 17 if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
+execute if score @s cl_sel matches 6 if score @s st_cur matches 17 if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
+execute if score @s cl_sel matches 6 if score @s st_cur matches 17 if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
+execute if score @s cl_sel matches 6 if score @s st_cur matches 17 if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
+execute if score @s cl_sel matches 6 if score @s st_cur matches 17 if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
+execute if score @s cl_sel matches 6 if score @s st_cur matches 17 if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
+execute if score @s cl_sel matches 6 if score @s st_cur matches 17 if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
+execute if score @s cl_sel matches 6 if score @s st_cur matches 18 if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
+execute if score @s cl_sel matches 6 if score @s st_cur matches 18 if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
+execute if score @s cl_sel matches 6 if score @s st_cur matches 18 if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
+execute if score @s cl_sel matches 6 if score @s st_cur matches 18 if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
+execute if score @s cl_sel matches 6 if score @s st_cur matches 18 if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
+execute if score @s cl_sel matches 6 if score @s st_cur matches 18 if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
+execute if score @s cl_sel matches 6 if score @s st_cur matches 18 if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
+execute if score @s cl_sel matches 6 if score @s st_cur matches 18 if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
+execute if score @s cl_sel matches 6 if score @s st_cur matches 18 if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
+execute if score @s cl_sel matches 6 if score @s st_cur matches 18 if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
+execute if score @s cl_sel matches 6 if score @s st_cur matches 18 if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
+execute if score @s cl_sel matches 6 if score @s st_cur matches 18 if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
+execute if score @s cl_sel matches 6 if score @s st_cur matches 18 if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
+execute if score @s cl_sel matches 6 if score @s st_cur matches 18 if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
+execute if score @s cl_sel matches 6 if score @s st_cur matches 18 if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
+execute if score @s cl_sel matches 6 if score @s st_cur matches 18 if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
+execute if score @s cl_sel matches 6 if score @s st_cur matches 18 if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
+execute if score @s cl_sel matches 6 if score @s st_cur matches 18 if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
+execute if score @s cl_sel matches 6 if score @s st_cur matches 18 if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
+execute if score @s cl_sel matches 6 if score @s st_cur matches 18 if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
+execute if score @s cl_sel matches 6 if score @s st_cur matches 18 if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
+execute if score @s cl_sel matches 6 if score @s st_cur matches 18 if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
+execute if score @s cl_sel matches 6 if score @s st_cur matches 18 if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
+execute if score @s cl_sel matches 6 if score @s st_cur matches 18 if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
+execute if score @s cl_sel matches 6 if score @s st_cur matches 18 if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
+execute if score @s cl_sel matches 6 if score @s st_cur matches 18 if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
+execute if score @s cl_sel matches 6 if score @s st_cur matches 18 if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
+execute if score @s cl_sel matches 6 if score @s st_cur matches 18 if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
+execute if score @s cl_sel matches 6 if score @s st_cur matches 18 if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
+execute if score @s cl_sel matches 6 if score @s st_cur matches 18 if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
+execute if score @s cl_sel matches 6 if score @s st_cur matches 18 if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
+execute if score @s cl_sel matches 6 if score @s st_cur matches 18 if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
+execute if score @s cl_sel matches 6 if score @s st_cur matches 18 if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
+execute if score @s cl_sel matches 6 if score @s st_cur matches 18 if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
+execute if score @s cl_sel matches 6 if score @s st_cur matches 18 if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
+execute if score @s cl_sel matches 6 if score @s st_cur matches 18 if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
+execute if score @s cl_sel matches 6 if score @s st_cur matches 18 if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
+execute if score @s cl_sel matches 6 if score @s st_cur matches 18 if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
+execute if score @s cl_sel matches 6 if score @s st_cur matches 18 if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
+execute if score @s cl_sel matches 6 if score @s st_cur matches 19 if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
+execute if score @s cl_sel matches 6 if score @s st_cur matches 19 if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
+execute if score @s cl_sel matches 6 if score @s st_cur matches 19 if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
+execute if score @s cl_sel matches 6 if score @s st_cur matches 19 if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
+execute if score @s cl_sel matches 6 if score @s st_cur matches 19 if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
+execute if score @s cl_sel matches 6 if score @s st_cur matches 19 if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
+execute if score @s cl_sel matches 6 if score @s st_cur matches 19 if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
+execute if score @s cl_sel matches 6 if score @s st_cur matches 19 if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
+execute if score @s cl_sel matches 6 if score @s st_cur matches 19 if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
+execute if score @s cl_sel matches 6 if score @s st_cur matches 19 if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
+execute if score @s cl_sel matches 6 if score @s st_cur matches 19 if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
+execute if score @s cl_sel matches 6 if score @s st_cur matches 19 if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
+execute if score @s cl_sel matches 6 if score @s st_cur matches 19 if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
+execute if score @s cl_sel matches 6 if score @s st_cur matches 19 if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
+execute if score @s cl_sel matches 6 if score @s st_cur matches 19 if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
+execute if score @s cl_sel matches 6 if score @s st_cur matches 19 if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
+execute if score @s cl_sel matches 6 if score @s st_cur matches 19 if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
+execute if score @s cl_sel matches 6 if score @s st_cur matches 19 if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
+execute if score @s cl_sel matches 6 if score @s st_cur matches 19 if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
+execute if score @s cl_sel matches 6 if score @s st_cur matches 19 if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
+execute if score @s cl_sel matches 6 if score @s st_cur matches 19 if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
+execute if score @s cl_sel matches 6 if score @s st_cur matches 19 if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
+execute if score @s cl_sel matches 6 if score @s st_cur matches 19 if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
+execute if score @s cl_sel matches 6 if score @s st_cur matches 19 if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
+execute if score @s cl_sel matches 6 if score @s st_cur matches 19 if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
+execute if score @s cl_sel matches 6 if score @s st_cur matches 19 if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
+execute if score @s cl_sel matches 6 if score @s st_cur matches 19 if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
+execute if score @s cl_sel matches 6 if score @s st_cur matches 19 if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
+execute if score @s cl_sel matches 6 if score @s st_cur matches 19 if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
+execute if score @s cl_sel matches 6 if score @s st_cur matches 19 if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
+execute if score @s cl_sel matches 6 if score @s st_cur matches 19 if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
+execute if score @s cl_sel matches 6 if score @s st_cur matches 19 if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
+execute if score @s cl_sel matches 6 if score @s st_cur matches 19 if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
+execute if score @s cl_sel matches 6 if score @s st_cur matches 19 if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
+execute if score @s cl_sel matches 6 if score @s st_cur matches 19 if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
+execute if score @s cl_sel matches 6 if score @s st_cur matches 19 if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
+execute if score @s cl_sel matches 6 if score @s st_cur matches 19 if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
+execute if score @s cl_sel matches 6 if score @s st_cur matches 19 if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
+execute if score @s cl_sel matches 6 if score @s st_cur matches 19 if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
+execute if score @s cl_sel matches 6 if score @s st_cur matches 20 if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
+execute if score @s cl_sel matches 6 if score @s st_cur matches 20 if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
+execute if score @s cl_sel matches 6 if score @s st_cur matches 20 if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
+execute if score @s cl_sel matches 6 if score @s st_cur matches 20 if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
+execute if score @s cl_sel matches 6 if score @s st_cur matches 20 if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
+execute if score @s cl_sel matches 6 if score @s st_cur matches 20 if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
+execute if score @s cl_sel matches 6 if score @s st_cur matches 20 if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
+execute if score @s cl_sel matches 6 if score @s st_cur matches 20 if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
+execute if score @s cl_sel matches 6 if score @s st_cur matches 20 if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
+execute if score @s cl_sel matches 6 if score @s st_cur matches 20 if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
+execute if score @s cl_sel matches 6 if score @s st_cur matches 20 if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
+execute if score @s cl_sel matches 6 if score @s st_cur matches 20 if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
+execute if score @s cl_sel matches 6 if score @s st_cur matches 20 if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
+execute if score @s cl_sel matches 6 if score @s st_cur matches 20 if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
+execute if score @s cl_sel matches 6 if score @s st_cur matches 20 if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
+execute if score @s cl_sel matches 6 if score @s st_cur matches 20 if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
+execute if score @s cl_sel matches 6 if score @s st_cur matches 20 if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
+execute if score @s cl_sel matches 6 if score @s st_cur matches 20 if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
+execute if score @s cl_sel matches 6 if score @s st_cur matches 20 if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
+execute if score @s cl_sel matches 6 if score @s st_cur matches 20 if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
+execute if score @s cl_sel matches 6 if score @s st_cur matches 20 if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
+execute if score @s cl_sel matches 6 if score @s st_cur matches 20 if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
+execute if score @s cl_sel matches 6 if score @s st_cur matches 20 if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
+execute if score @s cl_sel matches 6 if score @s st_cur matches 20 if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
+execute if score @s cl_sel matches 6 if score @s st_cur matches 20 if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
+execute if score @s cl_sel matches 6 if score @s st_cur matches 20 if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
+execute if score @s cl_sel matches 6 if score @s st_cur matches 20 if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
+execute if score @s cl_sel matches 6 if score @s st_cur matches 20 if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
+execute if score @s cl_sel matches 6 if score @s st_cur matches 20 if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
+execute if score @s cl_sel matches 6 if score @s st_cur matches 20 if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
+execute if score @s cl_sel matches 6 if score @s st_cur matches 20 if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
+execute if score @s cl_sel matches 6 if score @s st_cur matches 20 if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
+execute if score @s cl_sel matches 6 if score @s st_cur matches 20 if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
+execute if score @s cl_sel matches 6 if score @s st_cur matches 20 if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
+execute if score @s cl_sel matches 6 if score @s st_cur matches 20 if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
+execute if score @s cl_sel matches 6 if score @s st_cur matches 20 if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
+execute if score @s cl_sel matches 6 if score @s st_cur matches 20 if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
+execute if score @s cl_sel matches 6 if score @s st_cur matches 20 if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
+execute if score @s cl_sel matches 6 if score @s st_cur matches 20 if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
+execute if score @s cl_sel matches 6 if score @s st_cur matches 21 if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
+execute if score @s cl_sel matches 6 if score @s st_cur matches 21 if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
+execute if score @s cl_sel matches 6 if score @s st_cur matches 21 if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
+execute if score @s cl_sel matches 6 if score @s st_cur matches 21 if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
+execute if score @s cl_sel matches 6 if score @s st_cur matches 21 if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
+execute if score @s cl_sel matches 6 if score @s st_cur matches 21 if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
+execute if score @s cl_sel matches 6 if score @s st_cur matches 21 if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
+execute if score @s cl_sel matches 6 if score @s st_cur matches 21 if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
+execute if score @s cl_sel matches 6 if score @s st_cur matches 21 if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
+execute if score @s cl_sel matches 6 if score @s st_cur matches 21 if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
+execute if score @s cl_sel matches 6 if score @s st_cur matches 21 if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
+execute if score @s cl_sel matches 6 if score @s st_cur matches 21 if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
+execute if score @s cl_sel matches 6 if score @s st_cur matches 21 if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
+execute if score @s cl_sel matches 6 if score @s st_cur matches 21 if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
+execute if score @s cl_sel matches 6 if score @s st_cur matches 21 if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
+execute if score @s cl_sel matches 6 if score @s st_cur matches 21 if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
+execute if score @s cl_sel matches 6 if score @s st_cur matches 21 if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
+execute if score @s cl_sel matches 6 if score @s st_cur matches 21 if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
+execute if score @s cl_sel matches 6 if score @s st_cur matches 21 if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
+execute if score @s cl_sel matches 6 if score @s st_cur matches 21 if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
+execute if score @s cl_sel matches 6 if score @s st_cur matches 21 if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
+execute if score @s cl_sel matches 6 if score @s st_cur matches 21 if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
+execute if score @s cl_sel matches 6 if score @s st_cur matches 21 if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
+execute if score @s cl_sel matches 6 if score @s st_cur matches 21 if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
+execute if score @s cl_sel matches 6 if score @s st_cur matches 21 if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
+execute if score @s cl_sel matches 6 if score @s st_cur matches 21 if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
+execute if score @s cl_sel matches 6 if score @s st_cur matches 21 if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
+execute if score @s cl_sel matches 6 if score @s st_cur matches 21 if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
+execute if score @s cl_sel matches 6 if score @s st_cur matches 21 if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
+execute if score @s cl_sel matches 6 if score @s st_cur matches 21 if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
+execute if score @s cl_sel matches 6 if score @s st_cur matches 21 if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
+execute if score @s cl_sel matches 6 if score @s st_cur matches 21 if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
+execute if score @s cl_sel matches 6 if score @s st_cur matches 21 if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
+execute if score @s cl_sel matches 6 if score @s st_cur matches 21 if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
+execute if score @s cl_sel matches 6 if score @s st_cur matches 21 if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
+execute if score @s cl_sel matches 6 if score @s st_cur matches 21 if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
+execute if score @s cl_sel matches 6 if score @s st_cur matches 21 if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
+execute if score @s cl_sel matches 6 if score @s st_cur matches 21 if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
+execute if score @s cl_sel matches 6 if score @s st_cur matches 21 if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
+execute if score @s cl_sel matches 6 if score @s st_cur matches 22 if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
+execute if score @s cl_sel matches 6 if score @s st_cur matches 22 if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
+execute if score @s cl_sel matches 6 if score @s st_cur matches 22 if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
+execute if score @s cl_sel matches 6 if score @s st_cur matches 22 if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
+execute if score @s cl_sel matches 6 if score @s st_cur matches 22 if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
+execute if score @s cl_sel matches 6 if score @s st_cur matches 22 if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
+execute if score @s cl_sel matches 6 if score @s st_cur matches 22 if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
+execute if score @s cl_sel matches 6 if score @s st_cur matches 22 if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
+execute if score @s cl_sel matches 6 if score @s st_cur matches 22 if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
+execute if score @s cl_sel matches 6 if score @s st_cur matches 22 if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
+execute if score @s cl_sel matches 6 if score @s st_cur matches 22 if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
+execute if score @s cl_sel matches 6 if score @s st_cur matches 22 if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
+execute if score @s cl_sel matches 6 if score @s st_cur matches 22 if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
+execute if score @s cl_sel matches 6 if score @s st_cur matches 22 if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
+execute if score @s cl_sel matches 6 if score @s st_cur matches 22 if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
+execute if score @s cl_sel matches 6 if score @s st_cur matches 22 if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
+execute if score @s cl_sel matches 6 if score @s st_cur matches 22 if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
+execute if score @s cl_sel matches 6 if score @s st_cur matches 22 if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
+execute if score @s cl_sel matches 6 if score @s st_cur matches 22 if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
+execute if score @s cl_sel matches 6 if score @s st_cur matches 22 if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
+execute if score @s cl_sel matches 6 if score @s st_cur matches 22 if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
+execute if score @s cl_sel matches 6 if score @s st_cur matches 22 if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
+execute if score @s cl_sel matches 6 if score @s st_cur matches 22 if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
+execute if score @s cl_sel matches 6 if score @s st_cur matches 22 if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
+execute if score @s cl_sel matches 6 if score @s st_cur matches 22 if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
+execute if score @s cl_sel matches 6 if score @s st_cur matches 22 if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
+execute if score @s cl_sel matches 6 if score @s st_cur matches 22 if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
+execute if score @s cl_sel matches 6 if score @s st_cur matches 22 if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
+execute if score @s cl_sel matches 6 if score @s st_cur matches 22 if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
+execute if score @s cl_sel matches 6 if score @s st_cur matches 22 if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
+execute if score @s cl_sel matches 6 if score @s st_cur matches 22 if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
+execute if score @s cl_sel matches 6 if score @s st_cur matches 22 if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
+execute if score @s cl_sel matches 6 if score @s st_cur matches 22 if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
+execute if score @s cl_sel matches 6 if score @s st_cur matches 22 if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
+execute if score @s cl_sel matches 6 if score @s st_cur matches 22 if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
+execute if score @s cl_sel matches 6 if score @s st_cur matches 22 if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
+execute if score @s cl_sel matches 6 if score @s st_cur matches 22 if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
+execute if score @s cl_sel matches 6 if score @s st_cur matches 22 if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
+execute if score @s cl_sel matches 6 if score @s st_cur matches 22 if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
+execute if score @s cl_sel matches 6 if score @s st_cur matches 23 if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
+execute if score @s cl_sel matches 6 if score @s st_cur matches 23 if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
+execute if score @s cl_sel matches 6 if score @s st_cur matches 23 if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
+execute if score @s cl_sel matches 6 if score @s st_cur matches 23 if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
+execute if score @s cl_sel matches 6 if score @s st_cur matches 23 if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
+execute if score @s cl_sel matches 6 if score @s st_cur matches 23 if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
+execute if score @s cl_sel matches 6 if score @s st_cur matches 23 if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
+execute if score @s cl_sel matches 6 if score @s st_cur matches 23 if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
+execute if score @s cl_sel matches 6 if score @s st_cur matches 23 if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
+execute if score @s cl_sel matches 6 if score @s st_cur matches 23 if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
+execute if score @s cl_sel matches 6 if score @s st_cur matches 23 if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
+execute if score @s cl_sel matches 6 if score @s st_cur matches 23 if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
+execute if score @s cl_sel matches 6 if score @s st_cur matches 23 if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
+execute if score @s cl_sel matches 6 if score @s st_cur matches 23 if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
+execute if score @s cl_sel matches 6 if score @s st_cur matches 23 if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
+execute if score @s cl_sel matches 6 if score @s st_cur matches 23 if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
+execute if score @s cl_sel matches 6 if score @s st_cur matches 23 if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
+execute if score @s cl_sel matches 6 if score @s st_cur matches 23 if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
+execute if score @s cl_sel matches 6 if score @s st_cur matches 23 if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
+execute if score @s cl_sel matches 6 if score @s st_cur matches 23 if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
+execute if score @s cl_sel matches 6 if score @s st_cur matches 23 if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
+execute if score @s cl_sel matches 6 if score @s st_cur matches 23 if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
+execute if score @s cl_sel matches 6 if score @s st_cur matches 23 if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
+execute if score @s cl_sel matches 6 if score @s st_cur matches 23 if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
+execute if score @s cl_sel matches 6 if score @s st_cur matches 23 if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
+execute if score @s cl_sel matches 6 if score @s st_cur matches 23 if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
+execute if score @s cl_sel matches 6 if score @s st_cur matches 23 if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
+execute if score @s cl_sel matches 6 if score @s st_cur matches 23 if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
+execute if score @s cl_sel matches 6 if score @s st_cur matches 23 if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
+execute if score @s cl_sel matches 6 if score @s st_cur matches 23 if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
+execute if score @s cl_sel matches 6 if score @s st_cur matches 23 if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
+execute if score @s cl_sel matches 6 if score @s st_cur matches 23 if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
+execute if score @s cl_sel matches 6 if score @s st_cur matches 23 if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
+execute if score @s cl_sel matches 6 if score @s st_cur matches 23 if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
+execute if score @s cl_sel matches 6 if score @s st_cur matches 23 if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
+execute if score @s cl_sel matches 6 if score @s st_cur matches 23 if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
+execute if score @s cl_sel matches 6 if score @s st_cur matches 23 if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
+execute if score @s cl_sel matches 6 if score @s st_cur matches 23 if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
+execute if score @s cl_sel matches 6 if score @s st_cur matches 23 if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
+execute if score @s cl_sel matches 6 if score @s st_cur matches 24 if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
+execute if score @s cl_sel matches 6 if score @s st_cur matches 24 if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
+execute if score @s cl_sel matches 6 if score @s st_cur matches 24 if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
+execute if score @s cl_sel matches 6 if score @s st_cur matches 24 if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
+execute if score @s cl_sel matches 6 if score @s st_cur matches 24 if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
+execute if score @s cl_sel matches 6 if score @s st_cur matches 24 if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
+execute if score @s cl_sel matches 6 if score @s st_cur matches 24 if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
+execute if score @s cl_sel matches 6 if score @s st_cur matches 24 if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
+execute if score @s cl_sel matches 6 if score @s st_cur matches 24 if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
+execute if score @s cl_sel matches 6 if score @s st_cur matches 24 if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
+execute if score @s cl_sel matches 6 if score @s st_cur matches 24 if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
+execute if score @s cl_sel matches 6 if score @s st_cur matches 24 if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
+execute if score @s cl_sel matches 6 if score @s st_cur matches 24 if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
+execute if score @s cl_sel matches 6 if score @s st_cur matches 24 if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
+execute if score @s cl_sel matches 6 if score @s st_cur matches 24 if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
+execute if score @s cl_sel matches 6 if score @s st_cur matches 24 if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
+execute if score @s cl_sel matches 6 if score @s st_cur matches 24 if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
+execute if score @s cl_sel matches 6 if score @s st_cur matches 24 if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
+execute if score @s cl_sel matches 6 if score @s st_cur matches 24 if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
+execute if score @s cl_sel matches 6 if score @s st_cur matches 24 if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
+execute if score @s cl_sel matches 6 if score @s st_cur matches 24 if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
+execute if score @s cl_sel matches 6 if score @s st_cur matches 24 if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
+execute if score @s cl_sel matches 6 if score @s st_cur matches 24 if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
+execute if score @s cl_sel matches 6 if score @s st_cur matches 24 if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
+execute if score @s cl_sel matches 6 if score @s st_cur matches 24 if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
+execute if score @s cl_sel matches 6 if score @s st_cur matches 24 if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
+execute if score @s cl_sel matches 6 if score @s st_cur matches 24 if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
+execute if score @s cl_sel matches 6 if score @s st_cur matches 24 if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
+execute if score @s cl_sel matches 6 if score @s st_cur matches 24 if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
+execute if score @s cl_sel matches 6 if score @s st_cur matches 24 if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
+execute if score @s cl_sel matches 6 if score @s st_cur matches 24 if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
+execute if score @s cl_sel matches 6 if score @s st_cur matches 24 if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
+execute if score @s cl_sel matches 6 if score @s st_cur matches 24 if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
+execute if score @s cl_sel matches 6 if score @s st_cur matches 24 if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
+execute if score @s cl_sel matches 6 if score @s st_cur matches 24 if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
+execute if score @s cl_sel matches 6 if score @s st_cur matches 24 if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
+execute if score @s cl_sel matches 6 if score @s st_cur matches 24 if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
+execute if score @s cl_sel matches 6 if score @s st_cur matches 24 if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
+execute if score @s cl_sel matches 6 if score @s st_cur matches 24 if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
+execute if score @s cl_sel matches 6 if score @s st_cur matches 25 if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
+execute if score @s cl_sel matches 6 if score @s st_cur matches 25 if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
+execute if score @s cl_sel matches 6 if score @s st_cur matches 25 if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
+execute if score @s cl_sel matches 6 if score @s st_cur matches 25 if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
+execute if score @s cl_sel matches 6 if score @s st_cur matches 25 if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
+execute if score @s cl_sel matches 6 if score @s st_cur matches 25 if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
+execute if score @s cl_sel matches 6 if score @s st_cur matches 25 if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
+execute if score @s cl_sel matches 6 if score @s st_cur matches 25 if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
+execute if score @s cl_sel matches 6 if score @s st_cur matches 25 if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
+execute if score @s cl_sel matches 6 if score @s st_cur matches 25 if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
+execute if score @s cl_sel matches 6 if score @s st_cur matches 25 if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
+execute if score @s cl_sel matches 6 if score @s st_cur matches 25 if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
+execute if score @s cl_sel matches 6 if score @s st_cur matches 25 if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
+execute if score @s cl_sel matches 6 if score @s st_cur matches 25 if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
+execute if score @s cl_sel matches 6 if score @s st_cur matches 25 if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
+execute if score @s cl_sel matches 6 if score @s st_cur matches 25 if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
+execute if score @s cl_sel matches 6 if score @s st_cur matches 25 if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
+execute if score @s cl_sel matches 6 if score @s st_cur matches 25 if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
+execute if score @s cl_sel matches 6 if score @s st_cur matches 25 if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
+execute if score @s cl_sel matches 6 if score @s st_cur matches 25 if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
+execute if score @s cl_sel matches 6 if score @s st_cur matches 25 if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
+execute if score @s cl_sel matches 6 if score @s st_cur matches 25 if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
+execute if score @s cl_sel matches 6 if score @s st_cur matches 25 if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
+execute if score @s cl_sel matches 6 if score @s st_cur matches 25 if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
+execute if score @s cl_sel matches 6 if score @s st_cur matches 25 if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
+execute if score @s cl_sel matches 6 if score @s st_cur matches 25 if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
+execute if score @s cl_sel matches 6 if score @s st_cur matches 25 if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
+execute if score @s cl_sel matches 6 if score @s st_cur matches 25 if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
+execute if score @s cl_sel matches 6 if score @s st_cur matches 25 if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
+execute if score @s cl_sel matches 6 if score @s st_cur matches 25 if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
+execute if score @s cl_sel matches 6 if score @s st_cur matches 25 if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
+execute if score @s cl_sel matches 6 if score @s st_cur matches 25 if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
+execute if score @s cl_sel matches 6 if score @s st_cur matches 25 if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
+execute if score @s cl_sel matches 6 if score @s st_cur matches 25 if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
+execute if score @s cl_sel matches 6 if score @s st_cur matches 25 if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
+execute if score @s cl_sel matches 6 if score @s st_cur matches 25 if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
+execute if score @s cl_sel matches 6 if score @s st_cur matches 25 if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
+execute if score @s cl_sel matches 6 if score @s st_cur matches 25 if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
+execute if score @s cl_sel matches 6 if score @s st_cur matches 25 if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
+execute if score @s cl_sel matches 6 if score @s st_cur matches 26 if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
+execute if score @s cl_sel matches 6 if score @s st_cur matches 26 if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
+execute if score @s cl_sel matches 6 if score @s st_cur matches 26 if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
+execute if score @s cl_sel matches 6 if score @s st_cur matches 26 if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
+execute if score @s cl_sel matches 6 if score @s st_cur matches 26 if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
+execute if score @s cl_sel matches 6 if score @s st_cur matches 26 if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
+execute if score @s cl_sel matches 6 if score @s st_cur matches 26 if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
+execute if score @s cl_sel matches 6 if score @s st_cur matches 26 if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
+execute if score @s cl_sel matches 6 if score @s st_cur matches 26 if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
+execute if score @s cl_sel matches 6 if score @s st_cur matches 26 if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
+execute if score @s cl_sel matches 6 if score @s st_cur matches 26 if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
+execute if score @s cl_sel matches 6 if score @s st_cur matches 26 if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
+execute if score @s cl_sel matches 6 if score @s st_cur matches 26 if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
+execute if score @s cl_sel matches 6 if score @s st_cur matches 26 if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
+execute if score @s cl_sel matches 6 if score @s st_cur matches 26 if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
+execute if score @s cl_sel matches 6 if score @s st_cur matches 26 if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
+execute if score @s cl_sel matches 6 if score @s st_cur matches 26 if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
+execute if score @s cl_sel matches 6 if score @s st_cur matches 26 if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
+execute if score @s cl_sel matches 6 if score @s st_cur matches 26 if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
+execute if score @s cl_sel matches 6 if score @s st_cur matches 26 if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
+execute if score @s cl_sel matches 6 if score @s st_cur matches 26 if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
+execute if score @s cl_sel matches 6 if score @s st_cur matches 26 if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
+execute if score @s cl_sel matches 6 if score @s st_cur matches 26 if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
+execute if score @s cl_sel matches 6 if score @s st_cur matches 26 if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
+execute if score @s cl_sel matches 6 if score @s st_cur matches 26 if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
+execute if score @s cl_sel matches 6 if score @s st_cur matches 26 if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
+execute if score @s cl_sel matches 6 if score @s st_cur matches 26 if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
+execute if score @s cl_sel matches 6 if score @s st_cur matches 26 if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
+execute if score @s cl_sel matches 6 if score @s st_cur matches 26 if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
+execute if score @s cl_sel matches 6 if score @s st_cur matches 26 if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
+execute if score @s cl_sel matches 6 if score @s st_cur matches 26 if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
+execute if score @s cl_sel matches 6 if score @s st_cur matches 26 if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
+execute if score @s cl_sel matches 6 if score @s st_cur matches 26 if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
+execute if score @s cl_sel matches 6 if score @s st_cur matches 26 if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
+execute if score @s cl_sel matches 6 if score @s st_cur matches 26 if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
+execute if score @s cl_sel matches 6 if score @s st_cur matches 26 if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
+execute if score @s cl_sel matches 6 if score @s st_cur matches 26 if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
+execute if score @s cl_sel matches 6 if score @s st_cur matches 26 if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
+execute if score @s cl_sel matches 6 if score @s st_cur matches 26 if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
+execute if score @s cl_sel matches 6 if score @s st_cur matches 27 if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
+execute if score @s cl_sel matches 6 if score @s st_cur matches 27 if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
+execute if score @s cl_sel matches 6 if score @s st_cur matches 27 if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
+execute if score @s cl_sel matches 6 if score @s st_cur matches 27 if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
+execute if score @s cl_sel matches 6 if score @s st_cur matches 27 if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
+execute if score @s cl_sel matches 6 if score @s st_cur matches 27 if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
+execute if score @s cl_sel matches 6 if score @s st_cur matches 27 if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
+execute if score @s cl_sel matches 6 if score @s st_cur matches 27 if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
+execute if score @s cl_sel matches 6 if score @s st_cur matches 27 if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
+execute if score @s cl_sel matches 6 if score @s st_cur matches 27 if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
+execute if score @s cl_sel matches 6 if score @s st_cur matches 27 if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
+execute if score @s cl_sel matches 6 if score @s st_cur matches 27 if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
+execute if score @s cl_sel matches 6 if score @s st_cur matches 27 if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
+execute if score @s cl_sel matches 6 if score @s st_cur matches 27 if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
+execute if score @s cl_sel matches 6 if score @s st_cur matches 27 if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
+execute if score @s cl_sel matches 6 if score @s st_cur matches 27 if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
+execute if score @s cl_sel matches 6 if score @s st_cur matches 27 if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
+execute if score @s cl_sel matches 6 if score @s st_cur matches 27 if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
+execute if score @s cl_sel matches 6 if score @s st_cur matches 27 if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
+execute if score @s cl_sel matches 6 if score @s st_cur matches 27 if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
+execute if score @s cl_sel matches 6 if score @s st_cur matches 27 if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
+execute if score @s cl_sel matches 6 if score @s st_cur matches 27 if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
+execute if score @s cl_sel matches 6 if score @s st_cur matches 27 if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
+execute if score @s cl_sel matches 6 if score @s st_cur matches 27 if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
+execute if score @s cl_sel matches 6 if score @s st_cur matches 27 if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
+execute if score @s cl_sel matches 6 if score @s st_cur matches 27 if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
+execute if score @s cl_sel matches 6 if score @s st_cur matches 27 if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
+execute if score @s cl_sel matches 6 if score @s st_cur matches 27 if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
+execute if score @s cl_sel matches 6 if score @s st_cur matches 27 if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
+execute if score @s cl_sel matches 6 if score @s st_cur matches 27 if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
+execute if score @s cl_sel matches 6 if score @s st_cur matches 27 if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
+execute if score @s cl_sel matches 6 if score @s st_cur matches 27 if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
+execute if score @s cl_sel matches 6 if score @s st_cur matches 27 if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
+execute if score @s cl_sel matches 6 if score @s st_cur matches 27 if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
+execute if score @s cl_sel matches 6 if score @s st_cur matches 27 if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
+execute if score @s cl_sel matches 6 if score @s st_cur matches 27 if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
+execute if score @s cl_sel matches 6 if score @s st_cur matches 27 if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
+execute if score @s cl_sel matches 6 if score @s st_cur matches 27 if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
+execute if score @s cl_sel matches 6 if score @s st_cur matches 27 if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
+execute if score @s cl_sel matches 6 if score @s st_cur matches 28 if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
+execute if score @s cl_sel matches 6 if score @s st_cur matches 28 if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
+execute if score @s cl_sel matches 6 if score @s st_cur matches 28 if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
+execute if score @s cl_sel matches 6 if score @s st_cur matches 28 if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
+execute if score @s cl_sel matches 6 if score @s st_cur matches 28 if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
+execute if score @s cl_sel matches 6 if score @s st_cur matches 28 if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
+execute if score @s cl_sel matches 6 if score @s st_cur matches 28 if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
+execute if score @s cl_sel matches 6 if score @s st_cur matches 28 if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
+execute if score @s cl_sel matches 6 if score @s st_cur matches 28 if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
+execute if score @s cl_sel matches 6 if score @s st_cur matches 28 if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
+execute if score @s cl_sel matches 6 if score @s st_cur matches 28 if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
+execute if score @s cl_sel matches 6 if score @s st_cur matches 28 if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
+execute if score @s cl_sel matches 6 if score @s st_cur matches 28 if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
+execute if score @s cl_sel matches 6 if score @s st_cur matches 28 if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
+execute if score @s cl_sel matches 6 if score @s st_cur matches 28 if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
+execute if score @s cl_sel matches 6 if score @s st_cur matches 28 if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
+execute if score @s cl_sel matches 6 if score @s st_cur matches 28 if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
+execute if score @s cl_sel matches 6 if score @s st_cur matches 28 if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
+execute if score @s cl_sel matches 6 if score @s st_cur matches 28 if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
+execute if score @s cl_sel matches 6 if score @s st_cur matches 28 if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
+execute if score @s cl_sel matches 6 if score @s st_cur matches 28 if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
+execute if score @s cl_sel matches 6 if score @s st_cur matches 28 if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
+execute if score @s cl_sel matches 6 if score @s st_cur matches 28 if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
+execute if score @s cl_sel matches 6 if score @s st_cur matches 28 if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
+execute if score @s cl_sel matches 6 if score @s st_cur matches 28 if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
+execute if score @s cl_sel matches 6 if score @s st_cur matches 28 if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
+execute if score @s cl_sel matches 6 if score @s st_cur matches 28 if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
+execute if score @s cl_sel matches 6 if score @s st_cur matches 28 if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
+execute if score @s cl_sel matches 6 if score @s st_cur matches 28 if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
+execute if score @s cl_sel matches 6 if score @s st_cur matches 28 if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
+execute if score @s cl_sel matches 6 if score @s st_cur matches 28 if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
+execute if score @s cl_sel matches 6 if score @s st_cur matches 28 if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
+execute if score @s cl_sel matches 6 if score @s st_cur matches 28 if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
+execute if score @s cl_sel matches 6 if score @s st_cur matches 28 if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
+execute if score @s cl_sel matches 6 if score @s st_cur matches 28 if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
+execute if score @s cl_sel matches 6 if score @s st_cur matches 28 if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
+execute if score @s cl_sel matches 6 if score @s st_cur matches 28 if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
+execute if score @s cl_sel matches 6 if score @s st_cur matches 28 if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
+execute if score @s cl_sel matches 6 if score @s st_cur matches 28 if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
+execute if score @s cl_sel matches 6 if score @s st_cur matches 29 if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
+execute if score @s cl_sel matches 6 if score @s st_cur matches 29 if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
+execute if score @s cl_sel matches 6 if score @s st_cur matches 29 if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
+execute if score @s cl_sel matches 6 if score @s st_cur matches 29 if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
+execute if score @s cl_sel matches 6 if score @s st_cur matches 29 if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
+execute if score @s cl_sel matches 6 if score @s st_cur matches 29 if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
+execute if score @s cl_sel matches 6 if score @s st_cur matches 29 if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
+execute if score @s cl_sel matches 6 if score @s st_cur matches 29 if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
+execute if score @s cl_sel matches 6 if score @s st_cur matches 29 if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
+execute if score @s cl_sel matches 6 if score @s st_cur matches 29 if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
+execute if score @s cl_sel matches 6 if score @s st_cur matches 29 if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
+execute if score @s cl_sel matches 6 if score @s st_cur matches 29 if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
+execute if score @s cl_sel matches 6 if score @s st_cur matches 29 if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
+execute if score @s cl_sel matches 6 if score @s st_cur matches 29 if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
+execute if score @s cl_sel matches 6 if score @s st_cur matches 29 if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
+execute if score @s cl_sel matches 6 if score @s st_cur matches 29 if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
+execute if score @s cl_sel matches 6 if score @s st_cur matches 29 if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
+execute if score @s cl_sel matches 6 if score @s st_cur matches 29 if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
+execute if score @s cl_sel matches 6 if score @s st_cur matches 29 if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
+execute if score @s cl_sel matches 6 if score @s st_cur matches 29 if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
+execute if score @s cl_sel matches 6 if score @s st_cur matches 29 if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
+execute if score @s cl_sel matches 6 if score @s st_cur matches 29 if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
+execute if score @s cl_sel matches 6 if score @s st_cur matches 29 if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
+execute if score @s cl_sel matches 6 if score @s st_cur matches 29 if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
+execute if score @s cl_sel matches 6 if score @s st_cur matches 29 if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
+execute if score @s cl_sel matches 6 if score @s st_cur matches 29 if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
+execute if score @s cl_sel matches 6 if score @s st_cur matches 29 if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
+execute if score @s cl_sel matches 6 if score @s st_cur matches 29 if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
+execute if score @s cl_sel matches 6 if score @s st_cur matches 29 if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
+execute if score @s cl_sel matches 6 if score @s st_cur matches 29 if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
+execute if score @s cl_sel matches 6 if score @s st_cur matches 29 if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
+execute if score @s cl_sel matches 6 if score @s st_cur matches 29 if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
+execute if score @s cl_sel matches 6 if score @s st_cur matches 29 if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
+execute if score @s cl_sel matches 6 if score @s st_cur matches 29 if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
+execute if score @s cl_sel matches 6 if score @s st_cur matches 29 if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
+execute if score @s cl_sel matches 6 if score @s st_cur matches 29 if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
+execute if score @s cl_sel matches 6 if score @s st_cur matches 29 if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
+execute if score @s cl_sel matches 6 if score @s st_cur matches 29 if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
+execute if score @s cl_sel matches 6 if score @s st_cur matches 29 if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
+execute if score @s cl_sel matches 6 if score @s st_cur matches 30 if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
+execute if score @s cl_sel matches 6 if score @s st_cur matches 30 if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
+execute if score @s cl_sel matches 6 if score @s st_cur matches 30 if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
+execute if score @s cl_sel matches 6 if score @s st_cur matches 30 if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
+execute if score @s cl_sel matches 6 if score @s st_cur matches 30 if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
+execute if score @s cl_sel matches 6 if score @s st_cur matches 30 if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
+execute if score @s cl_sel matches 6 if score @s st_cur matches 30 if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
+execute if score @s cl_sel matches 6 if score @s st_cur matches 30 if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
+execute if score @s cl_sel matches 6 if score @s st_cur matches 30 if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
+execute if score @s cl_sel matches 6 if score @s st_cur matches 30 if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
+execute if score @s cl_sel matches 6 if score @s st_cur matches 30 if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
+execute if score @s cl_sel matches 6 if score @s st_cur matches 30 if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
+execute if score @s cl_sel matches 6 if score @s st_cur matches 30 if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
+execute if score @s cl_sel matches 6 if score @s st_cur matches 30 if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
+execute if score @s cl_sel matches 6 if score @s st_cur matches 30 if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
+execute if score @s cl_sel matches 6 if score @s st_cur matches 30 if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
+execute if score @s cl_sel matches 6 if score @s st_cur matches 30 if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
+execute if score @s cl_sel matches 6 if score @s st_cur matches 30 if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
+execute if score @s cl_sel matches 6 if score @s st_cur matches 30 if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
+execute if score @s cl_sel matches 6 if score @s st_cur matches 30 if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
+execute if score @s cl_sel matches 6 if score @s st_cur matches 30 if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
+execute if score @s cl_sel matches 6 if score @s st_cur matches 30 if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
+execute if score @s cl_sel matches 6 if score @s st_cur matches 30 if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
+execute if score @s cl_sel matches 6 if score @s st_cur matches 30 if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
+execute if score @s cl_sel matches 6 if score @s st_cur matches 30 if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
+execute if score @s cl_sel matches 6 if score @s st_cur matches 30 if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
+execute if score @s cl_sel matches 6 if score @s st_cur matches 30 if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
+execute if score @s cl_sel matches 6 if score @s st_cur matches 30 if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
+execute if score @s cl_sel matches 6 if score @s st_cur matches 30 if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
+execute if score @s cl_sel matches 6 if score @s st_cur matches 30 if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
+execute if score @s cl_sel matches 6 if score @s st_cur matches 30 if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
+execute if score @s cl_sel matches 6 if score @s st_cur matches 30 if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
+execute if score @s cl_sel matches 6 if score @s st_cur matches 30 if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
+execute if score @s cl_sel matches 6 if score @s st_cur matches 30 if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
+execute if score @s cl_sel matches 6 if score @s st_cur matches 30 if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
+execute if score @s cl_sel matches 6 if score @s st_cur matches 30 if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
+execute if score @s cl_sel matches 6 if score @s st_cur matches 30 if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
+execute if score @s cl_sel matches 6 if score @s st_cur matches 30 if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
+execute if score @s cl_sel matches 6 if score @s st_cur matches 30 if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
+execute if score @s cl_sel matches 6 if score @s st_cur matches 31 if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
+execute if score @s cl_sel matches 6 if score @s st_cur matches 31 if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
+execute if score @s cl_sel matches 6 if score @s st_cur matches 31 if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
+execute if score @s cl_sel matches 6 if score @s st_cur matches 31 if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
+execute if score @s cl_sel matches 6 if score @s st_cur matches 31 if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
+execute if score @s cl_sel matches 6 if score @s st_cur matches 31 if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
+execute if score @s cl_sel matches 6 if score @s st_cur matches 31 if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
+execute if score @s cl_sel matches 6 if score @s st_cur matches 31 if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
+execute if score @s cl_sel matches 6 if score @s st_cur matches 31 if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
+execute if score @s cl_sel matches 6 if score @s st_cur matches 31 if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
+execute if score @s cl_sel matches 6 if score @s st_cur matches 31 if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
+execute if score @s cl_sel matches 6 if score @s st_cur matches 31 if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
+execute if score @s cl_sel matches 6 if score @s st_cur matches 31 if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
+execute if score @s cl_sel matches 6 if score @s st_cur matches 31 if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
+execute if score @s cl_sel matches 6 if score @s st_cur matches 31 if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
+execute if score @s cl_sel matches 6 if score @s st_cur matches 31 if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
+execute if score @s cl_sel matches 6 if score @s st_cur matches 31 if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
+execute if score @s cl_sel matches 6 if score @s st_cur matches 31 if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
+execute if score @s cl_sel matches 6 if score @s st_cur matches 31 if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
+execute if score @s cl_sel matches 6 if score @s st_cur matches 31 if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
+execute if score @s cl_sel matches 6 if score @s st_cur matches 31 if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
+execute if score @s cl_sel matches 6 if score @s st_cur matches 31 if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
+execute if score @s cl_sel matches 6 if score @s st_cur matches 31 if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
+execute if score @s cl_sel matches 6 if score @s st_cur matches 31 if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
+execute if score @s cl_sel matches 6 if score @s st_cur matches 31 if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
+execute if score @s cl_sel matches 6 if score @s st_cur matches 31 if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
+execute if score @s cl_sel matches 6 if score @s st_cur matches 31 if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
+execute if score @s cl_sel matches 6 if score @s st_cur matches 31 if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
+execute if score @s cl_sel matches 6 if score @s st_cur matches 31 if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
+execute if score @s cl_sel matches 6 if score @s st_cur matches 31 if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
+execute if score @s cl_sel matches 6 if score @s st_cur matches 31 if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
+execute if score @s cl_sel matches 6 if score @s st_cur matches 31 if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
+execute if score @s cl_sel matches 6 if score @s st_cur matches 31 if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
+execute if score @s cl_sel matches 6 if score @s st_cur matches 31 if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
+execute if score @s cl_sel matches 6 if score @s st_cur matches 31 if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
+execute if score @s cl_sel matches 6 if score @s st_cur matches 31 if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
+execute if score @s cl_sel matches 6 if score @s st_cur matches 31 if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
+execute if score @s cl_sel matches 6 if score @s st_cur matches 31 if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
+execute if score @s cl_sel matches 6 if score @s st_cur matches 31 if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
+execute if score @s cl_sel matches 6 if score @s st_cur matches 32 if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
+execute if score @s cl_sel matches 6 if score @s st_cur matches 32 if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
+execute if score @s cl_sel matches 6 if score @s st_cur matches 32 if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
+execute if score @s cl_sel matches 6 if score @s st_cur matches 32 if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
+execute if score @s cl_sel matches 6 if score @s st_cur matches 32 if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
+execute if score @s cl_sel matches 6 if score @s st_cur matches 32 if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
+execute if score @s cl_sel matches 6 if score @s st_cur matches 32 if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
+execute if score @s cl_sel matches 6 if score @s st_cur matches 32 if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
+execute if score @s cl_sel matches 6 if score @s st_cur matches 32 if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
+execute if score @s cl_sel matches 6 if score @s st_cur matches 32 if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
+execute if score @s cl_sel matches 6 if score @s st_cur matches 32 if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
+execute if score @s cl_sel matches 6 if score @s st_cur matches 32 if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
+execute if score @s cl_sel matches 6 if score @s st_cur matches 32 if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
+execute if score @s cl_sel matches 6 if score @s st_cur matches 32 if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
+execute if score @s cl_sel matches 6 if score @s st_cur matches 32 if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
+execute if score @s cl_sel matches 6 if score @s st_cur matches 32 if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
+execute if score @s cl_sel matches 6 if score @s st_cur matches 32 if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
+execute if score @s cl_sel matches 6 if score @s st_cur matches 32 if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
+execute if score @s cl_sel matches 6 if score @s st_cur matches 32 if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
+execute if score @s cl_sel matches 6 if score @s st_cur matches 32 if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
+execute if score @s cl_sel matches 6 if score @s st_cur matches 32 if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
+execute if score @s cl_sel matches 6 if score @s st_cur matches 32 if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
+execute if score @s cl_sel matches 6 if score @s st_cur matches 32 if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
+execute if score @s cl_sel matches 6 if score @s st_cur matches 32 if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
+execute if score @s cl_sel matches 6 if score @s st_cur matches 32 if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
+execute if score @s cl_sel matches 6 if score @s st_cur matches 32 if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
+execute if score @s cl_sel matches 6 if score @s st_cur matches 32 if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
+execute if score @s cl_sel matches 6 if score @s st_cur matches 32 if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
+execute if score @s cl_sel matches 6 if score @s st_cur matches 32 if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
+execute if score @s cl_sel matches 6 if score @s st_cur matches 32 if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
+execute if score @s cl_sel matches 6 if score @s st_cur matches 32 if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
+execute if score @s cl_sel matches 6 if score @s st_cur matches 32 if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
+execute if score @s cl_sel matches 6 if score @s st_cur matches 32 if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
+execute if score @s cl_sel matches 6 if score @s st_cur matches 32 if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
+execute if score @s cl_sel matches 6 if score @s st_cur matches 32 if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
+execute if score @s cl_sel matches 6 if score @s st_cur matches 32 if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
+execute if score @s cl_sel matches 6 if score @s st_cur matches 32 if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
+execute if score @s cl_sel matches 6 if score @s st_cur matches 32 if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
+execute if score @s cl_sel matches 6 if score @s st_cur matches 32 if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
+execute if score @s cl_sel matches 6 if score @s st_cur matches 33 if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
+execute if score @s cl_sel matches 6 if score @s st_cur matches 33 if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
+execute if score @s cl_sel matches 6 if score @s st_cur matches 33 if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
+execute if score @s cl_sel matches 6 if score @s st_cur matches 33 if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
+execute if score @s cl_sel matches 6 if score @s st_cur matches 33 if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
+execute if score @s cl_sel matches 6 if score @s st_cur matches 33 if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
+execute if score @s cl_sel matches 6 if score @s st_cur matches 33 if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
+execute if score @s cl_sel matches 6 if score @s st_cur matches 33 if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
+execute if score @s cl_sel matches 6 if score @s st_cur matches 33 if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
+execute if score @s cl_sel matches 6 if score @s st_cur matches 33 if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
+execute if score @s cl_sel matches 6 if score @s st_cur matches 33 if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
+execute if score @s cl_sel matches 6 if score @s st_cur matches 33 if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
+execute if score @s cl_sel matches 6 if score @s st_cur matches 33 if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
+execute if score @s cl_sel matches 6 if score @s st_cur matches 33 if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
+execute if score @s cl_sel matches 6 if score @s st_cur matches 33 if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
+execute if score @s cl_sel matches 6 if score @s st_cur matches 33 if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
+execute if score @s cl_sel matches 6 if score @s st_cur matches 33 if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
+execute if score @s cl_sel matches 6 if score @s st_cur matches 33 if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
+execute if score @s cl_sel matches 6 if score @s st_cur matches 33 if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
+execute if score @s cl_sel matches 6 if score @s st_cur matches 33 if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
+execute if score @s cl_sel matches 6 if score @s st_cur matches 33 if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
+execute if score @s cl_sel matches 6 if score @s st_cur matches 33 if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
+execute if score @s cl_sel matches 6 if score @s st_cur matches 33 if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
+execute if score @s cl_sel matches 6 if score @s st_cur matches 33 if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
+execute if score @s cl_sel matches 6 if score @s st_cur matches 33 if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
+execute if score @s cl_sel matches 6 if score @s st_cur matches 33 if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
+execute if score @s cl_sel matches 6 if score @s st_cur matches 33 if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
+execute if score @s cl_sel matches 6 if score @s st_cur matches 33 if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
+execute if score @s cl_sel matches 6 if score @s st_cur matches 33 if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
+execute if score @s cl_sel matches 6 if score @s st_cur matches 33 if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
+execute if score @s cl_sel matches 6 if score @s st_cur matches 33 if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
+execute if score @s cl_sel matches 6 if score @s st_cur matches 33 if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
+execute if score @s cl_sel matches 6 if score @s st_cur matches 33 if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
+execute if score @s cl_sel matches 6 if score @s st_cur matches 33 if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
+execute if score @s cl_sel matches 6 if score @s st_cur matches 33 if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
+execute if score @s cl_sel matches 6 if score @s st_cur matches 33 if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
+execute if score @s cl_sel matches 6 if score @s st_cur matches 33 if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
+execute if score @s cl_sel matches 6 if score @s st_cur matches 33 if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
+execute if score @s cl_sel matches 6 if score @s st_cur matches 33 if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
+execute if score @s cl_sel matches 6 if score @s st_cur matches 34 if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
+execute if score @s cl_sel matches 6 if score @s st_cur matches 34 if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
+execute if score @s cl_sel matches 6 if score @s st_cur matches 34 if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
+execute if score @s cl_sel matches 6 if score @s st_cur matches 34 if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
+execute if score @s cl_sel matches 6 if score @s st_cur matches 34 if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
+execute if score @s cl_sel matches 6 if score @s st_cur matches 34 if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
+execute if score @s cl_sel matches 6 if score @s st_cur matches 34 if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
+execute if score @s cl_sel matches 6 if score @s st_cur matches 34 if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
+execute if score @s cl_sel matches 6 if score @s st_cur matches 34 if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
+execute if score @s cl_sel matches 6 if score @s st_cur matches 34 if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
+execute if score @s cl_sel matches 6 if score @s st_cur matches 34 if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
+execute if score @s cl_sel matches 6 if score @s st_cur matches 34 if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
+execute if score @s cl_sel matches 6 if score @s st_cur matches 34 if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
+execute if score @s cl_sel matches 6 if score @s st_cur matches 34 if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
+execute if score @s cl_sel matches 6 if score @s st_cur matches 34 if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
+execute if score @s cl_sel matches 6 if score @s st_cur matches 34 if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
+execute if score @s cl_sel matches 6 if score @s st_cur matches 34 if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
+execute if score @s cl_sel matches 6 if score @s st_cur matches 34 if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
+execute if score @s cl_sel matches 6 if score @s st_cur matches 34 if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
+execute if score @s cl_sel matches 6 if score @s st_cur matches 34 if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
+execute if score @s cl_sel matches 6 if score @s st_cur matches 34 if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
+execute if score @s cl_sel matches 6 if score @s st_cur matches 34 if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
+execute if score @s cl_sel matches 6 if score @s st_cur matches 34 if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
+execute if score @s cl_sel matches 6 if score @s st_cur matches 34 if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
+execute if score @s cl_sel matches 6 if score @s st_cur matches 34 if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
+execute if score @s cl_sel matches 6 if score @s st_cur matches 34 if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
+execute if score @s cl_sel matches 6 if score @s st_cur matches 34 if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
+execute if score @s cl_sel matches 6 if score @s st_cur matches 34 if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
+execute if score @s cl_sel matches 6 if score @s st_cur matches 34 if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
+execute if score @s cl_sel matches 6 if score @s st_cur matches 34 if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
+execute if score @s cl_sel matches 6 if score @s st_cur matches 34 if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
+execute if score @s cl_sel matches 6 if score @s st_cur matches 34 if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
+execute if score @s cl_sel matches 6 if score @s st_cur matches 34 if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
+execute if score @s cl_sel matches 6 if score @s st_cur matches 34 if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
+execute if score @s cl_sel matches 6 if score @s st_cur matches 34 if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
+execute if score @s cl_sel matches 6 if score @s st_cur matches 34 if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
+execute if score @s cl_sel matches 6 if score @s st_cur matches 34 if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
+execute if score @s cl_sel matches 6 if score @s st_cur matches 34 if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
+execute if score @s cl_sel matches 6 if score @s st_cur matches 34 if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
+execute if score @s cl_sel matches 6 if score @s st_cur matches 35 if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
+execute if score @s cl_sel matches 6 if score @s st_cur matches 35 if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
+execute if score @s cl_sel matches 6 if score @s st_cur matches 35 if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
+execute if score @s cl_sel matches 6 if score @s st_cur matches 35 if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
+execute if score @s cl_sel matches 6 if score @s st_cur matches 35 if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
+execute if score @s cl_sel matches 6 if score @s st_cur matches 35 if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
+execute if score @s cl_sel matches 6 if score @s st_cur matches 35 if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
+execute if score @s cl_sel matches 6 if score @s st_cur matches 35 if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
+execute if score @s cl_sel matches 6 if score @s st_cur matches 35 if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
+execute if score @s cl_sel matches 6 if score @s st_cur matches 35 if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
+execute if score @s cl_sel matches 6 if score @s st_cur matches 35 if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
+execute if score @s cl_sel matches 6 if score @s st_cur matches 35 if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
+execute if score @s cl_sel matches 6 if score @s st_cur matches 35 if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
+execute if score @s cl_sel matches 6 if score @s st_cur matches 35 if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
+execute if score @s cl_sel matches 6 if score @s st_cur matches 35 if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
+execute if score @s cl_sel matches 6 if score @s st_cur matches 35 if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
+execute if score @s cl_sel matches 6 if score @s st_cur matches 35 if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
+execute if score @s cl_sel matches 6 if score @s st_cur matches 35 if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
+execute if score @s cl_sel matches 6 if score @s st_cur matches 35 if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
+execute if score @s cl_sel matches 6 if score @s st_cur matches 35 if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
+execute if score @s cl_sel matches 6 if score @s st_cur matches 35 if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
+execute if score @s cl_sel matches 6 if score @s st_cur matches 35 if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
+execute if score @s cl_sel matches 6 if score @s st_cur matches 35 if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
+execute if score @s cl_sel matches 6 if score @s st_cur matches 35 if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
+execute if score @s cl_sel matches 6 if score @s st_cur matches 35 if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
+execute if score @s cl_sel matches 6 if score @s st_cur matches 35 if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
+execute if score @s cl_sel matches 6 if score @s st_cur matches 35 if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
+execute if score @s cl_sel matches 6 if score @s st_cur matches 35 if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
+execute if score @s cl_sel matches 6 if score @s st_cur matches 35 if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
+execute if score @s cl_sel matches 6 if score @s st_cur matches 35 if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
+execute if score @s cl_sel matches 6 if score @s st_cur matches 35 if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
+execute if score @s cl_sel matches 6 if score @s st_cur matches 35 if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
+execute if score @s cl_sel matches 6 if score @s st_cur matches 35 if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
+execute if score @s cl_sel matches 6 if score @s st_cur matches 35 if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
+execute if score @s cl_sel matches 6 if score @s st_cur matches 35 if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
+execute if score @s cl_sel matches 6 if score @s st_cur matches 35 if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
+execute if score @s cl_sel matches 6 if score @s st_cur matches 35 if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
+execute if score @s cl_sel matches 6 if score @s st_cur matches 35 if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
+execute if score @s cl_sel matches 6 if score @s st_cur matches 35 if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
+execute if score @s cl_sel matches 6 if score @s st_cur matches 36 if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
+execute if score @s cl_sel matches 6 if score @s st_cur matches 36 if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
+execute if score @s cl_sel matches 6 if score @s st_cur matches 36 if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
+execute if score @s cl_sel matches 6 if score @s st_cur matches 36 if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
+execute if score @s cl_sel matches 6 if score @s st_cur matches 36 if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
+execute if score @s cl_sel matches 6 if score @s st_cur matches 36 if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
+execute if score @s cl_sel matches 6 if score @s st_cur matches 36 if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
+execute if score @s cl_sel matches 6 if score @s st_cur matches 36 if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
+execute if score @s cl_sel matches 6 if score @s st_cur matches 36 if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
+execute if score @s cl_sel matches 6 if score @s st_cur matches 36 if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
+execute if score @s cl_sel matches 6 if score @s st_cur matches 36 if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
+execute if score @s cl_sel matches 6 if score @s st_cur matches 36 if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
+execute if score @s cl_sel matches 6 if score @s st_cur matches 36 if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
+execute if score @s cl_sel matches 6 if score @s st_cur matches 36 if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
+execute if score @s cl_sel matches 6 if score @s st_cur matches 36 if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
+execute if score @s cl_sel matches 6 if score @s st_cur matches 36 if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
+execute if score @s cl_sel matches 6 if score @s st_cur matches 36 if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
+execute if score @s cl_sel matches 6 if score @s st_cur matches 36 if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
+execute if score @s cl_sel matches 6 if score @s st_cur matches 36 if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
+execute if score @s cl_sel matches 6 if score @s st_cur matches 36 if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
+execute if score @s cl_sel matches 6 if score @s st_cur matches 36 if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
+execute if score @s cl_sel matches 6 if score @s st_cur matches 36 if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
+execute if score @s cl_sel matches 6 if score @s st_cur matches 36 if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
+execute if score @s cl_sel matches 6 if score @s st_cur matches 36 if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
+execute if score @s cl_sel matches 6 if score @s st_cur matches 36 if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
+execute if score @s cl_sel matches 6 if score @s st_cur matches 36 if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
+execute if score @s cl_sel matches 6 if score @s st_cur matches 36 if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
+execute if score @s cl_sel matches 6 if score @s st_cur matches 36 if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
+execute if score @s cl_sel matches 6 if score @s st_cur matches 36 if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
+execute if score @s cl_sel matches 6 if score @s st_cur matches 36 if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
+execute if score @s cl_sel matches 6 if score @s st_cur matches 36 if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
+execute if score @s cl_sel matches 6 if score @s st_cur matches 36 if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
+execute if score @s cl_sel matches 6 if score @s st_cur matches 36 if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
+execute if score @s cl_sel matches 6 if score @s st_cur matches 36 if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
+execute if score @s cl_sel matches 6 if score @s st_cur matches 36 if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
+execute if score @s cl_sel matches 6 if score @s st_cur matches 36 if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
+execute if score @s cl_sel matches 6 if score @s st_cur matches 36 if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
+execute if score @s cl_sel matches 6 if score @s st_cur matches 36 if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
+execute if score @s cl_sel matches 6 if score @s st_cur matches 36 if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
+execute if score @s cl_sel matches 6 if score @s st_cur matches 37 if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
+execute if score @s cl_sel matches 6 if score @s st_cur matches 37 if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
+execute if score @s cl_sel matches 6 if score @s st_cur matches 37 if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
+execute if score @s cl_sel matches 6 if score @s st_cur matches 37 if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
+execute if score @s cl_sel matches 6 if score @s st_cur matches 37 if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
+execute if score @s cl_sel matches 6 if score @s st_cur matches 37 if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
+execute if score @s cl_sel matches 6 if score @s st_cur matches 37 if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
+execute if score @s cl_sel matches 6 if score @s st_cur matches 37 if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
+execute if score @s cl_sel matches 6 if score @s st_cur matches 37 if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
+execute if score @s cl_sel matches 6 if score @s st_cur matches 37 if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
+execute if score @s cl_sel matches 6 if score @s st_cur matches 37 if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
+execute if score @s cl_sel matches 6 if score @s st_cur matches 37 if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
+execute if score @s cl_sel matches 6 if score @s st_cur matches 37 if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
+execute if score @s cl_sel matches 6 if score @s st_cur matches 37 if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
+execute if score @s cl_sel matches 6 if score @s st_cur matches 37 if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
+execute if score @s cl_sel matches 6 if score @s st_cur matches 37 if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
+execute if score @s cl_sel matches 6 if score @s st_cur matches 37 if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
+execute if score @s cl_sel matches 6 if score @s st_cur matches 37 if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
+execute if score @s cl_sel matches 6 if score @s st_cur matches 37 if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
+execute if score @s cl_sel matches 6 if score @s st_cur matches 37 if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
+execute if score @s cl_sel matches 6 if score @s st_cur matches 37 if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
+execute if score @s cl_sel matches 6 if score @s st_cur matches 37 if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
+execute if score @s cl_sel matches 6 if score @s st_cur matches 37 if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
+execute if score @s cl_sel matches 6 if score @s st_cur matches 37 if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
+execute if score @s cl_sel matches 6 if score @s st_cur matches 37 if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
+execute if score @s cl_sel matches 6 if score @s st_cur matches 37 if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
+execute if score @s cl_sel matches 6 if score @s st_cur matches 37 if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
+execute if score @s cl_sel matches 6 if score @s st_cur matches 37 if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
+execute if score @s cl_sel matches 6 if score @s st_cur matches 37 if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
+execute if score @s cl_sel matches 6 if score @s st_cur matches 37 if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
+execute if score @s cl_sel matches 6 if score @s st_cur matches 37 if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
+execute if score @s cl_sel matches 6 if score @s st_cur matches 37 if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
+execute if score @s cl_sel matches 6 if score @s st_cur matches 37 if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
+execute if score @s cl_sel matches 6 if score @s st_cur matches 37 if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
+execute if score @s cl_sel matches 6 if score @s st_cur matches 37 if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
+execute if score @s cl_sel matches 6 if score @s st_cur matches 37 if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
+execute if score @s cl_sel matches 6 if score @s st_cur matches 37 if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
+execute if score @s cl_sel matches 6 if score @s st_cur matches 37 if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
+execute if score @s cl_sel matches 6 if score @s st_cur matches 37 if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
+execute if score @s cl_sel matches 6 if score @s st_cur matches 38 if entity @s[tag=sub_logistico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 37
+execute if score @s cl_sel matches 6 if score @s st_cur matches 38 if entity @s[tag=sub_encantador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 36
+execute if score @s cl_sel matches 6 if score @s st_cur matches 38 if entity @s[tag=sub_botanico] if score @s perks_next matches -1 run scoreboard players set @s perks_next 35
+execute if score @s cl_sel matches 6 if score @s st_cur matches 38 if entity @s[tag=sub_cocinero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 34
+execute if score @s cl_sel matches 6 if score @s st_cur matches 38 if entity @s[tag=sub_organizer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 33
+execute if score @s cl_sel matches 6 if score @s st_cur matches 38 if entity @s[tag=sub_machinery] if score @s perks_next matches -1 run scoreboard players set @s perks_next 32
+execute if score @s cl_sel matches 6 if score @s st_cur matches 38 if entity @s[tag=sub_farmer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 31
+execute if score @s cl_sel matches 6 if score @s st_cur matches 38 if entity @s[tag=sub_cartografo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 30
+execute if score @s cl_sel matches 6 if score @s st_cur matches 38 if entity @s[tag=sub_game_master] if score @s perks_next matches -1 run scoreboard players set @s perks_next 29
+execute if score @s cl_sel matches 6 if score @s st_cur matches 38 if entity @s[tag=sub_investigador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 28
+execute if score @s cl_sel matches 6 if score @s st_cur matches 38 if entity @s[tag=sub_lider_faccion] if score @s perks_next matches -1 run scoreboard players set @s perks_next 27
+execute if score @s cl_sel matches 6 if score @s st_cur matches 38 if entity @s[tag=sub_mercader] if score @s perks_next matches -1 run scoreboard players set @s perks_next 26
+execute if score @s cl_sel matches 6 if score @s st_cur matches 38 if entity @s[tag=sub_cronista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 25
+execute if score @s cl_sel matches 6 if score @s st_cur matches 38 if entity @s[tag=sub_bardo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 24
+execute if score @s cl_sel matches 6 if score @s st_cur matches 38 if entity @s[tag=sub_storyteller] if score @s perks_next matches -1 run scoreboard players set @s perks_next 23
+execute if score @s cl_sel matches 6 if score @s st_cur matches 38 if entity @s[tag=sub_roleplayer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 22
+execute if score @s cl_sel matches 6 if score @s st_cur matches 38 if entity @s[tag=sub_lore_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 21
+execute if score @s cl_sel matches 6 if score @s st_cur matches 38 if entity @s[tag=sub_herrero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 20
+execute if score @s cl_sel matches 6 if score @s st_cur matches 38 if entity @s[tag=sub_comandante] if score @s perks_next matches -1 run scoreboard players set @s perks_next 19
+execute if score @s cl_sel matches 6 if score @s st_cur matches 38 if entity @s[tag=sub_cazador_jefes] if score @s perks_next matches -1 run scoreboard players set @s perks_next 18
+execute if score @s cl_sel matches 6 if score @s st_cur matches 38 if entity @s[tag=sub_domador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 17
+execute if score @s cl_sel matches 6 if score @s st_cur matches 38 if entity @s[tag=sub_asesino] if score @s perks_next matches -1 run scoreboard players set @s perks_next 16
+execute if score @s cl_sel matches 6 if score @s st_cur matches 38 if entity @s[tag=sub_mago_batalla] if score @s perks_next matches -1 run scoreboard players set @s perks_next 15
+execute if score @s cl_sel matches 6 if score @s st_cur matches 38 if entity @s[tag=sub_arquero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 14
+execute if score @s cl_sel matches 6 if score @s st_cur matches 38 if entity @s[tag=sub_healer] if score @s perks_next matches -1 run scoreboard players set @s perks_next 13
+execute if score @s cl_sel matches 6 if score @s st_cur matches 38 if entity @s[tag=sub_tanque] if score @s perks_next matches -1 run scoreboard players set @s perks_next 12
+execute if score @s cl_sel matches 6 if score @s st_cur matches 38 if entity @s[tag=sub_pve] if score @s perks_next matches -1 run scoreboard players set @s perks_next 11
+execute if score @s cl_sel matches 6 if score @s st_cur matches 38 if entity @s[tag=sub_pvp] if score @s perks_next matches -1 run scoreboard players set @s perks_next 10
+execute if score @s cl_sel matches 6 if score @s st_cur matches 38 if entity @s[tag=sub_escultor] if score @s perks_next matches -1 run scoreboard players set @s perks_next 9
+execute if score @s cl_sel matches 6 if score @s st_cur matches 38 if entity @s[tag=sub_naviero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 8
+execute if score @s cl_sel matches 6 if score @s st_cur matches 38 if entity @s[tag=sub_espeleologo] if score @s perks_next matches -1 run scoreboard players set @s perks_next 7
+execute if score @s cl_sel matches 6 if score @s st_cur matches 38 if entity @s[tag=sub_aplanador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 6
+execute if score @s cl_sel matches 6 if score @s st_cur matches 38 if entity @s[tag=sub_ingeniero_civil] if score @s perks_next matches -1 run scoreboard players set @s perks_next 5
+execute if score @s cl_sel matches 6 if score @s st_cur matches 38 if entity @s[tag=sub_arquitecto_medieval] if score @s perks_next matches -1 run scoreboard players set @s perks_next 4
+execute if score @s cl_sel matches 6 if score @s st_cur matches 38 if entity @s[tag=sub_paisajista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 3
+execute if score @s cl_sel matches 6 if score @s st_cur matches 38 if entity @s[tag=sub_builder] if score @s perks_next matches -1 run scoreboard players set @s perks_next 2
+execute if score @s cl_sel matches 6 if score @s st_cur matches 38 if entity @s[tag=sub_decorador] if score @s perks_next matches -1 run scoreboard players set @s perks_next 1
+execute if score @s cl_sel matches 6 if score @s st_cur matches 38 if entity @s[tag=sub_minero] if score @s perks_next matches -1 run scoreboard players set @s perks_next 0
+execute if score @s cl_sel matches 6 if score @s st_cur matches 38 if entity @s[tag=sub_alquimista] if score @s perks_next matches -1 run scoreboard players set @s perks_next 38
+execute if score @s perks_next matches 0.. run scoreboard players operation @s st_cur = @s perks_next
 execute if score @s perks_next matches 0 run openguiscreen clases_perks_sub_minero
 execute if score @s perks_next matches 1 run openguiscreen clases_perks_sub_decorador
 execute if score @s perks_next matches 2 run openguiscreen clases_perks_sub_builder

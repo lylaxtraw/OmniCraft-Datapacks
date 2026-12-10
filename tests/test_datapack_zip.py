@@ -20,6 +20,20 @@ class DatapackArchiveTests(unittest.TestCase):
     def tearDownClass(cls):
         cls.zip_file.close()
 
+    def test_navegacion_usa_st_cur(self):
+        base = "data/clases/functions/menu/"
+        for n in ("skilltree_next", "skilltree_previous", "perks_next", "perks_previous"):
+            txt = self.zip_file.read(base + n + ".mcfunction").decode()
+            self.assertIn("if score @s st_cur matches", txt, n)
+            self.assertIn("operation @s st_cur", txt, n)
+
+    def test_nombres_faccion_aplicados(self):
+        load = self.zip_file.read("data/clases/functions/load.mcfunction").decode()
+        self.assertIn("function clases:admin/faccion/aplicar_nombres", load)
+        self.assertIn("objectives add st_cur", load)
+        ap = self.zip_file.read("data/clases/functions/admin/faccion/aplicar_nombres.mcfunction").decode()
+        self.assertIn("team modify fac_c_01 prefix", ap)
+
     def test_only_delivery_zip_is_at_repository_root(self):
         self.assertEqual(list(ROOT.glob("*.zip")), [ARCHIVE])
 
