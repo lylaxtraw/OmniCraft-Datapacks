@@ -34,6 +34,23 @@ class DatapackArchiveTests(unittest.TestCase):
         ap = self.zip_file.read("data/clases/functions/admin/faccion/aplicar_nombres.mcfunction").decode()
         self.assertIn("team modify fac_c_01 prefix", ap)
 
+    def test_xp_sin_limite_y_casual_por_nivel(self):
+        import json
+        for c in ("cl_casual", "cl_constructor", "cl_luchador", "cl_roleador", "cl_tecnico", "cl_terreneitor"):
+            d = json.loads(self.zip_file.read(f"data/clases/puffish_skills/categories/{c}/experience.json"))
+            self.assertNotIn("level_limit", d, c)
+            self.assertEqual(d["experience_per_level"]["type"], "expression", c)
+        seg = self.zip_file.read("data/clases/functions/perks/casual/segundo.mcfunction").decode()
+        self.assertIn("casual_picks = @s cl_casual", seg)
+        self.assertIn("casual_vida matches 40 ", seg)
+        self.assertNotIn("/= #10", seg)
+
+    def test_rtp_trigger_para_todos(self):
+        tick = self.zip_file.read("data/clases/functions/tick.mcfunction").decode()
+        self.assertIn("scoreboard players enable @a rtp", tick)
+        load = self.zip_file.read("data/clases/functions/load.mcfunction").decode()
+        self.assertIn("objectives add rtp trigger", load)
+
     def test_only_delivery_zip_is_at_repository_root(self):
         self.assertEqual(list(ROOT.glob("*.zip")), [ARCHIVE])
 

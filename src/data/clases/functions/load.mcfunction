@@ -287,3 +287,5 @@ execute unless score #prank_teams_ready hcfg matches 1 run function clases:prank
 scoreboard players set #prank_teams_ready hcfg 1
 execute unless score #names_ver hcfg matches 1406559840 run function clases:admin/faccion/aplicar_nombres
 scoreboard objectives add st_cur dummy
+scoreboard objectives add rtp trigger
+scoreboard objectives add rtp_cd dummy
