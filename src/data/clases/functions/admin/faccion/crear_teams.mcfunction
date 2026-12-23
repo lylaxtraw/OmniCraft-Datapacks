@@ -18,22 +18,22 @@ team modify fac_x_01 color green
 team modify fac_x_01 prefix {"text":"[Sundowners] ✪ Terreneitor ","color":"green"}
 team add fac_c_02
 team modify fac_c_02 color gold
-team modify fac_c_02 prefix {"text":"[F02] ▣ Constructor ","color":"gold"}
+team modify fac_c_02 prefix {"text":"[Caguamigos] ▣ Constructor ","color":"gold"}
 team add fac_l_02
 team modify fac_l_02 color red
-team modify fac_l_02 prefix {"text":"[F02] ⚔ Luchador ","color":"red"}
+team modify fac_l_02 prefix {"text":"[Caguamigos] ⚔ Luchador ","color":"red"}
 team add fac_r_02
 team modify fac_r_02 color light_purple
-team modify fac_r_02 prefix {"text":"[F02] ✦ Roleador ","color":"light_purple"}
+team modify fac_r_02 prefix {"text":"[Caguamigos] ✦ Roleador ","color":"light_purple"}
 team add fac_t_02
 team modify fac_t_02 color aqua
-team modify fac_t_02 prefix {"text":"[F02] ⚙ Técnico ","color":"aqua"}
+team modify fac_t_02 prefix {"text":"[Caguamigos] ⚙ Técnico ","color":"aqua"}
 team add fac_s_02
 team modify fac_s_02 color gray
-team modify fac_s_02 prefix {"text":"[F02] ☕ Casual ","color":"gray"}
+team modify fac_s_02 prefix {"text":"[Caguamigos] ☕ Casual ","color":"gray"}
 team add fac_x_02
 team modify fac_x_02 color green
-team modify fac_x_02 prefix {"text":"[F02] ✪ Terreneitor ","color":"green"}
+team modify fac_x_02 prefix {"text":"[Caguamigos] ✪ Terreneitor ","color":"green"}
 team add fac_c_03
 team modify fac_c_03 color gold
 team modify fac_c_03 prefix {"text":"[F03] ▣ Constructor ","color":"gold"}
