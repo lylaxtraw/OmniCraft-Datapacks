@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "silentgear:helmet",
+      "required": false
+    },
+    {
+      "id": "silentgear:chestplate",
+      "required": false
+    },
+    {
+      "id": "silentgear:leggings",
+      "required": false
+    },
+    {
+      "id": "silentgear:boots",
+      "required": false
+    }
+  ]
+}

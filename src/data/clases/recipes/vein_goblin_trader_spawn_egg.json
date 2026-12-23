@@ -1,0 +1,30 @@
+{
+  "conditions": [
+    {
+      "type": "forge:item_exists",
+      "item": "goblintraders:vein_goblin_trader_spawn_egg"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "GSG",
+    "SXS",
+    "GSG"
+  ],
+  "key": {
+    "G": {
+      "item": "minecraft:gold_block"
+    },
+    "S": {
+      "item": "minecraft:netherite_scrap"
+    },
+    "X": {
+      "item": "minecraft:ghast_tear"
+    }
+  },
+  "result": {
+    "item": "goblintraders:vein_goblin_trader_spawn_egg",
+    "count": 1
+  }
+}

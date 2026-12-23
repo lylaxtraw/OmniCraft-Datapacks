@@ -345,3 +345,12 @@ scoreboard players remove @a[scores={conv_t=120..,conv_n=1..}] conv_n 1
 scoreboard players set @a[scores={conv_t=120..}] conv_t 0
 function clases:perks/segundo
 execute as @e[type=minecraft:armor_stand,tag=clases_aura_test] run function clases:admin/aura_test/sync
+# Reparar equipos de clase/facción perdidos (jugador sin equipo o solo con la insignia de prank vacía)
+execute as @a[team=] run function clases:general/sync_equipo
+execute as @a[team=p0_none] run function clases:general/sync_equipo
+execute as @a[team=p1_none] run function clases:general/sync_equipo
+execute as @a[team=p2_none] run function clases:general/sync_equipo
+execute as @a[team=p3_none] run function clases:general/sync_equipo
+execute as @a[team=p4_none] run function clases:general/sync_equipo
+execute as @a[team=p5_none] run function clases:general/sync_equipo
+execute as @a[team=p6_none] run function clases:general/sync_equipo

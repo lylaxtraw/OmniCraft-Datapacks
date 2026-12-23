@@ -1,0 +1,1 @@
+tellraw @s [{"text":"Te faltan materiales para la Fine Silk. ","color":"red"},{"text":"Necesitas 320 de hilo (tienes ","color":"gray"},{"score":{"name":"#hilo","objective":"clases_t"},"color":"yellow"},{"text":") y 256 ojos de araña (tienes ","color":"gray"},{"score":{"name":"#ojos","objective":"clases_t"},"color":"yellow"},{"text":").","color":"gray"}]

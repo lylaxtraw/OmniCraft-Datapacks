@@ -7,6 +7,8 @@ execute unless score @s cl_luchador matches 0.. run scoreboard players set @s cl
 execute unless score @s cl_roleador matches 0.. run scoreboard players set @s cl_roleador 0
 execute unless score @s cl_tecnico matches 0.. run scoreboard players set @s cl_tecnico 0
 execute unless score @s cl_casual matches 0.. run scoreboard players set @s cl_casual 0
+execute unless score @s casual_used matches 0.. run scoreboard players set @s casual_used 0
+execute unless score @s casual_picks matches 0.. run scoreboard players set @s casual_picks 0
 execute unless score @s cl_terreneitor matches 0.. run scoreboard players set @s cl_terreneitor 0
 execute unless score @s sub_minero matches 0.. run scoreboard players set @s sub_minero 0
 execute unless score @s sub_decorador matches 0.. run scoreboard players set @s sub_decorador 0

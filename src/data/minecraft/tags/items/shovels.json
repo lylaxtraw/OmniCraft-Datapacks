@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "silentgear:shovel",
+      "required": false
+    },
+    {
+      "id": "silentgear:paxel",
+      "required": false
+    },
+    {
+      "id": "silentgear:mattock",
+      "required": false
+    },
+    {
+      "id": "silentgear:excavator",
+      "required": false
+    }
+  ]
+}

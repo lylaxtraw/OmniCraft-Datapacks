@@ -289,3 +289,7 @@ execute unless score #names_ver hcfg matches 1406559840 run function clases:admi
 scoreboard objectives add st_cur dummy
 scoreboard objectives add rtp trigger
 scoreboard objectives add rtp_cd dummy
+
+# Reaplicar perks tras morir (los atributos se pierden al reaparecer)
+scoreboard objectives add clases_muerte deathCount
+scoreboard objectives add fine_silk trigger

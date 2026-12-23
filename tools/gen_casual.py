@@ -16,6 +16,10 @@ PERKS = [
     ("casual_xp", "ap_casual_xp", "puffish_attributes:experience", "805bb7fa-4976-5c2f-a030-3dd51235df25", "multiply_base", lambda n: f"{n/100:g}"),
 ]
 L = [
+    # Sin estos valores iniciales, "casual_picks > casual_used" nunca se cumple
+    # (Minecraft no compara marcadores sin valor) y el jugador no podia gastar puntos.
+    "execute unless score @s cl_casual matches 0.. run scoreboard players set @s cl_casual 0",
+    "execute unless score @s casual_used matches 0.. run scoreboard players set @s casual_used 0",
     "scoreboard players operation @s casual_picks = @s cl_casual",
     f"execute if score @s casual_picks matches {MAXP+1}.. run scoreboard players set @s casual_picks {MAXP}",
 ]

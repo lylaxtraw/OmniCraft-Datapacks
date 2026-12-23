@@ -221,6 +221,101 @@ class DatapackArchiveTests(unittest.TestCase):
         request = functions["data/clases/functions/pranks/solicitar.mcfunction"]
         self.assertIn("unless score #viernes hcfg matches 1", request)
 
+    def test_tags_silent_gear_para_specialities(self):
+        import json
+        tags = {
+            "minecraft": ("pickaxes", "axes", "shovels", "hoes"),
+            "specialities": ("melee_weapons", "ranged_weapons"),
+        }
+        with zipfile.ZipFile(ROOT / "custom.zip") as zf:
+            for ns, names in tags.items():
+                for name in names:
+                    data = json.loads(zf.read(f"data/{ns}/tags/items/{name}.json"))
+                    self.assertIs(data["replace"], False)
+                    self.assertTrue(data["values"])
+                    for v in data["values"]:
+                        self.assertTrue(v["id"].startswith(("silentgear:", "#forge:tools/")))
+                        self.assertIs(v["required"], False)
+
+    def test_casual_inicializa_marcadores(self):
+        with zipfile.ZipFile(ROOT / "custom.zip") as zf:
+            seg = zf.read("data/clases/functions/perks/casual/segundo.mcfunction").decode()
+            ini = zf.read("data/clases/functions/init.mcfunction").decode()
+        for text in (seg, ini):
+            self.assertIn("unless score @s casual_used matches 0.. run scoreboard players set @s casual_used 0", text)
+
+    def test_perks_se_reaplican_al_reaparecer(self):
+        with zipfile.ZipFile(ROOT / "custom.zip") as zf:
+            fn = zf.read("data/clases/functions/perks/al_reaparecer.mcfunction").decode()
+            load = zf.read("data/clases/functions/load.mcfunction").decode()
+            tick = zf.read("data/clases/functions/tick.mcfunction").decode()
+        self.assertIn("scoreboard objectives add clases_muerte deathCount", load)
+        self.assertIn("function clases:perks/al_reaparecer", tick)
+        for obj in ("ap_casual_vida", "ap_casual_danio", "ap_casual_velocidad", "ap_casual_xp"):
+            self.assertIn(f"scoreboard players set @s {obj} 0", fn)
+
+    def test_claim_public_sin_comandos_de_opac(self):
+        with zipfile.ZipFile(ROOT / "custom.zip") as zf:
+            fn = zf.read("data/clases/functions/admin/spawn/claim_public.mcfunction").decode()
+        for line in fn.splitlines():
+            if line.strip() and not line.startswith("#"):
+                self.assertTrue(line.startswith("tellraw "), line)
+
+    def test_sync_equipo_clase_faccion(self):
+        with zipfile.ZipFile(ROOT / "custom.zip") as zf:
+            rec = zf.read("data/clases/functions/general/recalcular.mcfunction").decode()
+            fn = zf.read("data/clases/functions/general/sync_equipo.mcfunction").decode()
+        self.assertIn("execute as @a[team=] run function clases:general/sync_equipo", rec)
+        for i in range(7):
+            self.assertIn(f"@a[team=p{i}_none] run function clases:general/sync_equipo", rec)
+        self.assertIn("function clases:admin/faccion/actualizar", fn)
+        self.assertIn("return 0", fn)
+
+
+    def test_proficiencies_cubren_mods(self):
+        base = "data/specialities/tags/items/"
+        def ids(n):
+            d = json.loads(self.zip_file.read(base + n + ".json"))
+            self.assertFalse(d["replace"], n)
+            return {v["id"] if isinstance(v, dict) else v for v in d["values"]}
+        sm = ids("smelted_metals")
+        for i in ("#forge:ingots", "#forge:gems", "#forge:glass", "minecraft:glass", "minecraft:stone",
+                  "minecraft:charcoal", "minecraft:cooked_beef", "minecraft:white_glazed_terracotta"):
+            self.assertIn(i, sm)
+        for piece in ("helmet", "chestplate", "leggings", "boots"):
+            self.assertIn("silentgear:" + piece, ids("heavy_armor"))
+        self.assertIn("silentgear:shield", ids("smithing_items"))
+        self.assertIn("#forge:tools/bows", ids("ranged_weapons"))
+        # sin ciclos: nunca referenciar forge:tools/* desde los tags vanilla de herramientas
+        for t in ("pickaxes", "axes", "shovels", "hoes"):
+            raw = self.zip_file.read(f"data/minecraft/tags/items/{t}.json").decode()
+            self.assertNotIn("forge:tools", raw, t)
+
+
+    def test_fine_silk_y_huevos_goblin(self):
+        import json
+        with zipfile.ZipFile(ROOT / "custom.zip") as zf:
+            fn = zf.read("data/clases/functions/crafteo/fine_silk.mcfunction").decode()
+            tick = zf.read("data/clases/functions/tick.mcfunction").decode()
+            load = zf.read("data/clases/functions/load.mcfunction").decode()
+            self.assertIn("scoreboard objectives add fine_silk trigger", load)
+            self.assertIn("function clases:crafteo/fine_silk", tick)
+            dar = zf.read("data/clases/functions/crafteo/fine_silk_dar.mcfunction").decode()
+            zf.read("data/clases/functions/crafteo/fine_silk_faltan.mcfunction")
+            self.assertIn("matches 320..", fn)
+            self.assertIn("matches 256..", fn)
+            self.assertIn("function clases:crafteo/fine_silk_dar", fn)
+            self.assertIn("clear @s minecraft:string 320", dar)
+            self.assertIn("clear @s minecraft:spider_eye 256", dar)
+            self.assertLess(dar.index("give @s silentgear:fine_silk"), dar.index("clear @s minecraft:string 320"))
+            for name in ("goblin_trader_spawn_egg", "vein_goblin_trader_spawn_egg"):
+                r = json.loads(zf.read(f"data/clases/recipes/{name}.json"))
+                self.assertEqual(r["conditions"][0]["type"], "forge:item_exists")
+                self.assertEqual(r["type"], "minecraft:crafting_shaped")
+                self.assertEqual(len(r["pattern"]), 3)
+                used = set("".join(r["pattern"]))
+                self.assertEqual(used, set(r["key"]))
+
 
 if __name__ == "__main__":
     unittest.main()

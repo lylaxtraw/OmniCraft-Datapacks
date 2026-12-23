@@ -1,0 +1,30 @@
+{
+  "conditions": [
+    {
+      "type": "forge:item_exists",
+      "item": "goblintraders:goblin_trader_spawn_egg"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "EDE",
+    "DXD",
+    "EDE"
+  ],
+  "key": {
+    "E": {
+      "item": "minecraft:emerald_block"
+    },
+    "D": {
+      "item": "minecraft:diamond"
+    },
+    "X": {
+      "item": "minecraft:egg"
+    }
+  },
+  "result": {
+    "item": "goblintraders:goblin_trader_spawn_egg",
+    "count": 1
+  }
+}
