@@ -1,3 +1,5 @@
+execute unless score @s cl_casual matches 0.. run scoreboard players set @s cl_casual 0
+execute unless score @s casual_used matches 0.. run scoreboard players set @s casual_used 0
 scoreboard players operation @s casual_picks = @s cl_casual
 execute if score @s casual_picks matches 41.. run scoreboard players set @s casual_picks 40
 execute if score @s casual_vida matches 1 unless score @s ap_casual_vida matches 1 run attribute @s minecraft:generic.max_health modifier remove 121c7cc9-1ca4-5944-afb0-bf8af8a289e5

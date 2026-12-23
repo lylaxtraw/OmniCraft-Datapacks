@@ -64,3 +64,10 @@ scoreboard players enable @a rtp
 scoreboard players remove @a[scores={rtp_cd=1..}] rtp_cd 1
 execute as @a[scores={rtp=1..}] at @s run function clases:admin/spawn/rtp_trigger
 scoreboard players set @a[scores={rtp=1..}] rtp 0
+
+# Reaplicar perks tras morir
+execute as @a[scores={clases_muerte=1..}] run function clases:perks/al_reaparecer
+# /trigger fine_silk: 5 stacks de hilo + 4 stacks de ojos de araña -> 1 Fine Silk (sin OP)
+scoreboard players enable @a fine_silk
+execute as @a[scores={fine_silk=1..}] run function clases:crafteo/fine_silk
+scoreboard players set @a[scores={fine_silk=1..}] fine_silk 0

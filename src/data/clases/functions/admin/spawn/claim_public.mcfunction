@@ -1,6 +1,6 @@
-scoreboard players set #claim_created hcfg 0
-execute if score #spawn_claim_done spawn_claim_done matches 1 run tellraw @s {"text":"El claim público del spawn ya fue generado.","color":"yellow"}
-execute unless score #spawn_claim_done spawn_claim_done matches 1 store success score #claim_created spawn_claim_done run oclaims server claim from-block-pos ~-1000 ~-1000 to-block-pos ~1000 ~1000
-execute if score #claim_created spawn_claim_done matches 1 run scoreboard players set #spawn_claim_done spawn_claim_done 1
-execute if score #claim_created spawn_claim_done matches 1 run tellraw @s {"text":"Claim del servidor creado alrededor del spawn. Para acceso público, configura OPAC Server claim > Full access = Every (E).","color":"green"}
-execute unless score #spawn_claim_done spawn_claim_done matches 1 run tellraw @s {"text":"No se pudo crear el claim. Revisa permisos de OPAC y maxSingleClaimActionSize >= 16000; no se marcó como creado.","color":"red"}
+# El comando de OPAC no puede ir dentro de una funcion: al cargar el datapack el
+# servidor aun no existe y OPAC falla ("Failed to load function"). Se ejecuta a mano.
+tellraw @s [{"text":"[Spawn] Crea el claim del servidor a mano (una sola vez), parado en el spawn:","color":"yellow"}]
+tellraw @s [{"text":"  1) ","color":"gray"},{"text":"[Copiar comando de claim]","color":"green","clickEvent":{"action":"suggest_command","value":"/openpac-claims server claim from-block-pos ~-1000 ~-1000 to-block-pos ~1000 ~1000"},"hoverEvent":{"action":"show_text","contents":"Pone el comando en el chat; revisa y presiona Enter"}}]
+tellraw @s [{"text":"  2) Abre el menu de OPAC (tecla ' ), entra a la config del claim del servidor y deja el acceso de todos los jugadores (Every) para interactuar, abrir y construir.","color":"gray"}]
+tellraw @s [{"text":"  Si el claim ya existe, solo haz el paso 2.","color":"gray"}]

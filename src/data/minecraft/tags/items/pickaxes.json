@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "silentgear:pickaxe",
+      "required": false
+    },
+    {
+      "id": "silentgear:paxel",
+      "required": false
+    },
+    {
+      "id": "silentgear:hammer",
+      "required": false
+    },
+    {
+      "id": "silentgear:prospector_hammer",
+      "required": false
+    }
+  ]
+}
