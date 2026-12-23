@@ -36,22 +36,22 @@ team modify p0f_x_01 color green
 team modify p0f_x_01 prefix [{"text":"[P0] ","color":"aqua"},{"text":"[Sundowners] ✪ Terreneitor ","color":"green"}]
 team add p0f_c_02
 team modify p0f_c_02 color gold
-team modify p0f_c_02 prefix [{"text":"[P0] ","color":"aqua"},{"text":"[F02] ▣ Constructor ","color":"gold"}]
+team modify p0f_c_02 prefix [{"text":"[P0] ","color":"aqua"},{"text":"[Caguamigos] ▣ Constructor ","color":"gold"}]
 team add p0f_l_02
 team modify p0f_l_02 color red
-team modify p0f_l_02 prefix [{"text":"[P0] ","color":"aqua"},{"text":"[F02] ⚔ Luchador ","color":"red"}]
+team modify p0f_l_02 prefix [{"text":"[P0] ","color":"aqua"},{"text":"[Caguamigos] ⚔ Luchador ","color":"red"}]
 team add p0f_r_02
 team modify p0f_r_02 color light_purple
-team modify p0f_r_02 prefix [{"text":"[P0] ","color":"aqua"},{"text":"[F02] ✦ Roleador ","color":"light_purple"}]
+team modify p0f_r_02 prefix [{"text":"[P0] ","color":"aqua"},{"text":"[Caguamigos] ✦ Roleador ","color":"light_purple"}]
 team add p0f_t_02
 team modify p0f_t_02 color aqua
-team modify p0f_t_02 prefix [{"text":"[P0] ","color":"aqua"},{"text":"[F02] ⚙ Técnico ","color":"aqua"}]
+team modify p0f_t_02 prefix [{"text":"[P0] ","color":"aqua"},{"text":"[Caguamigos] ⚙ Técnico ","color":"aqua"}]
 team add p0f_s_02
 team modify p0f_s_02 color gray
-team modify p0f_s_02 prefix [{"text":"[P0] ","color":"aqua"},{"text":"[F02] ☕ Casual ","color":"gray"}]
+team modify p0f_s_02 prefix [{"text":"[P0] ","color":"aqua"},{"text":"[Caguamigos] ☕ Casual ","color":"gray"}]
 team add p0f_x_02
 team modify p0f_x_02 color green
-team modify p0f_x_02 prefix [{"text":"[P0] ","color":"aqua"},{"text":"[F02] ✪ Terreneitor ","color":"green"}]
+team modify p0f_x_02 prefix [{"text":"[P0] ","color":"aqua"},{"text":"[Caguamigos] ✪ Terreneitor ","color":"green"}]
 team add p0f_c_03
 team modify p0f_c_03 color gold
 team modify p0f_c_03 prefix [{"text":"[P0] ","color":"aqua"},{"text":"[F03] ▣ Constructor ","color":"gold"}]
@@ -347,22 +347,22 @@ team modify p1f_x_01 color green
 team modify p1f_x_01 prefix [{"text":"[P1] ","color":"green"},{"text":"[Sundowners] ✪ Terreneitor ","color":"green"}]
 team add p1f_c_02
 team modify p1f_c_02 color gold
-team modify p1f_c_02 prefix [{"text":"[P1] ","color":"green"},{"text":"[F02] ▣ Constructor ","color":"gold"}]
+team modify p1f_c_02 prefix [{"text":"[P1] ","color":"green"},{"text":"[Caguamigos] ▣ Constructor ","color":"gold"}]
 team add p1f_l_02
 team modify p1f_l_02 color red
-team modify p1f_l_02 prefix [{"text":"[P1] ","color":"green"},{"text":"[F02] ⚔ Luchador ","color":"red"}]
+team modify p1f_l_02 prefix [{"text":"[P1] ","color":"green"},{"text":"[Caguamigos] ⚔ Luchador ","color":"red"}]
 team add p1f_r_02
 team modify p1f_r_02 color light_purple
-team modify p1f_r_02 prefix [{"text":"[P1] ","color":"green"},{"text":"[F02] ✦ Roleador ","color":"light_purple"}]
+team modify p1f_r_02 prefix [{"text":"[P1] ","color":"green"},{"text":"[Caguamigos] ✦ Roleador ","color":"light_purple"}]
 team add p1f_t_02
 team modify p1f_t_02 color aqua
-team modify p1f_t_02 prefix [{"text":"[P1] ","color":"green"},{"text":"[F02] ⚙ Técnico ","color":"aqua"}]
+team modify p1f_t_02 prefix [{"text":"[P1] ","color":"green"},{"text":"[Caguamigos] ⚙ Técnico ","color":"aqua"}]
 team add p1f_s_02
 team modify p1f_s_02 color gray
-team modify p1f_s_02 prefix [{"text":"[P1] ","color":"green"},{"text":"[F02] ☕ Casual ","color":"gray"}]
+team modify p1f_s_02 prefix [{"text":"[P1] ","color":"green"},{"text":"[Caguamigos] ☕ Casual ","color":"gray"}]
 team add p1f_x_02
 team modify p1f_x_02 color green
-team modify p1f_x_02 prefix [{"text":"[P1] ","color":"green"},{"text":"[F02] ✪ Terreneitor ","color":"green"}]
+team modify p1f_x_02 prefix [{"text":"[P1] ","color":"green"},{"text":"[Caguamigos] ✪ Terreneitor ","color":"green"}]
 team add p1f_c_03
 team modify p1f_c_03 color gold
 team modify p1f_c_03 prefix [{"text":"[P1] ","color":"green"},{"text":"[F03] ▣ Constructor ","color":"gold"}]
@@ -658,22 +658,22 @@ team modify p2f_x_01 color green
 team modify p2f_x_01 prefix [{"text":"[P2] ","color":"yellow"},{"text":"[Sundowners] ✪ Terreneitor ","color":"green"}]
 team add p2f_c_02
 team modify p2f_c_02 color gold
-team modify p2f_c_02 prefix [{"text":"[P2] ","color":"yellow"},{"text":"[F02] ▣ Constructor ","color":"gold"}]
+team modify p2f_c_02 prefix [{"text":"[P2] ","color":"yellow"},{"text":"[Caguamigos] ▣ Constructor ","color":"gold"}]
 team add p2f_l_02
 team modify p2f_l_02 color red
-team modify p2f_l_02 prefix [{"text":"[P2] ","color":"yellow"},{"text":"[F02] ⚔ Luchador ","color":"red"}]
+team modify p2f_l_02 prefix [{"text":"[P2] ","color":"yellow"},{"text":"[Caguamigos] ⚔ Luchador ","color":"red"}]
 team add p2f_r_02
 team modify p2f_r_02 color light_purple
-team modify p2f_r_02 prefix [{"text":"[P2] ","color":"yellow"},{"text":"[F02] ✦ Roleador ","color":"light_purple"}]
+team modify p2f_r_02 prefix [{"text":"[P2] ","color":"yellow"},{"text":"[Caguamigos] ✦ Roleador ","color":"light_purple"}]
 team add p2f_t_02
 team modify p2f_t_02 color aqua
-team modify p2f_t_02 prefix [{"text":"[P2] ","color":"yellow"},{"text":"[F02] ⚙ Técnico ","color":"aqua"}]
+team modify p2f_t_02 prefix [{"text":"[P2] ","color":"yellow"},{"text":"[Caguamigos] ⚙ Técnico ","color":"aqua"}]
 team add p2f_s_02
 team modify p2f_s_02 color gray
-team modify p2f_s_02 prefix [{"text":"[P2] ","color":"yellow"},{"text":"[F02] ☕ Casual ","color":"gray"}]
+team modify p2f_s_02 prefix [{"text":"[P2] ","color":"yellow"},{"text":"[Caguamigos] ☕ Casual ","color":"gray"}]
 team add p2f_x_02
 team modify p2f_x_02 color green
-team modify p2f_x_02 prefix [{"text":"[P2] ","color":"yellow"},{"text":"[F02] ✪ Terreneitor ","color":"green"}]
+team modify p2f_x_02 prefix [{"text":"[P2] ","color":"yellow"},{"text":"[Caguamigos] ✪ Terreneitor ","color":"green"}]
 team add p2f_c_03
 team modify p2f_c_03 color gold
 team modify p2f_c_03 prefix [{"text":"[P2] ","color":"yellow"},{"text":"[F03] ▣ Constructor ","color":"gold"}]
@@ -969,22 +969,22 @@ team modify p3f_x_01 color green
 team modify p3f_x_01 prefix [{"text":"[P3] ","color":"gold"},{"text":"[Sundowners] ✪ Terreneitor ","color":"green"}]
 team add p3f_c_02
 team modify p3f_c_02 color gold
-team modify p3f_c_02 prefix [{"text":"[P3] ","color":"gold"},{"text":"[F02] ▣ Constructor ","color":"gold"}]
+team modify p3f_c_02 prefix [{"text":"[P3] ","color":"gold"},{"text":"[Caguamigos] ▣ Constructor ","color":"gold"}]
 team add p3f_l_02
 team modify p3f_l_02 color red
-team modify p3f_l_02 prefix [{"text":"[P3] ","color":"gold"},{"text":"[F02] ⚔ Luchador ","color":"red"}]
+team modify p3f_l_02 prefix [{"text":"[P3] ","color":"gold"},{"text":"[Caguamigos] ⚔ Luchador ","color":"red"}]
 team add p3f_r_02
 team modify p3f_r_02 color light_purple
-team modify p3f_r_02 prefix [{"text":"[P3] ","color":"gold"},{"text":"[F02] ✦ Roleador ","color":"light_purple"}]
+team modify p3f_r_02 prefix [{"text":"[P3] ","color":"gold"},{"text":"[Caguamigos] ✦ Roleador ","color":"light_purple"}]
 team add p3f_t_02
 team modify p3f_t_02 color aqua
-team modify p3f_t_02 prefix [{"text":"[P3] ","color":"gold"},{"text":"[F02] ⚙ Técnico ","color":"aqua"}]
+team modify p3f_t_02 prefix [{"text":"[P3] ","color":"gold"},{"text":"[Caguamigos] ⚙ Técnico ","color":"aqua"}]
 team add p3f_s_02
 team modify p3f_s_02 color gray
-team modify p3f_s_02 prefix [{"text":"[P3] ","color":"gold"},{"text":"[F02] ☕ Casual ","color":"gray"}]
+team modify p3f_s_02 prefix [{"text":"[P3] ","color":"gold"},{"text":"[Caguamigos] ☕ Casual ","color":"gray"}]
 team add p3f_x_02
 team modify p3f_x_02 color green
-team modify p3f_x_02 prefix [{"text":"[P3] ","color":"gold"},{"text":"[F02] ✪ Terreneitor ","color":"green"}]
+team modify p3f_x_02 prefix [{"text":"[P3] ","color":"gold"},{"text":"[Caguamigos] ✪ Terreneitor ","color":"green"}]
 team add p3f_c_03
 team modify p3f_c_03 color gold
 team modify p3f_c_03 prefix [{"text":"[P3] ","color":"gold"},{"text":"[F03] ▣ Constructor ","color":"gold"}]
@@ -1280,22 +1280,22 @@ team modify p4f_x_01 color green
 team modify p4f_x_01 prefix [{"text":"[P4] ","color":"red"},{"text":"[Sundowners] ✪ Terreneitor ","color":"green"}]
 team add p4f_c_02
 team modify p4f_c_02 color gold
-team modify p4f_c_02 prefix [{"text":"[P4] ","color":"red"},{"text":"[F02] ▣ Constructor ","color":"gold"}]
+team modify p4f_c_02 prefix [{"text":"[P4] ","color":"red"},{"text":"[Caguamigos] ▣ Constructor ","color":"gold"}]
 team add p4f_l_02
 team modify p4f_l_02 color red
-team modify p4f_l_02 prefix [{"text":"[P4] ","color":"red"},{"text":"[F02] ⚔ Luchador ","color":"red"}]
+team modify p4f_l_02 prefix [{"text":"[P4] ","color":"red"},{"text":"[Caguamigos] ⚔ Luchador ","color":"red"}]
 team add p4f_r_02
 team modify p4f_r_02 color light_purple
-team modify p4f_r_02 prefix [{"text":"[P4] ","color":"red"},{"text":"[F02] ✦ Roleador ","color":"light_purple"}]
+team modify p4f_r_02 prefix [{"text":"[P4] ","color":"red"},{"text":"[Caguamigos] ✦ Roleador ","color":"light_purple"}]
 team add p4f_t_02
 team modify p4f_t_02 color aqua
-team modify p4f_t_02 prefix [{"text":"[P4] ","color":"red"},{"text":"[F02] ⚙ Técnico ","color":"aqua"}]
+team modify p4f_t_02 prefix [{"text":"[P4] ","color":"red"},{"text":"[Caguamigos] ⚙ Técnico ","color":"aqua"}]
 team add p4f_s_02
 team modify p4f_s_02 color gray
-team modify p4f_s_02 prefix [{"text":"[P4] ","color":"red"},{"text":"[F02] ☕ Casual ","color":"gray"}]
+team modify p4f_s_02 prefix [{"text":"[P4] ","color":"red"},{"text":"[Caguamigos] ☕ Casual ","color":"gray"}]
 team add p4f_x_02
 team modify p4f_x_02 color green
-team modify p4f_x_02 prefix [{"text":"[P4] ","color":"red"},{"text":"[F02] ✪ Terreneitor ","color":"green"}]
+team modify p4f_x_02 prefix [{"text":"[P4] ","color":"red"},{"text":"[Caguamigos] ✪ Terreneitor ","color":"green"}]
 team add p4f_c_03
 team modify p4f_c_03 color gold
 team modify p4f_c_03 prefix [{"text":"[P4] ","color":"red"},{"text":"[F03] ▣ Constructor ","color":"gold"}]
@@ -1591,22 +1591,22 @@ team modify p5f_x_01 color green
 team modify p5f_x_01 prefix [{"text":"[P5] ","color":"dark_red"},{"text":"[Sundowners] ✪ Terreneitor ","color":"green"}]
 team add p5f_c_02
 team modify p5f_c_02 color gold
-team modify p5f_c_02 prefix [{"text":"[P5] ","color":"dark_red"},{"text":"[F02] ▣ Constructor ","color":"gold"}]
+team modify p5f_c_02 prefix [{"text":"[P5] ","color":"dark_red"},{"text":"[Caguamigos] ▣ Constructor ","color":"gold"}]
 team add p5f_l_02
 team modify p5f_l_02 color red
-team modify p5f_l_02 prefix [{"text":"[P5] ","color":"dark_red"},{"text":"[F02] ⚔ Luchador ","color":"red"}]
+team modify p5f_l_02 prefix [{"text":"[P5] ","color":"dark_red"},{"text":"[Caguamigos] ⚔ Luchador ","color":"red"}]
 team add p5f_r_02
 team modify p5f_r_02 color light_purple
-team modify p5f_r_02 prefix [{"text":"[P5] ","color":"dark_red"},{"text":"[F02] ✦ Roleador ","color":"light_purple"}]
+team modify p5f_r_02 prefix [{"text":"[P5] ","color":"dark_red"},{"text":"[Caguamigos] ✦ Roleador ","color":"light_purple"}]
 team add p5f_t_02
 team modify p5f_t_02 color aqua
-team modify p5f_t_02 prefix [{"text":"[P5] ","color":"dark_red"},{"text":"[F02] ⚙ Técnico ","color":"aqua"}]
+team modify p5f_t_02 prefix [{"text":"[P5] ","color":"dark_red"},{"text":"[Caguamigos] ⚙ Técnico ","color":"aqua"}]
 team add p5f_s_02
 team modify p5f_s_02 color gray
-team modify p5f_s_02 prefix [{"text":"[P5] ","color":"dark_red"},{"text":"[F02] ☕ Casual ","color":"gray"}]
+team modify p5f_s_02 prefix [{"text":"[P5] ","color":"dark_red"},{"text":"[Caguamigos] ☕ Casual ","color":"gray"}]
 team add p5f_x_02
 team modify p5f_x_02 color green
-team modify p5f_x_02 prefix [{"text":"[P5] ","color":"dark_red"},{"text":"[F02] ✪ Terreneitor ","color":"green"}]
+team modify p5f_x_02 prefix [{"text":"[P5] ","color":"dark_red"},{"text":"[Caguamigos] ✪ Terreneitor ","color":"green"}]
 team add p5f_c_03
 team modify p5f_c_03 color gold
 team modify p5f_c_03 prefix [{"text":"[P5] ","color":"dark_red"},{"text":"[F03] ▣ Constructor ","color":"gold"}]
@@ -1902,22 +1902,22 @@ team modify p6f_x_01 color green
 team modify p6f_x_01 prefix [{"text":"[P6] ","color":"dark_purple"},{"text":"[Sundowners] ✪ Terreneitor ","color":"green"}]
 team add p6f_c_02
 team modify p6f_c_02 color gold
-team modify p6f_c_02 prefix [{"text":"[P6] ","color":"dark_purple"},{"text":"[F02] ▣ Constructor ","color":"gold"}]
+team modify p6f_c_02 prefix [{"text":"[P6] ","color":"dark_purple"},{"text":"[Caguamigos] ▣ Constructor ","color":"gold"}]
 team add p6f_l_02
 team modify p6f_l_02 color red
-team modify p6f_l_02 prefix [{"text":"[P6] ","color":"dark_purple"},{"text":"[F02] ⚔ Luchador ","color":"red"}]
+team modify p6f_l_02 prefix [{"text":"[P6] ","color":"dark_purple"},{"text":"[Caguamigos] ⚔ Luchador ","color":"red"}]
 team add p6f_r_02
 team modify p6f_r_02 color light_purple
-team modify p6f_r_02 prefix [{"text":"[P6] ","color":"dark_purple"},{"text":"[F02] ✦ Roleador ","color":"light_purple"}]
+team modify p6f_r_02 prefix [{"text":"[P6] ","color":"dark_purple"},{"text":"[Caguamigos] ✦ Roleador ","color":"light_purple"}]
 team add p6f_t_02
 team modify p6f_t_02 color aqua
-team modify p6f_t_02 prefix [{"text":"[P6] ","color":"dark_purple"},{"text":"[F02] ⚙ Técnico ","color":"aqua"}]
+team modify p6f_t_02 prefix [{"text":"[P6] ","color":"dark_purple"},{"text":"[Caguamigos] ⚙ Técnico ","color":"aqua"}]
 team add p6f_s_02
 team modify p6f_s_02 color gray
-team modify p6f_s_02 prefix [{"text":"[P6] ","color":"dark_purple"},{"text":"[F02] ☕ Casual ","color":"gray"}]
+team modify p6f_s_02 prefix [{"text":"[P6] ","color":"dark_purple"},{"text":"[Caguamigos] ☕ Casual ","color":"gray"}]
 team add p6f_x_02
 team modify p6f_x_02 color green
-team modify p6f_x_02 prefix [{"text":"[P6] ","color":"dark_purple"},{"text":"[F02] ✪ Terreneitor ","color":"green"}]
+team modify p6f_x_02 prefix [{"text":"[P6] ","color":"dark_purple"},{"text":"[Caguamigos] ✪ Terreneitor ","color":"green"}]
 team add p6f_c_03
 team modify p6f_c_03 color gold
 team modify p6f_c_03 prefix [{"text":"[P6] ","color":"dark_purple"},{"text":"[F03] ▣ Constructor ","color":"gold"}]
