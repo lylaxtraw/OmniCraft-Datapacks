@@ -316,6 +316,23 @@ class DatapackArchiveTests(unittest.TestCase):
                 used = set("".join(r["pattern"]))
                 self.assertEqual(used, set(r["key"]))
 
+    def test_loot_fortuna_glowstone_chorus_bananas(self):
+        import json
+        with zipfile.ZipFile(ROOT / "custom.zip") as zf:
+            g = json.loads(zf.read("data/minecraft/loot_tables/blocks/glowstone.json"))
+            txt = json.dumps(g)
+            self.assertIn("minecraft:ore_drops", txt)
+            self.assertNotIn("limit_count", txt)
+            c = json.loads(zf.read("data/minecraft/loot_tables/blocks/chorus_plant.json"))
+            self.assertIn("minecraft:fortune", json.dumps(c))
+            l = json.loads(zf.read("data/silentgear/loot_tables/blocks/netherwood_leaves.json"))
+            ch = [x["chances"] for p in l["pools"] for e in p["entries"] if e.get("name") == "silentgear:nether_banana"
+                  for x in e["conditions"] if x.get("condition") == "minecraft:table_bonus"]
+            self.assertEqual(len(ch), 1)
+            self.assertTrue(all(b > 0.005 for b in ch[0]))
+            self.assertGreaterEqual(len(ch[0]), 256)  # Super Enchants: sin tope efectivo en IV
+            self.assertEqual(ch[0], sorted(ch[0]))
+
 
 if __name__ == "__main__":
     unittest.main()
