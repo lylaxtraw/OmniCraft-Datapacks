@@ -333,6 +333,33 @@ class DatapackArchiveTests(unittest.TestCase):
             self.assertGreaterEqual(len(ch[0]), 256)  # Super Enchants: sin tope efectivo en IV
             self.assertEqual(ch[0], sorted(ch[0]))
 
+    def test_rods_solo_rod_se_pueden_gradear(self):
+        import json
+        with zipfile.ZipFile(ROOT / "custom.zip") as zf:
+            for n in ("blaze_rod", "end_rod", "wood/rough"):
+                d = json.loads(zf.read(f"data/silentgear/silentgear_materials/{n}.json"))
+                ci = d["crafting_items"]
+                self.assertEqual(ci["main"], ci["subs"]["rod"])
+
+    def test_curios_slots_extra_y_smithing_amplio(self):
+        import json
+        with zipfile.ZipFile(ROOT / "custom.zip") as zf:
+            for s in ("ring", "necklace", "back", "bracelet", "hands", "curio", "spellbook"):
+                d = json.loads(zf.read(f"data/clases/curios/slots/{s}.json"))
+                self.assertGreaterEqual(d["size"], 1)
+            for s in ("head", "body", "belt", "charm"):
+                self.assertNotIn(f"data/clases/curios/slots/{s}.json", zf.namelist())
+            t = json.loads(zf.read("data/specialities/tags/items/smithing_items.json"))
+            ids = {v["id"] for v in t["values"]}
+            self.assertGreater(len(ids), 800)
+            self.assertIn("minecraft:iron_pickaxe", ids)
+            self.assertIn("minecraft:oak_planks", ids)
+            self.assertIn("silentgear:shield", ids)
+            self.assertTrue(all(v.get("required") is False for v in t["values"]))
+            for malo in ("minecraft:iron_block", "minecraft:diamond_block", "minecraft:iron_ingot",
+                         "minecraft:gold_nugget", "minecraft:hay_block"):
+                self.assertNotIn(malo, ids)
+
 
 if __name__ == "__main__":
     unittest.main()

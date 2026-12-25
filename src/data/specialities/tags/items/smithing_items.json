@@ -1,9 +1,4565 @@
 {
-  "replace": false,
-  "values": [
-    {
-      "id": "silentgear:shield",
-      "required": false
-    }
-  ]
+ "replace": false,
+ "values": [
+  {
+   "id": "#specialities:weapons",
+   "required": false
+  },
+  {
+   "id": "#minecraft:pickaxes",
+   "required": false
+  },
+  {
+   "id": "#minecraft:axes",
+   "required": false
+  },
+  {
+   "id": "#minecraft:shovels",
+   "required": false
+  },
+  {
+   "id": "#minecraft:hoes",
+   "required": false
+  },
+  {
+   "id": "#forge:tools",
+   "required": false
+  },
+  {
+   "id": "#forge:armors",
+   "required": false
+  },
+  {
+   "id": "minecraft:shield",
+   "required": false
+  },
+  {
+   "id": "silentgear:shield",
+   "required": false
+  },
+  {
+   "id": "minecraft:wooden_sword",
+   "required": false
+  },
+  {
+   "id": "minecraft:wooden_pickaxe",
+   "required": false
+  },
+  {
+   "id": "minecraft:wooden_axe",
+   "required": false
+  },
+  {
+   "id": "minecraft:wooden_shovel",
+   "required": false
+  },
+  {
+   "id": "minecraft:wooden_hoe",
+   "required": false
+  },
+  {
+   "id": "minecraft:stone_sword",
+   "required": false
+  },
+  {
+   "id": "minecraft:stone_pickaxe",
+   "required": false
+  },
+  {
+   "id": "minecraft:stone_axe",
+   "required": false
+  },
+  {
+   "id": "minecraft:stone_shovel",
+   "required": false
+  },
+  {
+   "id": "minecraft:stone_hoe",
+   "required": false
+  },
+  {
+   "id": "minecraft:iron_sword",
+   "required": false
+  },
+  {
+   "id": "minecraft:iron_pickaxe",
+   "required": false
+  },
+  {
+   "id": "minecraft:iron_axe",
+   "required": false
+  },
+  {
+   "id": "minecraft:iron_shovel",
+   "required": false
+  },
+  {
+   "id": "minecraft:iron_hoe",
+   "required": false
+  },
+  {
+   "id": "minecraft:golden_sword",
+   "required": false
+  },
+  {
+   "id": "minecraft:golden_pickaxe",
+   "required": false
+  },
+  {
+   "id": "minecraft:golden_axe",
+   "required": false
+  },
+  {
+   "id": "minecraft:golden_shovel",
+   "required": false
+  },
+  {
+   "id": "minecraft:golden_hoe",
+   "required": false
+  },
+  {
+   "id": "minecraft:diamond_sword",
+   "required": false
+  },
+  {
+   "id": "minecraft:diamond_pickaxe",
+   "required": false
+  },
+  {
+   "id": "minecraft:diamond_axe",
+   "required": false
+  },
+  {
+   "id": "minecraft:diamond_shovel",
+   "required": false
+  },
+  {
+   "id": "minecraft:diamond_hoe",
+   "required": false
+  },
+  {
+   "id": "minecraft:leather_helmet",
+   "required": false
+  },
+  {
+   "id": "minecraft:leather_chestplate",
+   "required": false
+  },
+  {
+   "id": "minecraft:leather_leggings",
+   "required": false
+  },
+  {
+   "id": "minecraft:leather_boots",
+   "required": false
+  },
+  {
+   "id": "minecraft:chainmail_helmet",
+   "required": false
+  },
+  {
+   "id": "minecraft:chainmail_chestplate",
+   "required": false
+  },
+  {
+   "id": "minecraft:chainmail_leggings",
+   "required": false
+  },
+  {
+   "id": "minecraft:chainmail_boots",
+   "required": false
+  },
+  {
+   "id": "minecraft:iron_helmet",
+   "required": false
+  },
+  {
+   "id": "minecraft:iron_chestplate",
+   "required": false
+  },
+  {
+   "id": "minecraft:iron_leggings",
+   "required": false
+  },
+  {
+   "id": "minecraft:iron_boots",
+   "required": false
+  },
+  {
+   "id": "minecraft:golden_helmet",
+   "required": false
+  },
+  {
+   "id": "minecraft:golden_chestplate",
+   "required": false
+  },
+  {
+   "id": "minecraft:golden_leggings",
+   "required": false
+  },
+  {
+   "id": "minecraft:golden_boots",
+   "required": false
+  },
+  {
+   "id": "minecraft:diamond_helmet",
+   "required": false
+  },
+  {
+   "id": "minecraft:diamond_chestplate",
+   "required": false
+  },
+  {
+   "id": "minecraft:diamond_leggings",
+   "required": false
+  },
+  {
+   "id": "minecraft:diamond_boots",
+   "required": false
+  },
+  {
+   "id": "minecraft:turtle_helmet",
+   "required": false
+  },
+  {
+   "id": "minecraft:bow",
+   "required": false
+  },
+  {
+   "id": "minecraft:crossbow",
+   "required": false
+  },
+  {
+   "id": "minecraft:fishing_rod",
+   "required": false
+  },
+  {
+   "id": "minecraft:carrot_on_a_stick",
+   "required": false
+  },
+  {
+   "id": "minecraft:warped_fungus_on_a_stick",
+   "required": false
+  },
+  {
+   "id": "minecraft:flint_and_steel",
+   "required": false
+  },
+  {
+   "id": "minecraft:shears",
+   "required": false
+  },
+  {
+   "id": "minecraft:brush",
+   "required": false
+  },
+  {
+   "id": "minecraft:spyglass",
+   "required": false
+  },
+  {
+   "id": "minecraft:compass",
+   "required": false
+  },
+  {
+   "id": "minecraft:recovery_compass",
+   "required": false
+  },
+  {
+   "id": "minecraft:clock",
+   "required": false
+  },
+  {
+   "id": "minecraft:bucket",
+   "required": false
+  },
+  {
+   "id": "minecraft:lead",
+   "required": false
+  },
+  {
+   "id": "minecraft:arrow",
+   "required": false
+  },
+  {
+   "id": "minecraft:spectral_arrow",
+   "required": false
+  },
+  {
+   "id": "minecraft:tipped_arrow",
+   "required": false
+  },
+  {
+   "id": "minecraft:firework_rocket",
+   "required": false
+  },
+  {
+   "id": "minecraft:firework_star",
+   "required": false
+  },
+  {
+   "id": "minecraft:oak_planks",
+   "required": false
+  },
+  {
+   "id": "minecraft:oak_stairs",
+   "required": false
+  },
+  {
+   "id": "minecraft:oak_slab",
+   "required": false
+  },
+  {
+   "id": "minecraft:oak_fence",
+   "required": false
+  },
+  {
+   "id": "minecraft:oak_fence_gate",
+   "required": false
+  },
+  {
+   "id": "minecraft:oak_door",
+   "required": false
+  },
+  {
+   "id": "minecraft:oak_trapdoor",
+   "required": false
+  },
+  {
+   "id": "minecraft:oak_pressure_plate",
+   "required": false
+  },
+  {
+   "id": "minecraft:oak_button",
+   "required": false
+  },
+  {
+   "id": "minecraft:oak_sign",
+   "required": false
+  },
+  {
+   "id": "minecraft:oak_hanging_sign",
+   "required": false
+  },
+  {
+   "id": "minecraft:oak_boat",
+   "required": false
+  },
+  {
+   "id": "minecraft:oak_chest_boat",
+   "required": false
+  },
+  {
+   "id": "minecraft:stripped_oak_log",
+   "required": false
+  },
+  {
+   "id": "minecraft:stripped_oak_wood",
+   "required": false
+  },
+  {
+   "id": "minecraft:spruce_planks",
+   "required": false
+  },
+  {
+   "id": "minecraft:spruce_stairs",
+   "required": false
+  },
+  {
+   "id": "minecraft:spruce_slab",
+   "required": false
+  },
+  {
+   "id": "minecraft:spruce_fence",
+   "required": false
+  },
+  {
+   "id": "minecraft:spruce_fence_gate",
+   "required": false
+  },
+  {
+   "id": "minecraft:spruce_door",
+   "required": false
+  },
+  {
+   "id": "minecraft:spruce_trapdoor",
+   "required": false
+  },
+  {
+   "id": "minecraft:spruce_pressure_plate",
+   "required": false
+  },
+  {
+   "id": "minecraft:spruce_button",
+   "required": false
+  },
+  {
+   "id": "minecraft:spruce_sign",
+   "required": false
+  },
+  {
+   "id": "minecraft:spruce_hanging_sign",
+   "required": false
+  },
+  {
+   "id": "minecraft:spruce_boat",
+   "required": false
+  },
+  {
+   "id": "minecraft:spruce_chest_boat",
+   "required": false
+  },
+  {
+   "id": "minecraft:stripped_spruce_log",
+   "required": false
+  },
+  {
+   "id": "minecraft:stripped_spruce_wood",
+   "required": false
+  },
+  {
+   "id": "minecraft:birch_planks",
+   "required": false
+  },
+  {
+   "id": "minecraft:birch_stairs",
+   "required": false
+  },
+  {
+   "id": "minecraft:birch_slab",
+   "required": false
+  },
+  {
+   "id": "minecraft:birch_fence",
+   "required": false
+  },
+  {
+   "id": "minecraft:birch_fence_gate",
+   "required": false
+  },
+  {
+   "id": "minecraft:birch_door",
+   "required": false
+  },
+  {
+   "id": "minecraft:birch_trapdoor",
+   "required": false
+  },
+  {
+   "id": "minecraft:birch_pressure_plate",
+   "required": false
+  },
+  {
+   "id": "minecraft:birch_button",
+   "required": false
+  },
+  {
+   "id": "minecraft:birch_sign",
+   "required": false
+  },
+  {
+   "id": "minecraft:birch_hanging_sign",
+   "required": false
+  },
+  {
+   "id": "minecraft:birch_boat",
+   "required": false
+  },
+  {
+   "id": "minecraft:birch_chest_boat",
+   "required": false
+  },
+  {
+   "id": "minecraft:stripped_birch_log",
+   "required": false
+  },
+  {
+   "id": "minecraft:stripped_birch_wood",
+   "required": false
+  },
+  {
+   "id": "minecraft:jungle_planks",
+   "required": false
+  },
+  {
+   "id": "minecraft:jungle_stairs",
+   "required": false
+  },
+  {
+   "id": "minecraft:jungle_slab",
+   "required": false
+  },
+  {
+   "id": "minecraft:jungle_fence",
+   "required": false
+  },
+  {
+   "id": "minecraft:jungle_fence_gate",
+   "required": false
+  },
+  {
+   "id": "minecraft:jungle_door",
+   "required": false
+  },
+  {
+   "id": "minecraft:jungle_trapdoor",
+   "required": false
+  },
+  {
+   "id": "minecraft:jungle_pressure_plate",
+   "required": false
+  },
+  {
+   "id": "minecraft:jungle_button",
+   "required": false
+  },
+  {
+   "id": "minecraft:jungle_sign",
+   "required": false
+  },
+  {
+   "id": "minecraft:jungle_hanging_sign",
+   "required": false
+  },
+  {
+   "id": "minecraft:jungle_boat",
+   "required": false
+  },
+  {
+   "id": "minecraft:jungle_chest_boat",
+   "required": false
+  },
+  {
+   "id": "minecraft:stripped_jungle_log",
+   "required": false
+  },
+  {
+   "id": "minecraft:stripped_jungle_wood",
+   "required": false
+  },
+  {
+   "id": "minecraft:acacia_planks",
+   "required": false
+  },
+  {
+   "id": "minecraft:acacia_stairs",
+   "required": false
+  },
+  {
+   "id": "minecraft:acacia_slab",
+   "required": false
+  },
+  {
+   "id": "minecraft:acacia_fence",
+   "required": false
+  },
+  {
+   "id": "minecraft:acacia_fence_gate",
+   "required": false
+  },
+  {
+   "id": "minecraft:acacia_door",
+   "required": false
+  },
+  {
+   "id": "minecraft:acacia_trapdoor",
+   "required": false
+  },
+  {
+   "id": "minecraft:acacia_pressure_plate",
+   "required": false
+  },
+  {
+   "id": "minecraft:acacia_button",
+   "required": false
+  },
+  {
+   "id": "minecraft:acacia_sign",
+   "required": false
+  },
+  {
+   "id": "minecraft:acacia_hanging_sign",
+   "required": false
+  },
+  {
+   "id": "minecraft:acacia_boat",
+   "required": false
+  },
+  {
+   "id": "minecraft:acacia_chest_boat",
+   "required": false
+  },
+  {
+   "id": "minecraft:stripped_acacia_log",
+   "required": false
+  },
+  {
+   "id": "minecraft:stripped_acacia_wood",
+   "required": false
+  },
+  {
+   "id": "minecraft:dark_oak_planks",
+   "required": false
+  },
+  {
+   "id": "minecraft:dark_oak_stairs",
+   "required": false
+  },
+  {
+   "id": "minecraft:dark_oak_slab",
+   "required": false
+  },
+  {
+   "id": "minecraft:dark_oak_fence",
+   "required": false
+  },
+  {
+   "id": "minecraft:dark_oak_fence_gate",
+   "required": false
+  },
+  {
+   "id": "minecraft:dark_oak_door",
+   "required": false
+  },
+  {
+   "id": "minecraft:dark_oak_trapdoor",
+   "required": false
+  },
+  {
+   "id": "minecraft:dark_oak_pressure_plate",
+   "required": false
+  },
+  {
+   "id": "minecraft:dark_oak_button",
+   "required": false
+  },
+  {
+   "id": "minecraft:dark_oak_sign",
+   "required": false
+  },
+  {
+   "id": "minecraft:dark_oak_hanging_sign",
+   "required": false
+  },
+  {
+   "id": "minecraft:dark_oak_boat",
+   "required": false
+  },
+  {
+   "id": "minecraft:dark_oak_chest_boat",
+   "required": false
+  },
+  {
+   "id": "minecraft:stripped_dark_oak_log",
+   "required": false
+  },
+  {
+   "id": "minecraft:stripped_dark_oak_wood",
+   "required": false
+  },
+  {
+   "id": "minecraft:mangrove_planks",
+   "required": false
+  },
+  {
+   "id": "minecraft:mangrove_stairs",
+   "required": false
+  },
+  {
+   "id": "minecraft:mangrove_slab",
+   "required": false
+  },
+  {
+   "id": "minecraft:mangrove_fence",
+   "required": false
+  },
+  {
+   "id": "minecraft:mangrove_fence_gate",
+   "required": false
+  },
+  {
+   "id": "minecraft:mangrove_door",
+   "required": false
+  },
+  {
+   "id": "minecraft:mangrove_trapdoor",
+   "required": false
+  },
+  {
+   "id": "minecraft:mangrove_pressure_plate",
+   "required": false
+  },
+  {
+   "id": "minecraft:mangrove_button",
+   "required": false
+  },
+  {
+   "id": "minecraft:mangrove_sign",
+   "required": false
+  },
+  {
+   "id": "minecraft:mangrove_hanging_sign",
+   "required": false
+  },
+  {
+   "id": "minecraft:mangrove_boat",
+   "required": false
+  },
+  {
+   "id": "minecraft:mangrove_chest_boat",
+   "required": false
+  },
+  {
+   "id": "minecraft:stripped_mangrove_log",
+   "required": false
+  },
+  {
+   "id": "minecraft:stripped_mangrove_wood",
+   "required": false
+  },
+  {
+   "id": "minecraft:cherry_planks",
+   "required": false
+  },
+  {
+   "id": "minecraft:cherry_stairs",
+   "required": false
+  },
+  {
+   "id": "minecraft:cherry_slab",
+   "required": false
+  },
+  {
+   "id": "minecraft:cherry_fence",
+   "required": false
+  },
+  {
+   "id": "minecraft:cherry_fence_gate",
+   "required": false
+  },
+  {
+   "id": "minecraft:cherry_door",
+   "required": false
+  },
+  {
+   "id": "minecraft:cherry_trapdoor",
+   "required": false
+  },
+  {
+   "id": "minecraft:cherry_pressure_plate",
+   "required": false
+  },
+  {
+   "id": "minecraft:cherry_button",
+   "required": false
+  },
+  {
+   "id": "minecraft:cherry_sign",
+   "required": false
+  },
+  {
+   "id": "minecraft:cherry_hanging_sign",
+   "required": false
+  },
+  {
+   "id": "minecraft:cherry_boat",
+   "required": false
+  },
+  {
+   "id": "minecraft:cherry_chest_boat",
+   "required": false
+  },
+  {
+   "id": "minecraft:stripped_cherry_log",
+   "required": false
+  },
+  {
+   "id": "minecraft:stripped_cherry_wood",
+   "required": false
+  },
+  {
+   "id": "minecraft:crimson_planks",
+   "required": false
+  },
+  {
+   "id": "minecraft:crimson_stairs",
+   "required": false
+  },
+  {
+   "id": "minecraft:crimson_slab",
+   "required": false
+  },
+  {
+   "id": "minecraft:crimson_fence",
+   "required": false
+  },
+  {
+   "id": "minecraft:crimson_fence_gate",
+   "required": false
+  },
+  {
+   "id": "minecraft:crimson_door",
+   "required": false
+  },
+  {
+   "id": "minecraft:crimson_trapdoor",
+   "required": false
+  },
+  {
+   "id": "minecraft:crimson_pressure_plate",
+   "required": false
+  },
+  {
+   "id": "minecraft:crimson_button",
+   "required": false
+  },
+  {
+   "id": "minecraft:crimson_sign",
+   "required": false
+  },
+  {
+   "id": "minecraft:crimson_hanging_sign",
+   "required": false
+  },
+  {
+   "id": "minecraft:stripped_crimson_stem",
+   "required": false
+  },
+  {
+   "id": "minecraft:stripped_crimson_hyphae",
+   "required": false
+  },
+  {
+   "id": "minecraft:warped_planks",
+   "required": false
+  },
+  {
+   "id": "minecraft:warped_stairs",
+   "required": false
+  },
+  {
+   "id": "minecraft:warped_slab",
+   "required": false
+  },
+  {
+   "id": "minecraft:warped_fence",
+   "required": false
+  },
+  {
+   "id": "minecraft:warped_fence_gate",
+   "required": false
+  },
+  {
+   "id": "minecraft:warped_door",
+   "required": false
+  },
+  {
+   "id": "minecraft:warped_trapdoor",
+   "required": false
+  },
+  {
+   "id": "minecraft:warped_pressure_plate",
+   "required": false
+  },
+  {
+   "id": "minecraft:warped_button",
+   "required": false
+  },
+  {
+   "id": "minecraft:warped_sign",
+   "required": false
+  },
+  {
+   "id": "minecraft:warped_hanging_sign",
+   "required": false
+  },
+  {
+   "id": "minecraft:stripped_warped_stem",
+   "required": false
+  },
+  {
+   "id": "minecraft:stripped_warped_hyphae",
+   "required": false
+  },
+  {
+   "id": "minecraft:bamboo_planks",
+   "required": false
+  },
+  {
+   "id": "minecraft:bamboo_mosaic",
+   "required": false
+  },
+  {
+   "id": "minecraft:bamboo_stairs",
+   "required": false
+  },
+  {
+   "id": "minecraft:bamboo_mosaic_stairs",
+   "required": false
+  },
+  {
+   "id": "minecraft:bamboo_slab",
+   "required": false
+  },
+  {
+   "id": "minecraft:bamboo_mosaic_slab",
+   "required": false
+  },
+  {
+   "id": "minecraft:bamboo_fence",
+   "required": false
+  },
+  {
+   "id": "minecraft:bamboo_fence_gate",
+   "required": false
+  },
+  {
+   "id": "minecraft:bamboo_door",
+   "required": false
+  },
+  {
+   "id": "minecraft:bamboo_trapdoor",
+   "required": false
+  },
+  {
+   "id": "minecraft:bamboo_pressure_plate",
+   "required": false
+  },
+  {
+   "id": "minecraft:bamboo_button",
+   "required": false
+  },
+  {
+   "id": "minecraft:bamboo_sign",
+   "required": false
+  },
+  {
+   "id": "minecraft:bamboo_hanging_sign",
+   "required": false
+  },
+  {
+   "id": "minecraft:bamboo_raft",
+   "required": false
+  },
+  {
+   "id": "minecraft:bamboo_chest_raft",
+   "required": false
+  },
+  {
+   "id": "minecraft:stick",
+   "required": false
+  },
+  {
+   "id": "minecraft:bowl",
+   "required": false
+  },
+  {
+   "id": "minecraft:chest",
+   "required": false
+  },
+  {
+   "id": "minecraft:trapped_chest",
+   "required": false
+  },
+  {
+   "id": "minecraft:barrel",
+   "required": false
+  },
+  {
+   "id": "minecraft:crafting_table",
+   "required": false
+  },
+  {
+   "id": "minecraft:ladder",
+   "required": false
+  },
+  {
+   "id": "minecraft:scaffolding",
+   "required": false
+  },
+  {
+   "id": "minecraft:lectern",
+   "required": false
+  },
+  {
+   "id": "minecraft:bookshelf",
+   "required": false
+  },
+  {
+   "id": "minecraft:chiseled_bookshelf",
+   "required": false
+  },
+  {
+   "id": "minecraft:composter",
+   "required": false
+  },
+  {
+   "id": "minecraft:loom",
+   "required": false
+  },
+  {
+   "id": "minecraft:cartography_table",
+   "required": false
+  },
+  {
+   "id": "minecraft:fletching_table",
+   "required": false
+  },
+  {
+   "id": "minecraft:smithing_table",
+   "required": false
+  },
+  {
+   "id": "minecraft:jukebox",
+   "required": false
+  },
+  {
+   "id": "minecraft:note_block",
+   "required": false
+  },
+  {
+   "id": "minecraft:campfire",
+   "required": false
+  },
+  {
+   "id": "minecraft:soul_campfire",
+   "required": false
+  },
+  {
+   "id": "minecraft:lantern",
+   "required": false
+  },
+  {
+   "id": "minecraft:soul_lantern",
+   "required": false
+  },
+  {
+   "id": "minecraft:torch",
+   "required": false
+  },
+  {
+   "id": "minecraft:soul_torch",
+   "required": false
+  },
+  {
+   "id": "minecraft:item_frame",
+   "required": false
+  },
+  {
+   "id": "minecraft:glow_item_frame",
+   "required": false
+  },
+  {
+   "id": "minecraft:painting",
+   "required": false
+  },
+  {
+   "id": "minecraft:armor_stand",
+   "required": false
+  },
+  {
+   "id": "minecraft:cauldron",
+   "required": false
+  },
+  {
+   "id": "minecraft:flower_pot",
+   "required": false
+  },
+  {
+   "id": "minecraft:decorated_pot",
+   "required": false
+  },
+  {
+   "id": "minecraft:grindstone",
+   "required": false
+  },
+  {
+   "id": "minecraft:stonecutter",
+   "required": false
+  },
+  {
+   "id": "minecraft:blast_furnace",
+   "required": false
+  },
+  {
+   "id": "minecraft:furnace",
+   "required": false
+  },
+  {
+   "id": "minecraft:smoker",
+   "required": false
+  },
+  {
+   "id": "minecraft:anvil",
+   "required": false
+  },
+  {
+   "id": "minecraft:beacon",
+   "required": false
+  },
+  {
+   "id": "minecraft:enchanting_table",
+   "required": false
+  },
+  {
+   "id": "minecraft:brewing_stand",
+   "required": false
+  },
+  {
+   "id": "minecraft:tripwire_hook",
+   "required": false
+  },
+  {
+   "id": "minecraft:target",
+   "required": false
+  },
+  {
+   "id": "minecraft:lightning_rod",
+   "required": false
+  },
+  {
+   "id": "minecraft:bell",
+   "required": false
+  },
+  {
+   "id": "minecraft:conduit",
+   "required": false
+  },
+  {
+   "id": "minecraft:respawn_anchor",
+   "required": false
+  },
+  {
+   "id": "minecraft:lodestone",
+   "required": false
+  },
+  {
+   "id": "minecraft:beehive",
+   "required": false
+  },
+  {
+   "id": "minecraft:ender_chest",
+   "required": false
+  },
+  {
+   "id": "minecraft:dispenser",
+   "required": false
+  },
+  {
+   "id": "minecraft:dropper",
+   "required": false
+  },
+  {
+   "id": "minecraft:hopper",
+   "required": false
+  },
+  {
+   "id": "minecraft:observer",
+   "required": false
+  },
+  {
+   "id": "minecraft:piston",
+   "required": false
+  },
+  {
+   "id": "minecraft:sticky_piston",
+   "required": false
+  },
+  {
+   "id": "minecraft:tnt",
+   "required": false
+  },
+  {
+   "id": "minecraft:minecart",
+   "required": false
+  },
+  {
+   "id": "minecraft:chest_minecart",
+   "required": false
+  },
+  {
+   "id": "minecraft:furnace_minecart",
+   "required": false
+  },
+  {
+   "id": "minecraft:hopper_minecart",
+   "required": false
+  },
+  {
+   "id": "minecraft:tnt_minecart",
+   "required": false
+  },
+  {
+   "id": "minecraft:rail",
+   "required": false
+  },
+  {
+   "id": "minecraft:powered_rail",
+   "required": false
+  },
+  {
+   "id": "minecraft:detector_rail",
+   "required": false
+  },
+  {
+   "id": "minecraft:activator_rail",
+   "required": false
+  },
+  {
+   "id": "minecraft:repeater",
+   "required": false
+  },
+  {
+   "id": "minecraft:comparator",
+   "required": false
+  },
+  {
+   "id": "minecraft:redstone_torch",
+   "required": false
+  },
+  {
+   "id": "minecraft:redstone_lamp",
+   "required": false
+  },
+  {
+   "id": "minecraft:daylight_detector",
+   "required": false
+  },
+  {
+   "id": "minecraft:lever",
+   "required": false
+  },
+  {
+   "id": "minecraft:stone_button",
+   "required": false
+  },
+  {
+   "id": "minecraft:polished_blackstone_button",
+   "required": false
+  },
+  {
+   "id": "minecraft:stone_pressure_plate",
+   "required": false
+  },
+  {
+   "id": "minecraft:polished_blackstone_pressure_plate",
+   "required": false
+  },
+  {
+   "id": "minecraft:light_weighted_pressure_plate",
+   "required": false
+  },
+  {
+   "id": "minecraft:heavy_weighted_pressure_plate",
+   "required": false
+  },
+  {
+   "id": "minecraft:iron_door",
+   "required": false
+  },
+  {
+   "id": "minecraft:iron_trapdoor",
+   "required": false
+  },
+  {
+   "id": "minecraft:iron_bars",
+   "required": false
+  },
+  {
+   "id": "minecraft:chain",
+   "required": false
+  },
+  {
+   "id": "minecraft:glass_bottle",
+   "required": false
+  },
+  {
+   "id": "minecraft:glass",
+   "required": false
+  },
+  {
+   "id": "minecraft:glass_pane",
+   "required": false
+  },
+  {
+   "id": "minecraft:tinted_glass",
+   "required": false
+  },
+  {
+   "id": "minecraft:sea_lantern",
+   "required": false
+  },
+  {
+   "id": "minecraft:glowstone",
+   "required": false
+  },
+  {
+   "id": "minecraft:magma_block",
+   "required": false
+  },
+  {
+   "id": "minecraft:jack_o_lantern",
+   "required": false
+  },
+  {
+   "id": "minecraft:paper",
+   "required": false
+  },
+  {
+   "id": "minecraft:book",
+   "required": false
+  },
+  {
+   "id": "minecraft:writable_book",
+   "required": false
+  },
+  {
+   "id": "minecraft:map",
+   "required": false
+  },
+  {
+   "id": "minecraft:name_tag",
+   "required": false
+  },
+  {
+   "id": "minecraft:fire_charge",
+   "required": false
+  },
+  {
+   "id": "minecraft:sugar",
+   "required": false
+  },
+  {
+   "id": "minecraft:bread",
+   "required": false
+  },
+  {
+   "id": "minecraft:cake",
+   "required": false
+  },
+  {
+   "id": "minecraft:cookie",
+   "required": false
+  },
+  {
+   "id": "minecraft:pumpkin_pie",
+   "required": false
+  },
+  {
+   "id": "minecraft:mushroom_stew",
+   "required": false
+  },
+  {
+   "id": "minecraft:rabbit_stew",
+   "required": false
+  },
+  {
+   "id": "minecraft:beetroot_soup",
+   "required": false
+  },
+  {
+   "id": "minecraft:suspicious_stew",
+   "required": false
+  },
+  {
+   "id": "minecraft:golden_apple",
+   "required": false
+  },
+  {
+   "id": "minecraft:golden_carrot",
+   "required": false
+  },
+  {
+   "id": "minecraft:glistering_melon_slice",
+   "required": false
+  },
+  {
+   "id": "minecraft:honey_bottle",
+   "required": false
+  },
+  {
+   "id": "minecraft:fermented_spider_eye",
+   "required": false
+  },
+  {
+   "id": "minecraft:magma_cream",
+   "required": false
+  },
+  {
+   "id": "minecraft:blaze_powder",
+   "required": false
+  },
+  {
+   "id": "minecraft:ender_eye",
+   "required": false
+  },
+  {
+   "id": "minecraft:bundle",
+   "required": false
+  },
+  {
+   "id": "minecraft:candle",
+   "required": false
+  },
+  {
+   "id": "minecraft:white_wool",
+   "required": false
+  },
+  {
+   "id": "minecraft:white_carpet",
+   "required": false
+  },
+  {
+   "id": "minecraft:white_bed",
+   "required": false
+  },
+  {
+   "id": "minecraft:white_banner",
+   "required": false
+  },
+  {
+   "id": "minecraft:white_terracotta",
+   "required": false
+  },
+  {
+   "id": "minecraft:white_stained_glass",
+   "required": false
+  },
+  {
+   "id": "minecraft:white_stained_glass_pane",
+   "required": false
+  },
+  {
+   "id": "minecraft:white_concrete_powder",
+   "required": false
+  },
+  {
+   "id": "minecraft:white_shulker_box",
+   "required": false
+  },
+  {
+   "id": "minecraft:white_candle",
+   "required": false
+  },
+  {
+   "id": "minecraft:orange_wool",
+   "required": false
+  },
+  {
+   "id": "minecraft:orange_carpet",
+   "required": false
+  },
+  {
+   "id": "minecraft:orange_bed",
+   "required": false
+  },
+  {
+   "id": "minecraft:orange_banner",
+   "required": false
+  },
+  {
+   "id": "minecraft:orange_terracotta",
+   "required": false
+  },
+  {
+   "id": "minecraft:orange_stained_glass",
+   "required": false
+  },
+  {
+   "id": "minecraft:orange_stained_glass_pane",
+   "required": false
+  },
+  {
+   "id": "minecraft:orange_concrete_powder",
+   "required": false
+  },
+  {
+   "id": "minecraft:orange_shulker_box",
+   "required": false
+  },
+  {
+   "id": "minecraft:orange_candle",
+   "required": false
+  },
+  {
+   "id": "minecraft:magenta_wool",
+   "required": false
+  },
+  {
+   "id": "minecraft:magenta_carpet",
+   "required": false
+  },
+  {
+   "id": "minecraft:magenta_bed",
+   "required": false
+  },
+  {
+   "id": "minecraft:magenta_banner",
+   "required": false
+  },
+  {
+   "id": "minecraft:magenta_terracotta",
+   "required": false
+  },
+  {
+   "id": "minecraft:magenta_stained_glass",
+   "required": false
+  },
+  {
+   "id": "minecraft:magenta_stained_glass_pane",
+   "required": false
+  },
+  {
+   "id": "minecraft:magenta_concrete_powder",
+   "required": false
+  },
+  {
+   "id": "minecraft:magenta_shulker_box",
+   "required": false
+  },
+  {
+   "id": "minecraft:magenta_candle",
+   "required": false
+  },
+  {
+   "id": "minecraft:light_blue_wool",
+   "required": false
+  },
+  {
+   "id": "minecraft:light_blue_carpet",
+   "required": false
+  },
+  {
+   "id": "minecraft:light_blue_bed",
+   "required": false
+  },
+  {
+   "id": "minecraft:light_blue_banner",
+   "required": false
+  },
+  {
+   "id": "minecraft:light_blue_terracotta",
+   "required": false
+  },
+  {
+   "id": "minecraft:light_blue_stained_glass",
+   "required": false
+  },
+  {
+   "id": "minecraft:light_blue_stained_glass_pane",
+   "required": false
+  },
+  {
+   "id": "minecraft:light_blue_concrete_powder",
+   "required": false
+  },
+  {
+   "id": "minecraft:light_blue_shulker_box",
+   "required": false
+  },
+  {
+   "id": "minecraft:light_blue_candle",
+   "required": false
+  },
+  {
+   "id": "minecraft:yellow_wool",
+   "required": false
+  },
+  {
+   "id": "minecraft:yellow_carpet",
+   "required": false
+  },
+  {
+   "id": "minecraft:yellow_bed",
+   "required": false
+  },
+  {
+   "id": "minecraft:yellow_banner",
+   "required": false
+  },
+  {
+   "id": "minecraft:yellow_terracotta",
+   "required": false
+  },
+  {
+   "id": "minecraft:yellow_stained_glass",
+   "required": false
+  },
+  {
+   "id": "minecraft:yellow_stained_glass_pane",
+   "required": false
+  },
+  {
+   "id": "minecraft:yellow_concrete_powder",
+   "required": false
+  },
+  {
+   "id": "minecraft:yellow_shulker_box",
+   "required": false
+  },
+  {
+   "id": "minecraft:yellow_candle",
+   "required": false
+  },
+  {
+   "id": "minecraft:lime_wool",
+   "required": false
+  },
+  {
+   "id": "minecraft:lime_carpet",
+   "required": false
+  },
+  {
+   "id": "minecraft:lime_bed",
+   "required": false
+  },
+  {
+   "id": "minecraft:lime_banner",
+   "required": false
+  },
+  {
+   "id": "minecraft:lime_terracotta",
+   "required": false
+  },
+  {
+   "id": "minecraft:lime_stained_glass",
+   "required": false
+  },
+  {
+   "id": "minecraft:lime_stained_glass_pane",
+   "required": false
+  },
+  {
+   "id": "minecraft:lime_concrete_powder",
+   "required": false
+  },
+  {
+   "id": "minecraft:lime_shulker_box",
+   "required": false
+  },
+  {
+   "id": "minecraft:lime_candle",
+   "required": false
+  },
+  {
+   "id": "minecraft:pink_wool",
+   "required": false
+  },
+  {
+   "id": "minecraft:pink_carpet",
+   "required": false
+  },
+  {
+   "id": "minecraft:pink_bed",
+   "required": false
+  },
+  {
+   "id": "minecraft:pink_banner",
+   "required": false
+  },
+  {
+   "id": "minecraft:pink_terracotta",
+   "required": false
+  },
+  {
+   "id": "minecraft:pink_stained_glass",
+   "required": false
+  },
+  {
+   "id": "minecraft:pink_stained_glass_pane",
+   "required": false
+  },
+  {
+   "id": "minecraft:pink_concrete_powder",
+   "required": false
+  },
+  {
+   "id": "minecraft:pink_shulker_box",
+   "required": false
+  },
+  {
+   "id": "minecraft:pink_candle",
+   "required": false
+  },
+  {
+   "id": "minecraft:gray_wool",
+   "required": false
+  },
+  {
+   "id": "minecraft:gray_carpet",
+   "required": false
+  },
+  {
+   "id": "minecraft:gray_bed",
+   "required": false
+  },
+  {
+   "id": "minecraft:gray_banner",
+   "required": false
+  },
+  {
+   "id": "minecraft:gray_terracotta",
+   "required": false
+  },
+  {
+   "id": "minecraft:gray_stained_glass",
+   "required": false
+  },
+  {
+   "id": "minecraft:gray_stained_glass_pane",
+   "required": false
+  },
+  {
+   "id": "minecraft:gray_concrete_powder",
+   "required": false
+  },
+  {
+   "id": "minecraft:gray_shulker_box",
+   "required": false
+  },
+  {
+   "id": "minecraft:gray_candle",
+   "required": false
+  },
+  {
+   "id": "minecraft:light_gray_wool",
+   "required": false
+  },
+  {
+   "id": "minecraft:light_gray_carpet",
+   "required": false
+  },
+  {
+   "id": "minecraft:light_gray_bed",
+   "required": false
+  },
+  {
+   "id": "minecraft:light_gray_banner",
+   "required": false
+  },
+  {
+   "id": "minecraft:light_gray_terracotta",
+   "required": false
+  },
+  {
+   "id": "minecraft:light_gray_stained_glass",
+   "required": false
+  },
+  {
+   "id": "minecraft:light_gray_stained_glass_pane",
+   "required": false
+  },
+  {
+   "id": "minecraft:light_gray_concrete_powder",
+   "required": false
+  },
+  {
+   "id": "minecraft:light_gray_shulker_box",
+   "required": false
+  },
+  {
+   "id": "minecraft:light_gray_candle",
+   "required": false
+  },
+  {
+   "id": "minecraft:cyan_wool",
+   "required": false
+  },
+  {
+   "id": "minecraft:cyan_carpet",
+   "required": false
+  },
+  {
+   "id": "minecraft:cyan_bed",
+   "required": false
+  },
+  {
+   "id": "minecraft:cyan_banner",
+   "required": false
+  },
+  {
+   "id": "minecraft:cyan_terracotta",
+   "required": false
+  },
+  {
+   "id": "minecraft:cyan_stained_glass",
+   "required": false
+  },
+  {
+   "id": "minecraft:cyan_stained_glass_pane",
+   "required": false
+  },
+  {
+   "id": "minecraft:cyan_concrete_powder",
+   "required": false
+  },
+  {
+   "id": "minecraft:cyan_shulker_box",
+   "required": false
+  },
+  {
+   "id": "minecraft:cyan_candle",
+   "required": false
+  },
+  {
+   "id": "minecraft:purple_wool",
+   "required": false
+  },
+  {
+   "id": "minecraft:purple_carpet",
+   "required": false
+  },
+  {
+   "id": "minecraft:purple_bed",
+   "required": false
+  },
+  {
+   "id": "minecraft:purple_banner",
+   "required": false
+  },
+  {
+   "id": "minecraft:purple_terracotta",
+   "required": false
+  },
+  {
+   "id": "minecraft:purple_stained_glass",
+   "required": false
+  },
+  {
+   "id": "minecraft:purple_stained_glass_pane",
+   "required": false
+  },
+  {
+   "id": "minecraft:purple_concrete_powder",
+   "required": false
+  },
+  {
+   "id": "minecraft:purple_shulker_box",
+   "required": false
+  },
+  {
+   "id": "minecraft:purple_candle",
+   "required": false
+  },
+  {
+   "id": "minecraft:blue_wool",
+   "required": false
+  },
+  {
+   "id": "minecraft:blue_carpet",
+   "required": false
+  },
+  {
+   "id": "minecraft:blue_bed",
+   "required": false
+  },
+  {
+   "id": "minecraft:blue_banner",
+   "required": false
+  },
+  {
+   "id": "minecraft:blue_terracotta",
+   "required": false
+  },
+  {
+   "id": "minecraft:blue_stained_glass",
+   "required": false
+  },
+  {
+   "id": "minecraft:blue_stained_glass_pane",
+   "required": false
+  },
+  {
+   "id": "minecraft:blue_concrete_powder",
+   "required": false
+  },
+  {
+   "id": "minecraft:blue_shulker_box",
+   "required": false
+  },
+  {
+   "id": "minecraft:blue_candle",
+   "required": false
+  },
+  {
+   "id": "minecraft:brown_wool",
+   "required": false
+  },
+  {
+   "id": "minecraft:brown_carpet",
+   "required": false
+  },
+  {
+   "id": "minecraft:brown_bed",
+   "required": false
+  },
+  {
+   "id": "minecraft:brown_banner",
+   "required": false
+  },
+  {
+   "id": "minecraft:brown_terracotta",
+   "required": false
+  },
+  {
+   "id": "minecraft:brown_stained_glass",
+   "required": false
+  },
+  {
+   "id": "minecraft:brown_stained_glass_pane",
+   "required": false
+  },
+  {
+   "id": "minecraft:brown_concrete_powder",
+   "required": false
+  },
+  {
+   "id": "minecraft:brown_shulker_box",
+   "required": false
+  },
+  {
+   "id": "minecraft:brown_candle",
+   "required": false
+  },
+  {
+   "id": "minecraft:green_wool",
+   "required": false
+  },
+  {
+   "id": "minecraft:green_carpet",
+   "required": false
+  },
+  {
+   "id": "minecraft:green_bed",
+   "required": false
+  },
+  {
+   "id": "minecraft:green_banner",
+   "required": false
+  },
+  {
+   "id": "minecraft:green_terracotta",
+   "required": false
+  },
+  {
+   "id": "minecraft:green_stained_glass",
+   "required": false
+  },
+  {
+   "id": "minecraft:green_stained_glass_pane",
+   "required": false
+  },
+  {
+   "id": "minecraft:green_concrete_powder",
+   "required": false
+  },
+  {
+   "id": "minecraft:green_shulker_box",
+   "required": false
+  },
+  {
+   "id": "minecraft:green_candle",
+   "required": false
+  },
+  {
+   "id": "minecraft:red_wool",
+   "required": false
+  },
+  {
+   "id": "minecraft:red_carpet",
+   "required": false
+  },
+  {
+   "id": "minecraft:red_bed",
+   "required": false
+  },
+  {
+   "id": "minecraft:red_banner",
+   "required": false
+  },
+  {
+   "id": "minecraft:red_terracotta",
+   "required": false
+  },
+  {
+   "id": "minecraft:red_stained_glass",
+   "required": false
+  },
+  {
+   "id": "minecraft:red_stained_glass_pane",
+   "required": false
+  },
+  {
+   "id": "minecraft:red_concrete_powder",
+   "required": false
+  },
+  {
+   "id": "minecraft:red_shulker_box",
+   "required": false
+  },
+  {
+   "id": "minecraft:red_candle",
+   "required": false
+  },
+  {
+   "id": "minecraft:black_wool",
+   "required": false
+  },
+  {
+   "id": "minecraft:black_carpet",
+   "required": false
+  },
+  {
+   "id": "minecraft:black_bed",
+   "required": false
+  },
+  {
+   "id": "minecraft:black_banner",
+   "required": false
+  },
+  {
+   "id": "minecraft:black_terracotta",
+   "required": false
+  },
+  {
+   "id": "minecraft:black_stained_glass",
+   "required": false
+  },
+  {
+   "id": "minecraft:black_stained_glass_pane",
+   "required": false
+  },
+  {
+   "id": "minecraft:black_concrete_powder",
+   "required": false
+  },
+  {
+   "id": "minecraft:black_shulker_box",
+   "required": false
+  },
+  {
+   "id": "minecraft:black_candle",
+   "required": false
+  },
+  {
+   "id": "minecraft:cobblestone_stairs",
+   "required": false
+  },
+  {
+   "id": "minecraft:cobblestone_slab",
+   "required": false
+  },
+  {
+   "id": "minecraft:mossy_cobblestone_stairs",
+   "required": false
+  },
+  {
+   "id": "minecraft:mossy_cobblestone_slab",
+   "required": false
+  },
+  {
+   "id": "minecraft:stone_stairs",
+   "required": false
+  },
+  {
+   "id": "minecraft:stone_slab",
+   "required": false
+  },
+  {
+   "id": "minecraft:smooth_stone_stairs",
+   "required": false
+  },
+  {
+   "id": "minecraft:smooth_stone_slab",
+   "required": false
+  },
+  {
+   "id": "minecraft:stone_brick_stairs",
+   "required": false
+  },
+  {
+   "id": "minecraft:stone_brick_slab",
+   "required": false
+  },
+  {
+   "id": "minecraft:mossy_stone_brick_stairs",
+   "required": false
+  },
+  {
+   "id": "minecraft:mossy_stone_brick_slab",
+   "required": false
+  },
+  {
+   "id": "minecraft:sandstone_stairs",
+   "required": false
+  },
+  {
+   "id": "minecraft:sandstone_slab",
+   "required": false
+  },
+  {
+   "id": "minecraft:smooth_sandstone_stairs",
+   "required": false
+  },
+  {
+   "id": "minecraft:smooth_sandstone_slab",
+   "required": false
+  },
+  {
+   "id": "minecraft:red_sandstone_stairs",
+   "required": false
+  },
+  {
+   "id": "minecraft:red_sandstone_slab",
+   "required": false
+  },
+  {
+   "id": "minecraft:smooth_red_sandstone_stairs",
+   "required": false
+  },
+  {
+   "id": "minecraft:smooth_red_sandstone_slab",
+   "required": false
+  },
+  {
+   "id": "minecraft:brick_stairs",
+   "required": false
+  },
+  {
+   "id": "minecraft:brick_slab",
+   "required": false
+  },
+  {
+   "id": "minecraft:mud_brick_stairs",
+   "required": false
+  },
+  {
+   "id": "minecraft:mud_brick_slab",
+   "required": false
+  },
+  {
+   "id": "minecraft:nether_brick_stairs",
+   "required": false
+  },
+  {
+   "id": "minecraft:nether_brick_slab",
+   "required": false
+  },
+  {
+   "id": "minecraft:red_nether_brick_stairs",
+   "required": false
+  },
+  {
+   "id": "minecraft:red_nether_brick_slab",
+   "required": false
+  },
+  {
+   "id": "minecraft:end_stone_brick_stairs",
+   "required": false
+  },
+  {
+   "id": "minecraft:end_stone_brick_slab",
+   "required": false
+  },
+  {
+   "id": "minecraft:granite_stairs",
+   "required": false
+  },
+  {
+   "id": "minecraft:granite_slab",
+   "required": false
+  },
+  {
+   "id": "minecraft:polished_granite_stairs",
+   "required": false
+  },
+  {
+   "id": "minecraft:polished_granite_slab",
+   "required": false
+  },
+  {
+   "id": "minecraft:diorite_stairs",
+   "required": false
+  },
+  {
+   "id": "minecraft:diorite_slab",
+   "required": false
+  },
+  {
+   "id": "minecraft:polished_diorite_stairs",
+   "required": false
+  },
+  {
+   "id": "minecraft:polished_diorite_slab",
+   "required": false
+  },
+  {
+   "id": "minecraft:andesite_stairs",
+   "required": false
+  },
+  {
+   "id": "minecraft:andesite_slab",
+   "required": false
+  },
+  {
+   "id": "minecraft:polished_andesite_stairs",
+   "required": false
+  },
+  {
+   "id": "minecraft:polished_andesite_slab",
+   "required": false
+  },
+  {
+   "id": "minecraft:cobbled_deepslate_stairs",
+   "required": false
+  },
+  {
+   "id": "minecraft:cobbled_deepslate_slab",
+   "required": false
+  },
+  {
+   "id": "minecraft:polished_deepslate_stairs",
+   "required": false
+  },
+  {
+   "id": "minecraft:polished_deepslate_slab",
+   "required": false
+  },
+  {
+   "id": "minecraft:deepslate_brick_stairs",
+   "required": false
+  },
+  {
+   "id": "minecraft:deepslate_brick_slab",
+   "required": false
+  },
+  {
+   "id": "minecraft:deepslate_tile_stairs",
+   "required": false
+  },
+  {
+   "id": "minecraft:deepslate_tile_slab",
+   "required": false
+  },
+  {
+   "id": "minecraft:blackstone_stairs",
+   "required": false
+  },
+  {
+   "id": "minecraft:blackstone_slab",
+   "required": false
+  },
+  {
+   "id": "minecraft:polished_blackstone_stairs",
+   "required": false
+  },
+  {
+   "id": "minecraft:polished_blackstone_slab",
+   "required": false
+  },
+  {
+   "id": "minecraft:polished_blackstone_brick_stairs",
+   "required": false
+  },
+  {
+   "id": "minecraft:polished_blackstone_brick_slab",
+   "required": false
+  },
+  {
+   "id": "minecraft:prismarine_stairs",
+   "required": false
+  },
+  {
+   "id": "minecraft:prismarine_slab",
+   "required": false
+  },
+  {
+   "id": "minecraft:prismarine_brick_stairs",
+   "required": false
+  },
+  {
+   "id": "minecraft:prismarine_brick_slab",
+   "required": false
+  },
+  {
+   "id": "minecraft:dark_prismarine_stairs",
+   "required": false
+  },
+  {
+   "id": "minecraft:dark_prismarine_slab",
+   "required": false
+  },
+  {
+   "id": "minecraft:quartz_stairs",
+   "required": false
+  },
+  {
+   "id": "minecraft:quartz_slab",
+   "required": false
+  },
+  {
+   "id": "minecraft:smooth_quartz_stairs",
+   "required": false
+  },
+  {
+   "id": "minecraft:smooth_quartz_slab",
+   "required": false
+  },
+  {
+   "id": "minecraft:purpur_stairs",
+   "required": false
+  },
+  {
+   "id": "minecraft:purpur_slab",
+   "required": false
+  },
+  {
+   "id": "minecraft:cut_sandstone_stairs",
+   "required": false
+  },
+  {
+   "id": "minecraft:cut_sandstone_slab",
+   "required": false
+  },
+  {
+   "id": "minecraft:cut_red_sandstone_stairs",
+   "required": false
+  },
+  {
+   "id": "minecraft:cut_red_sandstone_slab",
+   "required": false
+  },
+  {
+   "id": "minecraft:cut_copper_stairs",
+   "required": false
+  },
+  {
+   "id": "minecraft:cut_copper_slab",
+   "required": false
+  },
+  {
+   "id": "minecraft:exposed_cut_copper_stairs",
+   "required": false
+  },
+  {
+   "id": "minecraft:exposed_cut_copper_slab",
+   "required": false
+  },
+  {
+   "id": "minecraft:weathered_cut_copper_stairs",
+   "required": false
+  },
+  {
+   "id": "minecraft:weathered_cut_copper_slab",
+   "required": false
+  },
+  {
+   "id": "minecraft:oxidized_cut_copper_stairs",
+   "required": false
+  },
+  {
+   "id": "minecraft:oxidized_cut_copper_slab",
+   "required": false
+  },
+  {
+   "id": "minecraft:waxed_cut_copper_stairs",
+   "required": false
+  },
+  {
+   "id": "minecraft:waxed_cut_copper_slab",
+   "required": false
+  },
+  {
+   "id": "minecraft:cobblestone_wall",
+   "required": false
+  },
+  {
+   "id": "minecraft:mossy_cobblestone_wall",
+   "required": false
+  },
+  {
+   "id": "minecraft:stone_brick_wall",
+   "required": false
+  },
+  {
+   "id": "minecraft:mossy_stone_brick_wall",
+   "required": false
+  },
+  {
+   "id": "minecraft:sandstone_wall",
+   "required": false
+  },
+  {
+   "id": "minecraft:red_sandstone_wall",
+   "required": false
+  },
+  {
+   "id": "minecraft:brick_wall",
+   "required": false
+  },
+  {
+   "id": "minecraft:mud_brick_wall",
+   "required": false
+  },
+  {
+   "id": "minecraft:nether_brick_wall",
+   "required": false
+  },
+  {
+   "id": "minecraft:red_nether_brick_wall",
+   "required": false
+  },
+  {
+   "id": "minecraft:end_stone_brick_wall",
+   "required": false
+  },
+  {
+   "id": "minecraft:granite_wall",
+   "required": false
+  },
+  {
+   "id": "minecraft:diorite_wall",
+   "required": false
+  },
+  {
+   "id": "minecraft:andesite_wall",
+   "required": false
+  },
+  {
+   "id": "minecraft:cobbled_deepslate_wall",
+   "required": false
+  },
+  {
+   "id": "minecraft:polished_deepslate_wall",
+   "required": false
+  },
+  {
+   "id": "minecraft:deepslate_brick_wall",
+   "required": false
+  },
+  {
+   "id": "minecraft:deepslate_tile_wall",
+   "required": false
+  },
+  {
+   "id": "minecraft:blackstone_wall",
+   "required": false
+  },
+  {
+   "id": "minecraft:polished_blackstone_wall",
+   "required": false
+  },
+  {
+   "id": "minecraft:polished_blackstone_brick_wall",
+   "required": false
+  },
+  {
+   "id": "minecraft:prismarine_wall",
+   "required": false
+  },
+  {
+   "id": "minecraft:stone_bricks",
+   "required": false
+  },
+  {
+   "id": "minecraft:mossy_stone_bricks",
+   "required": false
+  },
+  {
+   "id": "minecraft:chiseled_stone_bricks",
+   "required": false
+  },
+  {
+   "id": "minecraft:bricks",
+   "required": false
+  },
+  {
+   "id": "minecraft:mud_bricks",
+   "required": false
+  },
+  {
+   "id": "minecraft:packed_mud",
+   "required": false
+  },
+  {
+   "id": "minecraft:nether_bricks",
+   "required": false
+  },
+  {
+   "id": "minecraft:red_nether_bricks",
+   "required": false
+  },
+  {
+   "id": "minecraft:chiseled_nether_bricks",
+   "required": false
+  },
+  {
+   "id": "minecraft:end_stone_bricks",
+   "required": false
+  },
+  {
+   "id": "minecraft:polished_granite",
+   "required": false
+  },
+  {
+   "id": "minecraft:polished_diorite",
+   "required": false
+  },
+  {
+   "id": "minecraft:polished_andesite",
+   "required": false
+  },
+  {
+   "id": "minecraft:polished_deepslate",
+   "required": false
+  },
+  {
+   "id": "minecraft:deepslate_bricks",
+   "required": false
+  },
+  {
+   "id": "minecraft:deepslate_tiles",
+   "required": false
+  },
+  {
+   "id": "minecraft:chiseled_deepslate",
+   "required": false
+  },
+  {
+   "id": "minecraft:polished_blackstone",
+   "required": false
+  },
+  {
+   "id": "minecraft:polished_blackstone_bricks",
+   "required": false
+  },
+  {
+   "id": "minecraft:chiseled_polished_blackstone",
+   "required": false
+  },
+  {
+   "id": "minecraft:chiseled_sandstone",
+   "required": false
+  },
+  {
+   "id": "minecraft:chiseled_red_sandstone",
+   "required": false
+  },
+  {
+   "id": "minecraft:cut_sandstone",
+   "required": false
+  },
+  {
+   "id": "minecraft:cut_red_sandstone",
+   "required": false
+  },
+  {
+   "id": "minecraft:smooth_sandstone",
+   "required": false
+  },
+  {
+   "id": "minecraft:prismarine_bricks",
+   "required": false
+  },
+  {
+   "id": "minecraft:dark_prismarine",
+   "required": false
+  },
+  {
+   "id": "minecraft:chiseled_quartz_block",
+   "required": false
+  },
+  {
+   "id": "minecraft:quartz_bricks",
+   "required": false
+  },
+  {
+   "id": "minecraft:quartz_pillar",
+   "required": false
+  },
+  {
+   "id": "minecraft:quartz_block",
+   "required": false
+  },
+  {
+   "id": "minecraft:purpur_block",
+   "required": false
+  },
+  {
+   "id": "minecraft:purpur_pillar",
+   "required": false
+  },
+  {
+   "id": "minecraft:sandstone",
+   "required": false
+  },
+  {
+   "id": "minecraft:red_sandstone",
+   "required": false
+  },
+  {
+   "id": "minecraft:andesite",
+   "required": false
+  },
+  {
+   "id": "minecraft:diorite",
+   "required": false
+  },
+  {
+   "id": "minecraft:granite",
+   "required": false
+  },
+  {
+   "id": "minecraft:coarse_dirt",
+   "required": false
+  },
+  {
+   "id": "minecraft:mossy_cobblestone",
+   "required": false
+  },
+  {
+   "id": "minecraft:cut_copper",
+   "required": false
+  },
+  {
+   "id": "minecraft:exposed_cut_copper",
+   "required": false
+  },
+  {
+   "id": "minecraft:weathered_cut_copper",
+   "required": false
+  },
+  {
+   "id": "minecraft:oxidized_cut_copper",
+   "required": false
+  },
+  {
+   "id": "minecraft:waxed_cut_copper",
+   "required": false
+  },
+  {
+   "id": "minecraft:snow_block",
+   "required": false
+  },
+  {
+   "id": "minecraft:clay",
+   "required": false
+  },
+  {
+   "id": "minecraft:dripstone_block",
+   "required": false
+  },
+  {
+   "id": "minecraft:moss_carpet",
+   "required": false
+  },
+  {
+   "id": "minecraft:stone",
+   "required": false
+  },
+  {
+   "id": "minecraft:smooth_stone",
+   "required": false
+  },
+  {
+   "id": "minecraft:blue_dye",
+   "required": false
+  },
+  {
+   "id": "minecraft:cobblestone",
+   "required": false
+  },
+  {
+   "id": "minecraft:diamond",
+   "required": false
+  },
+  {
+   "id": "minecraft:emerald",
+   "required": false
+  },
+  {
+   "id": "minecraft:feather",
+   "required": false
+  },
+  {
+   "id": "minecraft:leather",
+   "required": false
+  },
+  {
+   "id": "minecraft:nether_star",
+   "required": false
+  },
+  {
+   "id": "minecraft:string",
+   "required": false
+  },
+  {
+   "id": "silentgear:advanced_upgrade_base",
+   "required": false
+  },
+  {
+   "id": "silentgear:arrow",
+   "required": false
+  },
+  {
+   "id": "silentgear:arrow_blueprint",
+   "required": false
+  },
+  {
+   "id": "silentgear:arrow_template",
+   "required": false
+  },
+  {
+   "id": "silentgear:axe",
+   "required": false
+  },
+  {
+   "id": "silentgear:axe_blueprint",
+   "required": false
+  },
+  {
+   "id": "silentgear:axe_template",
+   "required": false
+  },
+  {
+   "id": "silentgear:azure_repair_kit",
+   "required": false
+  },
+  {
+   "id": "silentgear:binding_blueprint",
+   "required": false
+  },
+  {
+   "id": "silentgear:binding_template",
+   "required": false
+  },
+  {
+   "id": "silentgear:black_fluffy_block",
+   "required": false
+  },
+  {
+   "id": "silentgear:blue_fluffy_block",
+   "required": false
+  },
+  {
+   "id": "silentgear:blueprint_book",
+   "required": false
+  },
+  {
+   "id": "silentgear:blueprint_paper",
+   "required": false
+  },
+  {
+   "id": "silentgear:boots",
+   "required": false
+  },
+  {
+   "id": "silentgear:boots_blueprint",
+   "required": false
+  },
+  {
+   "id": "silentgear:boots_template",
+   "required": false
+  },
+  {
+   "id": "silentgear:bort",
+   "required": false
+  },
+  {
+   "id": "silentgear:bow",
+   "required": false
+  },
+  {
+   "id": "silentgear:bow_blueprint",
+   "required": false
+  },
+  {
+   "id": "silentgear:bow_template",
+   "required": false
+  },
+  {
+   "id": "silentgear:bracelet",
+   "required": false
+  },
+  {
+   "id": "silentgear:bracelet_blueprint",
+   "required": false
+  },
+  {
+   "id": "silentgear:bracelet_template",
+   "required": false
+  },
+  {
+   "id": "silentgear:brown_fluffy_block",
+   "required": false
+  },
+  {
+   "id": "silentgear:chestplate",
+   "required": false
+  },
+  {
+   "id": "silentgear:chestplate_blueprint",
+   "required": false
+  },
+  {
+   "id": "silentgear:chestplate_template",
+   "required": false
+  },
+  {
+   "id": "silentgear:coating_blueprint",
+   "required": false
+  },
+  {
+   "id": "silentgear:coating_smithing_template",
+   "required": false
+  },
+  {
+   "id": "silentgear:coating_template",
+   "required": false
+  },
+  {
+   "id": "silentgear:cord_blueprint",
+   "required": false
+  },
+  {
+   "id": "silentgear:cord_template",
+   "required": false
+  },
+  {
+   "id": "silentgear:crimson_repair_kit",
+   "required": false
+  },
+  {
+   "id": "silentgear:crossbow",
+   "required": false
+  },
+  {
+   "id": "silentgear:crossbow_blueprint",
+   "required": false
+  },
+  {
+   "id": "silentgear:crossbow_template",
+   "required": false
+  },
+  {
+   "id": "silentgear:crude_repair_kit",
+   "required": false
+  },
+  {
+   "id": "silentgear:crushed_shulker_shell",
+   "required": false
+  },
+  {
+   "id": "silentgear:cyan_fluffy_block",
+   "required": false
+  },
+  {
+   "id": "silentgear:dagger",
+   "required": false
+  },
+  {
+   "id": "silentgear:dagger_blueprint",
+   "required": false
+  },
+  {
+   "id": "silentgear:dagger_template",
+   "required": false
+  },
+  {
+   "id": "silentgear:elytra",
+   "required": false
+  },
+  {
+   "id": "silentgear:elytra_blueprint",
+   "required": false
+  },
+  {
+   "id": "silentgear:elytra_template",
+   "required": false
+  },
+  {
+   "id": "silentgear:excavator",
+   "required": false
+  },
+  {
+   "id": "silentgear:excavator_blueprint",
+   "required": false
+  },
+  {
+   "id": "silentgear:excavator_template",
+   "required": false
+  },
+  {
+   "id": "silentgear:fine_silk",
+   "required": false
+  },
+  {
+   "id": "silentgear:fine_silk_cloth",
+   "required": false
+  },
+  {
+   "id": "silentgear:fishing_rod",
+   "required": false
+  },
+  {
+   "id": "silentgear:fishing_rod_blueprint",
+   "required": false
+  },
+  {
+   "id": "silentgear:fishing_rod_template",
+   "required": false
+  },
+  {
+   "id": "silentgear:flax_string",
+   "required": false
+  },
+  {
+   "id": "silentgear:fletching_blueprint",
+   "required": false
+  },
+  {
+   "id": "silentgear:fletching_template",
+   "required": false
+  },
+  {
+   "id": "silentgear:fluffy_fabric",
+   "required": false
+  },
+  {
+   "id": "silentgear:fluffy_feather",
+   "required": false
+  },
+  {
+   "id": "silentgear:fluffy_puff",
+   "required": false
+  },
+  {
+   "id": "silentgear:fluffy_seeds",
+   "required": false
+  },
+  {
+   "id": "silentgear:fluffy_string",
+   "required": false
+  },
+  {
+   "id": "silentgear:golden_nether_banana",
+   "required": false
+  },
+  {
+   "id": "silentgear:gray_fluffy_block",
+   "required": false
+  },
+  {
+   "id": "silentgear:green_fluffy_block",
+   "required": false
+  },
+  {
+   "id": "silentgear:grip_blueprint",
+   "required": false
+  },
+  {
+   "id": "silentgear:grip_template",
+   "required": false
+  },
+  {
+   "id": "silentgear:guide_book",
+   "required": false
+  },
+  {
+   "id": "silentgear:hammer",
+   "required": false
+  },
+  {
+   "id": "silentgear:hammer_blueprint",
+   "required": false
+  },
+  {
+   "id": "silentgear:hammer_template",
+   "required": false
+  },
+  {
+   "id": "silentgear:helmet",
+   "required": false
+  },
+  {
+   "id": "silentgear:helmet_blueprint",
+   "required": false
+  },
+  {
+   "id": "silentgear:helmet_template",
+   "required": false
+  },
+  {
+   "id": "silentgear:hoe",
+   "required": false
+  },
+  {
+   "id": "silentgear:hoe_blueprint",
+   "required": false
+  },
+  {
+   "id": "silentgear:hoe_template",
+   "required": false
+  },
+  {
+   "id": "silentgear:iron_rod",
+   "required": false
+  },
+  {
+   "id": "silentgear:jeweler_tools",
+   "required": false
+  },
+  {
+   "id": "silentgear:katana",
+   "required": false
+  },
+  {
+   "id": "silentgear:katana_blueprint",
+   "required": false
+  },
+  {
+   "id": "silentgear:katana_template",
+   "required": false
+  },
+  {
+   "id": "silentgear:knife",
+   "required": false
+  },
+  {
+   "id": "silentgear:knife_blueprint",
+   "required": false
+  },
+  {
+   "id": "silentgear:knife_template",
+   "required": false
+  },
+  {
+   "id": "silentgear:leather_scrap",
+   "required": false
+  },
+  {
+   "id": "silentgear:leggings",
+   "required": false
+  },
+  {
+   "id": "silentgear:leggings_blueprint",
+   "required": false
+  },
+  {
+   "id": "silentgear:leggings_template",
+   "required": false
+  },
+  {
+   "id": "silentgear:light_blue_fluffy_block",
+   "required": false
+  },
+  {
+   "id": "silentgear:light_gray_fluffy_block",
+   "required": false
+  },
+  {
+   "id": "silentgear:lime_fluffy_block",
+   "required": false
+  },
+  {
+   "id": "silentgear:lining_blueprint",
+   "required": false
+  },
+  {
+   "id": "silentgear:lining_template",
+   "required": false
+  },
+  {
+   "id": "silentgear:machete",
+   "required": false
+  },
+  {
+   "id": "silentgear:machete_blueprint",
+   "required": false
+  },
+  {
+   "id": "silentgear:machete_template",
+   "required": false
+  },
+  {
+   "id": "silentgear:magenta_fluffy_block",
+   "required": false
+  },
+  {
+   "id": "silentgear:material_grader",
+   "required": false
+  },
+  {
+   "id": "silentgear:mattock",
+   "required": false
+  },
+  {
+   "id": "silentgear:mattock_blueprint",
+   "required": false
+  },
+  {
+   "id": "silentgear:mattock_template",
+   "required": false
+  },
+  {
+   "id": "silentgear:metal_alloyer",
+   "required": false
+  },
+  {
+   "id": "silentgear:metal_press",
+   "required": false
+  },
+  {
+   "id": "silentgear:mod_kit",
+   "required": false
+  },
+  {
+   "id": "silentgear:nether_star_fragment",
+   "required": false
+  },
+  {
+   "id": "silentgear:netherwood_charcoal",
+   "required": false
+  },
+  {
+   "id": "silentgear:netherwood_door",
+   "required": false
+  },
+  {
+   "id": "silentgear:netherwood_fence",
+   "required": false
+  },
+  {
+   "id": "silentgear:netherwood_fence_gate",
+   "required": false
+  },
+  {
+   "id": "silentgear:netherwood_planks",
+   "required": false
+  },
+  {
+   "id": "silentgear:netherwood_slab",
+   "required": false
+  },
+  {
+   "id": "silentgear:netherwood_stairs",
+   "required": false
+  },
+  {
+   "id": "silentgear:netherwood_stick",
+   "required": false
+  },
+  {
+   "id": "silentgear:netherwood_trapdoor",
+   "required": false
+  },
+  {
+   "id": "silentgear:netherwood_wood",
+   "required": false
+  },
+  {
+   "id": "silentgear:orange_fluffy_block",
+   "required": false
+  },
+  {
+   "id": "silentgear:paxel",
+   "required": false
+  },
+  {
+   "id": "silentgear:paxel_blueprint",
+   "required": false
+  },
+  {
+   "id": "silentgear:paxel_template",
+   "required": false
+  },
+  {
+   "id": "silentgear:pickaxe",
+   "required": false
+  },
+  {
+   "id": "silentgear:pickaxe_blueprint",
+   "required": false
+  },
+  {
+   "id": "silentgear:pickaxe_template",
+   "required": false
+  },
+  {
+   "id": "silentgear:pink_fluffy_block",
+   "required": false
+  },
+  {
+   "id": "silentgear:prospector_hammer",
+   "required": false
+  },
+  {
+   "id": "silentgear:prospector_hammer_blueprint",
+   "required": false
+  },
+  {
+   "id": "silentgear:prospector_hammer_template",
+   "required": false
+  },
+  {
+   "id": "silentgear:purple_fluffy_block",
+   "required": false
+  },
+  {
+   "id": "silentgear:recrystallizer",
+   "required": false
+  },
+  {
+   "id": "silentgear:red_card_upgrade",
+   "required": false
+  },
+  {
+   "id": "silentgear:red_fluffy_block",
+   "required": false
+  },
+  {
+   "id": "silentgear:refabricator",
+   "required": false
+  },
+  {
+   "id": "silentgear:ring",
+   "required": false
+  },
+  {
+   "id": "silentgear:ring_blueprint",
+   "required": false
+  },
+  {
+   "id": "silentgear:ring_template",
+   "required": false
+  },
+  {
+   "id": "silentgear:road_maker_upgrade",
+   "required": false
+  },
+  {
+   "id": "silentgear:rod_blueprint",
+   "required": false
+  },
+  {
+   "id": "silentgear:rod_template",
+   "required": false
+  },
+  {
+   "id": "silentgear:rough_rod",
+   "required": false
+  },
+  {
+   "id": "silentgear:salvager",
+   "required": false
+  },
+  {
+   "id": "silentgear:saw",
+   "required": false
+  },
+  {
+   "id": "silentgear:saw_blueprint",
+   "required": false
+  },
+  {
+   "id": "silentgear:saw_template",
+   "required": false
+  },
+  {
+   "id": "silentgear:shears",
+   "required": false
+  },
+  {
+   "id": "silentgear:shears_blueprint",
+   "required": false
+  },
+  {
+   "id": "silentgear:shears_template",
+   "required": false
+  },
+  {
+   "id": "silentgear:shield_blueprint",
+   "required": false
+  },
+  {
+   "id": "silentgear:shield_template",
+   "required": false
+  },
+  {
+   "id": "silentgear:shovel",
+   "required": false
+  },
+  {
+   "id": "silentgear:shovel_blueprint",
+   "required": false
+  },
+  {
+   "id": "silentgear:shovel_template",
+   "required": false
+  },
+  {
+   "id": "silentgear:sickle",
+   "required": false
+  },
+  {
+   "id": "silentgear:sickle_blueprint",
+   "required": false
+  },
+  {
+   "id": "silentgear:sickle_template",
+   "required": false
+  },
+  {
+   "id": "silentgear:sinew_fiber",
+   "required": false
+  },
+  {
+   "id": "silentgear:slingshot",
+   "required": false
+  },
+  {
+   "id": "silentgear:slingshot_blueprint",
+   "required": false
+  },
+  {
+   "id": "silentgear:slingshot_template",
+   "required": false
+  },
+  {
+   "id": "silentgear:spear",
+   "required": false
+  },
+  {
+   "id": "silentgear:spear_blueprint",
+   "required": false
+  },
+  {
+   "id": "silentgear:spear_template",
+   "required": false
+  },
+  {
+   "id": "silentgear:spoon_upgrade",
+   "required": false
+  },
+  {
+   "id": "silentgear:starlight_charger",
+   "required": false
+  },
+  {
+   "id": "silentgear:stone_rod",
+   "required": false
+  },
+  {
+   "id": "silentgear:stone_torch",
+   "required": false
+  },
+  {
+   "id": "silentgear:sturdy_repair_kit",
+   "required": false
+  },
+  {
+   "id": "silentgear:sword",
+   "required": false
+  },
+  {
+   "id": "silentgear:sword_blueprint",
+   "required": false
+  },
+  {
+   "id": "silentgear:sword_template",
+   "required": false
+  },
+  {
+   "id": "silentgear:template_board",
+   "required": false
+  },
+  {
+   "id": "silentgear:tip_blueprint",
+   "required": false
+  },
+  {
+   "id": "silentgear:tip_template",
+   "required": false
+  },
+  {
+   "id": "silentgear:trident",
+   "required": false
+  },
+  {
+   "id": "silentgear:trident_blueprint",
+   "required": false
+  },
+  {
+   "id": "silentgear:upgrade_base",
+   "required": false
+  },
+  {
+   "id": "silentgear:very_crude_repair_kit",
+   "required": false
+  },
+  {
+   "id": "silentgear:white_fluffy_block",
+   "required": false
+  },
+  {
+   "id": "silentgear:wide_plate_upgrade",
+   "required": false
+  },
+  {
+   "id": "silentgear:yellow_fluffy_block",
+   "required": false
+  },
+  {
+   "id": "minecraft:black_dye",
+   "required": false
+  },
+  {
+   "id": "minecraft:cyan_dye",
+   "required": false
+  },
+  {
+   "id": "minecraft:green_dye",
+   "required": false
+  },
+  {
+   "id": "minecraft:light_blue_dye",
+   "required": false
+  },
+  {
+   "id": "minecraft:lime_dye",
+   "required": false
+  },
+  {
+   "id": "minecraft:magenta_dye",
+   "required": false
+  },
+  {
+   "id": "minecraft:orange_dye",
+   "required": false
+  },
+  {
+   "id": "minecraft:pink_dye",
+   "required": false
+  },
+  {
+   "id": "minecraft:purple_dye",
+   "required": false
+  },
+  {
+   "id": "minecraft:red_dye",
+   "required": false
+  },
+  {
+   "id": "minecraft:white_dye",
+   "required": false
+  },
+  {
+   "id": "minecraft:yellow_dye",
+   "required": false
+  },
+  {
+   "id": "silentgems:alexandrite",
+   "required": false
+  },
+  {
+   "id": "silentgems:alexandrite_bricks",
+   "required": false
+  },
+  {
+   "id": "silentgems:alexandrite_glass",
+   "required": false
+  },
+  {
+   "id": "silentgems:alexandrite_lamp",
+   "required": false
+  },
+  {
+   "id": "silentgems:alexandrite_lamp_inverted_on",
+   "required": false
+  },
+  {
+   "id": "silentgems:ammolite",
+   "required": false
+  },
+  {
+   "id": "silentgems:ammolite_bricks",
+   "required": false
+  },
+  {
+   "id": "silentgems:ammolite_glass",
+   "required": false
+  },
+  {
+   "id": "silentgems:ammolite_lamp",
+   "required": false
+  },
+  {
+   "id": "silentgems:ammolite_lamp_inverted_on",
+   "required": false
+  },
+  {
+   "id": "silentgems:black_diamond",
+   "required": false
+  },
+  {
+   "id": "silentgems:black_diamond_bricks",
+   "required": false
+  },
+  {
+   "id": "silentgems:black_diamond_glass",
+   "required": false
+  },
+  {
+   "id": "silentgems:black_diamond_lamp",
+   "required": false
+  },
+  {
+   "id": "silentgems:black_diamond_lamp_inverted_on",
+   "required": false
+  },
+  {
+   "id": "silentgems:carnelian",
+   "required": false
+  },
+  {
+   "id": "silentgems:carnelian_bricks",
+   "required": false
+  },
+  {
+   "id": "silentgems:carnelian_glass",
+   "required": false
+  },
+  {
+   "id": "silentgems:carnelian_lamp",
+   "required": false
+  },
+  {
+   "id": "silentgems:carnelian_lamp_inverted_on",
+   "required": false
+  },
+  {
+   "id": "silentgems:citrine",
+   "required": false
+  },
+  {
+   "id": "silentgems:citrine_bricks",
+   "required": false
+  },
+  {
+   "id": "silentgems:citrine_glass",
+   "required": false
+  },
+  {
+   "id": "silentgems:citrine_lamp",
+   "required": false
+  },
+  {
+   "id": "silentgems:citrine_lamp_inverted_on",
+   "required": false
+  },
+  {
+   "id": "silentgems:flower_basket",
+   "required": false
+  },
+  {
+   "id": "silentgems:heliodor",
+   "required": false
+  },
+  {
+   "id": "silentgems:heliodor_bricks",
+   "required": false
+  },
+  {
+   "id": "silentgems:heliodor_glass",
+   "required": false
+  },
+  {
+   "id": "silentgems:heliodor_lamp",
+   "required": false
+  },
+  {
+   "id": "silentgems:heliodor_lamp_inverted_on",
+   "required": false
+  },
+  {
+   "id": "silentgems:iolite",
+   "required": false
+  },
+  {
+   "id": "silentgems:iolite_bricks",
+   "required": false
+  },
+  {
+   "id": "silentgems:iolite_glass",
+   "required": false
+  },
+  {
+   "id": "silentgems:iolite_lamp",
+   "required": false
+  },
+  {
+   "id": "silentgems:iolite_lamp_inverted_on",
+   "required": false
+  },
+  {
+   "id": "silentgems:iron_potato",
+   "required": false
+  },
+  {
+   "id": "silentgems:kyanite",
+   "required": false
+  },
+  {
+   "id": "silentgems:kyanite_bricks",
+   "required": false
+  },
+  {
+   "id": "silentgems:kyanite_glass",
+   "required": false
+  },
+  {
+   "id": "silentgems:kyanite_lamp",
+   "required": false
+  },
+  {
+   "id": "silentgems:kyanite_lamp_inverted_on",
+   "required": false
+  },
+  {
+   "id": "silentgems:moldavite",
+   "required": false
+  },
+  {
+   "id": "silentgems:moldavite_bricks",
+   "required": false
+  },
+  {
+   "id": "silentgems:moldavite_glass",
+   "required": false
+  },
+  {
+   "id": "silentgems:moldavite_lamp",
+   "required": false
+  },
+  {
+   "id": "silentgems:moldavite_lamp_inverted_on",
+   "required": false
+  },
+  {
+   "id": "silentgems:peridot",
+   "required": false
+  },
+  {
+   "id": "silentgems:peridot_bricks",
+   "required": false
+  },
+  {
+   "id": "silentgems:peridot_glass",
+   "required": false
+  },
+  {
+   "id": "silentgems:peridot_lamp",
+   "required": false
+  },
+  {
+   "id": "silentgems:peridot_lamp_inverted_on",
+   "required": false
+  },
+  {
+   "id": "silentgems:potato_on_a_stick",
+   "required": false
+  },
+  {
+   "id": "silentgems:rose_quartz",
+   "required": false
+  },
+  {
+   "id": "silentgems:rose_quartz_bricks",
+   "required": false
+  },
+  {
+   "id": "silentgems:rose_quartz_glass",
+   "required": false
+  },
+  {
+   "id": "silentgems:rose_quartz_lamp",
+   "required": false
+  },
+  {
+   "id": "silentgems:rose_quartz_lamp_inverted_on",
+   "required": false
+  },
+  {
+   "id": "silentgems:ruby",
+   "required": false
+  },
+  {
+   "id": "silentgems:ruby_bricks",
+   "required": false
+  },
+  {
+   "id": "silentgems:ruby_glass",
+   "required": false
+  },
+  {
+   "id": "silentgems:ruby_lamp",
+   "required": false
+  },
+  {
+   "id": "silentgems:ruby_lamp_inverted_on",
+   "required": false
+  },
+  {
+   "id": "silentgems:sapphire",
+   "required": false
+  },
+  {
+   "id": "silentgems:sapphire_bricks",
+   "required": false
+  },
+  {
+   "id": "silentgems:sapphire_glass",
+   "required": false
+  },
+  {
+   "id": "silentgems:sapphire_lamp",
+   "required": false
+  },
+  {
+   "id": "silentgems:sapphire_lamp_inverted_on",
+   "required": false
+  },
+  {
+   "id": "silentgems:soul_gem",
+   "required": false
+  },
+  {
+   "id": "silentgems:sugar_cookie",
+   "required": false
+  },
+  {
+   "id": "silentgems:summon_kitty",
+   "required": false
+  },
+  {
+   "id": "silentgems:summon_puppy",
+   "required": false
+  },
+  {
+   "id": "silentgems:topaz",
+   "required": false
+  },
+  {
+   "id": "silentgems:topaz_bricks",
+   "required": false
+  },
+  {
+   "id": "silentgems:topaz_glass",
+   "required": false
+  },
+  {
+   "id": "silentgems:topaz_lamp",
+   "required": false
+  },
+  {
+   "id": "silentgems:topaz_lamp_inverted_on",
+   "required": false
+  },
+  {
+   "id": "silentgems:turquoise",
+   "required": false
+  },
+  {
+   "id": "silentgems:turquoise_bricks",
+   "required": false
+  },
+  {
+   "id": "silentgems:turquoise_glass",
+   "required": false
+  },
+  {
+   "id": "silentgems:turquoise_lamp",
+   "required": false
+  },
+  {
+   "id": "silentgems:turquoise_lamp_inverted_on",
+   "required": false
+  },
+  {
+   "id": "silentgems:uncooked_fishy_stew",
+   "required": false
+  },
+  {
+   "id": "silentgems:uncooked_meaty_stew",
+   "required": false
+  },
+  {
+   "id": "silentgems:white_diamond",
+   "required": false
+  },
+  {
+   "id": "silentgems:white_diamond_bricks",
+   "required": false
+  },
+  {
+   "id": "silentgems:white_diamond_glass",
+   "required": false
+  },
+  {
+   "id": "silentgems:white_diamond_lamp",
+   "required": false
+  },
+  {
+   "id": "silentgems:white_diamond_lamp_inverted_on",
+   "required": false
+  },
+  {
+   "id": "sophisticatedbackpacks:advanced_alchemy_upgrade",
+   "required": false
+  },
+  {
+   "id": "sophisticatedbackpacks:advanced_compacting_upgrade",
+   "required": false
+  },
+  {
+   "id": "sophisticatedbackpacks:advanced_deposit_upgrade",
+   "required": false
+  },
+  {
+   "id": "sophisticatedbackpacks:advanced_feeding_upgrade",
+   "required": false
+  },
+  {
+   "id": "sophisticatedbackpacks:advanced_filter_upgrade",
+   "required": false
+  },
+  {
+   "id": "sophisticatedbackpacks:advanced_jukebox_upgrade",
+   "required": false
+  },
+  {
+   "id": "sophisticatedbackpacks:advanced_magnet_upgrade",
+   "required": false
+  },
+  {
+   "id": "sophisticatedbackpacks:advanced_mob_catcher_upgrade",
+   "required": false
+  },
+  {
+   "id": "sophisticatedbackpacks:advanced_pickup_upgrade",
+   "required": false
+  },
+  {
+   "id": "sophisticatedbackpacks:advanced_pump_upgrade",
+   "required": false
+  },
+  {
+   "id": "sophisticatedbackpacks:advanced_refill_upgrade",
+   "required": false
+  },
+  {
+   "id": "sophisticatedbackpacks:advanced_restock_upgrade",
+   "required": false
+  },
+  {
+   "id": "sophisticatedbackpacks:advanced_tool_swapper_upgrade",
+   "required": false
+  },
+  {
+   "id": "sophisticatedbackpacks:advanced_void_upgrade",
+   "required": false
+  },
+  {
+   "id": "sophisticatedbackpacks:alchemy_upgrade",
+   "required": false
+  },
+  {
+   "id": "sophisticatedbackpacks:anvil_upgrade",
+   "required": false
+  },
+  {
+   "id": "sophisticatedbackpacks:auto_blasting_upgrade",
+   "required": false
+  },
+  {
+   "id": "sophisticatedbackpacks:auto_smelting_upgrade",
+   "required": false
+  },
+  {
+   "id": "sophisticatedbackpacks:auto_smoking_upgrade",
+   "required": false
+  },
+  {
+   "id": "sophisticatedbackpacks:backpack",
+   "required": false
+  },
+  {
+   "id": "sophisticatedbackpacks:battery_upgrade",
+   "required": false
+  },
+  {
+   "id": "sophisticatedbackpacks:blasting_upgrade",
+   "required": false
+  },
+  {
+   "id": "sophisticatedbackpacks:chipped/alchemy_bench_upgrade",
+   "required": false
+  },
+  {
+   "id": "sophisticatedbackpacks:chipped/botanist_workbench_upgrade",
+   "required": false
+  },
+  {
+   "id": "sophisticatedbackpacks:chipped/carpenters_table_upgrade",
+   "required": false
+  },
+  {
+   "id": "sophisticatedbackpacks:chipped/glassblower_upgrade",
+   "required": false
+  },
+  {
+   "id": "sophisticatedbackpacks:chipped/loom_table_upgrade",
+   "required": false
+  },
+  {
+   "id": "sophisticatedbackpacks:chipped/mason_table_upgrade",
+   "required": false
+  },
+  {
+   "id": "sophisticatedbackpacks:chipped/tinkering_table_upgrade",
+   "required": false
+  },
+  {
+   "id": "sophisticatedbackpacks:compacting_upgrade",
+   "required": false
+  },
+  {
+   "id": "sophisticatedbackpacks:copper_backpack",
+   "required": false
+  },
+  {
+   "id": "sophisticatedbackpacks:crafting_upgrade",
+   "required": false
+  },
+  {
+   "id": "sophisticatedbackpacks:deposit_upgrade",
+   "required": false
+  },
+  {
+   "id": "sophisticatedbackpacks:diamond_backpack",
+   "required": false
+  },
+  {
+   "id": "sophisticatedbackpacks:everlasting_upgrade",
+   "required": false
+  },
+  {
+   "id": "sophisticatedbackpacks:feeding_upgrade",
+   "required": false
+  },
+  {
+   "id": "sophisticatedbackpacks:filter_upgrade",
+   "required": false
+  },
+  {
+   "id": "sophisticatedbackpacks:gold_backpack",
+   "required": false
+  },
+  {
+   "id": "sophisticatedbackpacks:inception_upgrade",
+   "required": false
+  },
+  {
+   "id": "sophisticatedbackpacks:iron_backpack",
+   "required": false
+  },
+  {
+   "id": "sophisticatedbackpacks:jukebox_upgrade",
+   "required": false
+  },
+  {
+   "id": "sophisticatedbackpacks:magnet_upgrade",
+   "required": false
+  },
+  {
+   "id": "sophisticatedbackpacks:mob_catcher_upgrade",
+   "required": false
+  },
+  {
+   "id": "sophisticatedbackpacks:netherite_backpack",
+   "required": false
+  },
+  {
+   "id": "sophisticatedbackpacks:pickup_upgrade",
+   "required": false
+  },
+  {
+   "id": "sophisticatedbackpacks:pump_upgrade",
+   "required": false
+  },
+  {
+   "id": "sophisticatedbackpacks:refill_upgrade",
+   "required": false
+  },
+  {
+   "id": "sophisticatedbackpacks:restock_upgrade",
+   "required": false
+  },
+  {
+   "id": "sophisticatedbackpacks:smelting_upgrade",
+   "required": false
+  },
+  {
+   "id": "sophisticatedbackpacks:smithing_upgrade",
+   "required": false
+  },
+  {
+   "id": "sophisticatedbackpacks:smoking_upgrade",
+   "required": false
+  },
+  {
+   "id": "sophisticatedbackpacks:stack_downgrade_tier_1",
+   "required": false
+  },
+  {
+   "id": "sophisticatedbackpacks:stack_downgrade_tier_2",
+   "required": false
+  },
+  {
+   "id": "sophisticatedbackpacks:stack_downgrade_tier_3",
+   "required": false
+  },
+  {
+   "id": "sophisticatedbackpacks:stack_upgrade_omega_tier",
+   "required": false
+  },
+  {
+   "id": "sophisticatedbackpacks:stack_upgrade_starter_tier",
+   "required": false
+  },
+  {
+   "id": "sophisticatedbackpacks:stack_upgrade_starter_tier_to_tier_1_conversion",
+   "required": false
+  },
+  {
+   "id": "sophisticatedbackpacks:stack_upgrade_starter_tier_to_tier_2_conversion",
+   "required": false
+  },
+  {
+   "id": "sophisticatedbackpacks:stack_upgrade_starter_tier_to_tier_3_conversion",
+   "required": false
+  },
+  {
+   "id": "sophisticatedbackpacks:stack_upgrade_starter_tier_to_tier_4_conversion",
+   "required": false
+  },
+  {
+   "id": "sophisticatedbackpacks:stack_upgrade_tier_1",
+   "required": false
+  },
+  {
+   "id": "sophisticatedbackpacks:stack_upgrade_tier_1_to_tier_2_conversion",
+   "required": false
+  },
+  {
+   "id": "sophisticatedbackpacks:stack_upgrade_tier_1_to_tier_3_conversion",
+   "required": false
+  },
+  {
+   "id": "sophisticatedbackpacks:stack_upgrade_tier_1_to_tier_4_conversion",
+   "required": false
+  },
+  {
+   "id": "sophisticatedbackpacks:stack_upgrade_tier_2",
+   "required": false
+  },
+  {
+   "id": "sophisticatedbackpacks:stack_upgrade_tier_2_to_tier_3_conversion",
+   "required": false
+  },
+  {
+   "id": "sophisticatedbackpacks:stack_upgrade_tier_2_to_tier_4_conversion",
+   "required": false
+  },
+  {
+   "id": "sophisticatedbackpacks:stack_upgrade_tier_3",
+   "required": false
+  },
+  {
+   "id": "sophisticatedbackpacks:stack_upgrade_tier_3_to_tier_4_conversion",
+   "required": false
+  },
+  {
+   "id": "sophisticatedbackpacks:stack_upgrade_tier_4",
+   "required": false
+  },
+  {
+   "id": "sophisticatedbackpacks:stonecutter_upgrade",
+   "required": false
+  },
+  {
+   "id": "sophisticatedbackpacks:tank_upgrade",
+   "required": false
+  },
+  {
+   "id": "sophisticatedbackpacks:tool_swapper_upgrade",
+   "required": false
+  },
+  {
+   "id": "sophisticatedbackpacks:upgrade_base",
+   "required": false
+  },
+  {
+   "id": "sophisticatedbackpacks:void_upgrade",
+   "required": false
+  },
+  {
+   "id": "sophisticatedbackpacks:xp_pump_upgrade",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:acacia_cabinet",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:apple_pie",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:bacon_and_eggs",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:bacon_sandwich",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:bamboo_basket",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:bamboo_cabinet",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:barbecue_stick",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:birch_cabinet",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:black_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:black_hanging_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:blue_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:blue_hanging_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:brown_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:brown_hanging_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:cabbage",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:canvas",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:canvas_rug",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:canvas_sign",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:cherry_cabinet",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:chicken_sandwich",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:chocolate_pie",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:cod_roll",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:cooking_pot",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:crimson_cabinet",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:cutting_board",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:cyan_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:cyan_hanging_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:dark_oak_cabinet",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:diamond_knife",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:egg_sandwich",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:flint_knife",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:fruit_salad",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:full_tatami_mat",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:gleaming_salad_block",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:golden_knife",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:gray_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:gray_hanging_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:green_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:green_hanging_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:grilled_salmon",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:half_tatami_mat",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:hamburger",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:hanging_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:honey_cookie",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:honey_glazed_ham_block",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:horse_feed",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:iron_knife",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:jungle_cabinet",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:kelp_roll",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:light_blue_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:light_blue_hanging_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:light_gray_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:light_gray_hanging_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:lime_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:lime_hanging_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:magenta_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:magenta_hanging_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:mangrove_cabinet",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:melon_juice",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:melon_popsicle",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:milk_bottle",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:mixed_salad",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:mutton_wrap",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:nether_salad",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:oak_cabinet",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:onion",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:orange_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:orange_hanging_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:organic_compost",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:pie_crust",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:pink_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:pink_hanging_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:purple_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:purple_hanging_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:red_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:red_hanging_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:rice",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:rice_panicle",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:rice_roll_medley_block",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:roast_chicken_block",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:roasted_mutton_chops",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:rope",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:rope_fence",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:rope_fence_gate",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:safety_net",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:salmon_roll",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:shepherds_pie_block",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:skillet",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:spruce_cabinet",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:steak_and_potatoes",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:stove",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:straw",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:stuffed_potato",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:sweet_berry_cheesecake",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:sweet_berry_cookie",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:tatami",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:tomato",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:tomato_seeds",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:warped_cabinet",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:wheat_dough",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:white_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:white_hanging_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:wooden_basket",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:yellow_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:yellow_hanging_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "minecraft:beetroot",
+   "required": false
+  },
+  {
+   "id": "minecraft:carrot",
+   "required": false
+  },
+  {
+   "id": "minecraft:milk_bucket",
+   "required": false
+  },
+  {
+   "id": "minecraft:potato",
+   "required": false
+  },
+  {
+   "id": "minecraft:pumpkin",
+   "required": false
+  },
+  {
+   "id": "minecraft:pumpkin_seeds",
+   "required": false
+  }
+ ]
 }
