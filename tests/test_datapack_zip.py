@@ -360,6 +360,15 @@ class DatapackArchiveTests(unittest.TestCase):
                          "minecraft:gold_nugget", "minecraft:hay_block"):
                 self.assertNotIn(malo, ids)
 
+    def test_starlight_charger_conserva_carga_con_toque_de_seda(self):
+        import json
+        with zipfile.ZipFile(ROOT / "custom.zip") as zf:
+            t = json.loads(zf.read("data/silentgear/loot_tables/blocks/starlight_charger.json"))
+            txt = json.dumps(t)
+            self.assertIn("minecraft:silk_touch", txt)
+            self.assertIn("BlockEntityTag.Charge", txt)
+            self.assertIn('"source": "Charge"', txt.replace('"source":"Charge"', '"source": "Charge"'))
+
 
 if __name__ == "__main__":
     unittest.main()
