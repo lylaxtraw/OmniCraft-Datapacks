@@ -336,7 +336,7 @@ class DatapackArchiveTests(unittest.TestCase):
     def test_rods_solo_rod_se_pueden_gradear(self):
         import json
         with zipfile.ZipFile(ROOT / "custom.zip") as zf:
-            for n in ("blaze_rod", "end_rod", "wood/rough"):
+            for n in ("blaze_rod", "end_rod", "rough"):
                 d = json.loads(zf.read(f"data/silentgear/silentgear_materials/{n}.json"))
                 ci = d["crafting_items"]
                 self.assertEqual(ci["main"], ci["subs"]["rod"])
@@ -344,11 +344,9 @@ class DatapackArchiveTests(unittest.TestCase):
     def test_curios_slots_extra_y_smithing_amplio(self):
         import json
         with zipfile.ZipFile(ROOT / "custom.zip") as zf:
-            for s in ("ring", "necklace", "back", "bracelet", "hands", "curio", "spellbook"):
+            for s in ("ring", "necklace", "back", "bracelet", "hands", "curio", "spellbook", "head", "body", "belt", "charm"):
                 d = json.loads(zf.read(f"data/clases/curios/slots/{s}.json"))
                 self.assertGreaterEqual(d["size"], 1)
-            for s in ("head", "body", "belt", "charm"):
-                self.assertNotIn(f"data/clases/curios/slots/{s}.json", zf.namelist())
             t = json.loads(zf.read("data/specialities/tags/items/smithing_items.json"))
             ids = {v["id"] for v in t["values"]}
             self.assertGreater(len(ids), 800)
