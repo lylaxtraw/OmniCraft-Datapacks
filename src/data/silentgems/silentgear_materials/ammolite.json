@@ -1,0 +1,31 @@
+{
+  "type": "silentgear:standard",
+  "simple": true,
+  "availability": {
+    "tier": 2,
+    "categories": [
+      "gem"
+    ],
+    "visible": true,
+    "gear_blacklist": []
+  },
+  "crafting_items": {
+    "main": {
+      "tag": "forge:gems/ammolite"
+    }
+  },
+  "name": {
+    "translate": "material.silentgems.ammolite"
+  },
+  "stats": {
+    "adornment": {}
+  },
+  "traits": {
+    "adornment": [
+      {
+        "name": "silentgems:hearty_2",
+        "level": 2
+      }
+    ]
+  }
+}
