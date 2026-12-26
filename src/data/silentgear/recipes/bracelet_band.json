@@ -1,0 +1,39 @@
+{
+  "type": "silentgear:compound_part",
+  "ingredients": [
+    {
+      "type": "silentgear:blueprint",
+      "gear_type": "bracelet"
+    },
+    {
+      "type": "silentgear:material",
+      "categories": [
+        "metal",
+        "gem"
+      ],
+      "gear_type": "curio",
+      "part_type": "silentgear:main"
+    },
+    {
+      "type": "silentgear:material",
+      "categories": [
+        "metal",
+        "gem"
+      ],
+      "gear_type": "curio",
+      "part_type": "silentgear:main"
+    },
+    {
+      "type": "silentgear:material",
+      "categories": [
+        "metal",
+        "gem"
+      ],
+      "gear_type": "curio",
+      "part_type": "silentgear:main"
+    }
+  ],
+  "result": {
+    "item": "silentgear:bracelet_band"
+  }
+}
