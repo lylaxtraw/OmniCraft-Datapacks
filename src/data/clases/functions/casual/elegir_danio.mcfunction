@@ -3,4 +3,4 @@ execute unless score @s casual_picks > @s casual_used run return 0
 scoreboard players add @s casual_danio 1
 scoreboard players add @s casual_used 1
 function clases:perks/casual/segundo
-tellraw @s {"text": "Recompensa de Casual elegida: danio.", "color": "green"}
+tellraw @s {"text": "Recompensa de Casual elegida: daño.", "color": "green"}
